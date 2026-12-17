@@ -1,0 +1,79 @@
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import {marked} from "./vendor/marked.mjs";
+
+const root=process.cwd(), out=path.join(root,"dist");
+await fs.rm(out,{recursive:true,force:true});
+await fs.mkdir(out,{recursive:true});
+await fs.copyFile(path.join(root,"style.css"),path.join(out,"style.css"));
+await fs.cp(path.join(root,"fonts"),path.join(out,"fonts"),{recursive:true});
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const categoryOrder=["Understand","Plan","Evaluate","Improve"];
+const linkedin="https://www.linkedin.com/in/pragatisinha";
+const titleLine="Practical frameworks for making complex things easier to think through.";
+const entries=(await fs.readdir(path.join(root,"tools"),{withFileTypes:true})).filter(e=>e.isDirectory()).sort((a,b)=>a.name.localeCompare(b.name));
+const items=[];
+for(const e of entries){
+  if(!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(e.name))throw Error("Invalid folder name: "+e.name);
+  const folder=path.join(root,"tools",e.name), dest=path.join(out,"tools",e.name);
+  const source=(await fs.readFile(path.join(folder,"README.md"),"utf8")).replace(/\r\n/g,"\n");
+  const first=source.match(/^# ([^\n]+)\n+\*([^\n]+)\*\s*\n/);
+  if(!first)throw Error("Missing title or subtitle in "+e.name);
+  const [,title,subtitle]=first;
+  let body=source.slice(first[0].length).trim();
+  const meta=body.match(/^Categor(?:y|ies): ([^\n]+)\n(?:Context: ([^\n]+)\n)?(?:Detailed prompts: (\d+)\n)?(?:Lean caption: ([^\n]+)\n)?/);
+  if(!meta)throw Error("Missing Categories in "+e.name);
+  const goals=[...new Set(meta[1].split("|").map(v=>v.trim()).filter(Boolean))];
+  if(!goals.length||goals.some(g=>!categoryOrder.includes(g)))throw Error("Invalid category in "+e.name);
+  const context=meta[2]?.trim()||"";
+  const promptCount=meta[3]?Number(meta[3]):null;
+  const leanCaption=meta[4]?.trim()||"Space to think and work through the tool.";
+  body=body.slice(meta[0].length).trim();
+  const files=await fs.readdir(folder);
+  if(!files.includes("canvas.png")||!files.includes("guide.png")||!files.includes("canvas.pdf"))throw Error("Incomplete printable tool and guide in "+e.name);
+  await fs.mkdir(dest,{recursive:true});
+  const icon=files.includes("icon.svg")?"icon.svg":"canvas.png";
+  const alt=(f,fallback)=>body.match(new RegExp("!\\[([^\\]]+)\\]\\("+f.replace(".","\\.")+"\\)"))?.[1].trim()||fallback;
+  const coverAlt=alt("canvas.png",title+" tool");
+  const guideAlt=alt("guide.png",title+" guide");
+  const detailed=files.includes("detailed.png");
+  const detailAlt=detailed?alt("detailed.png",title+" detailed canvas"):"";
+  // The asset section is converted to accessible, consistent previews rather than repeated inside the article.
+  const toolStart=body.search(/^## The tool\s*$/m);
+  if(toolStart!==-1)body=body.slice(0,toolStart).trim();
+  const headings=[...body.matchAll(/^## (.+)$/gm)].map(m=>m[1].trim());
+  if(headings[0]!=="What is it?"||headings[1]!=="How to use it")throw Error("Expected What is it? and How to use it in "+e.name);
+  if(headings.filter(h=>h==="Worth remembering").length>1)throw Error("Repeated takeaway in "+e.name);
+  const downloadName=title+" Guide and Tool.pdf";
+  const refs=new Set(["canvas.png","guide.png",icon,...(detailed?["detailed.png"]:[])]);
+  for(const match of body.matchAll(/\]\(([^)]+)\)/g)){
+    const ref=match[1].trim();
+    if(/^[a-zA-Z0-9_.-]+\.(?:png|jpg|jpeg|webp|svg|pdf)$/i.test(ref))refs.add(ref);
+  }
+  for(const f of refs){if(!files.includes(f))throw Error("Missing asset "+e.name+"/"+f);await fs.copyFile(path.join(folder,f),path.join(dest,f))}
+  await fs.copyFile(path.join(folder,"canvas.pdf"),path.join(dest,downloadName));
+  items.push({slug:e.name,title,subtitle,goals,context,icon,coverAlt,guideAlt,detailAlt,detailed,promptCount,leanCaption,downloadName,body});
+}
+function layout(title,desc,main,base){
+  return '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="'+esc(desc)+'"><title>'+esc(title)+'</title><link rel="stylesheet" href="'+base+'style.css"></head><body><div class="wrap"><header class="topbar"><a class="brand" href="'+base+'index.html"><span class="brandmark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Proof Sprint</a><nav aria-label="Main navigation"><a href="'+base+'index.html#tools">Tools</a><a href="'+base+'index.html#about">About</a></nav></header><main>'+main+'</main><footer class="footer"><a href="'+base+'index.html">Proof Sprint</a><span>Created by Pragati Sinha</span></footer></div></body></html>';
+}
+const categories=categoryOrder.filter(c=>items.some(t=>t.goals.includes(c)));
+items.sort((a,b)=>categoryOrder.indexOf(a.goals[0])-categoryOrder.indexOf(b.goals[0])||a.title.localeCompare(b.title));
+const filters=["All",...categories].map((c,i)=>'<button type="button" class="filter" aria-pressed="'+(i===0)+'" data-category="'+esc(i===0?"__all":c)+'">'+esc(c)+'</button>').join("");
+const gallery=items.map(t=>'<a class="tile" data-goals="'+esc(t.goals.join("|"))+'" href="tools/'+t.slug+'/index.html"><div class="tile-copy"><div class="name">'+esc(t.title)+'</div><p class="desc">'+esc(t.subtitle)+'</p>'+(t.context?'<p class="use-context">'+esc(t.context)+'</p>':"")+'</div><div class="symbol"><img src="tools/'+t.slug+'/'+t.icon+'" alt=""></div></a>').join("");
+const filterScript='<script>(()=>{const controls=[...document.querySelectorAll(".filter")];const cards=[...document.querySelectorAll(".tile")];controls.forEach(b=>b.addEventListener("click",()=>{controls.forEach(c=>c.setAttribute("aria-pressed",String(c===b)));cards.forEach(card=>card.hidden=b.dataset.category!=="__all"&&!card.dataset.goals.split("|").includes(b.dataset.category))}))})();</script>';
+const about='<section class="about" id="about"><h2>About Proof Sprint</h2><p>Hi, I’m Pragati Sinha. I like making complex things easier to think about.</p><p>Proof Sprint is where I share some of the ways of thinking I’ve found useful in my work. I’ve turned them into tools you can pick up, adapt and make your own.</p><p>They’re not meant to do your thinking for you.</p><p><a href="'+linkedin+'">Connect with me on LinkedIn</a></p></section>';
+const home='<section class="intro"><h1>Tools for Thinking</h1><p>'+esc(titleLine)+'</p><p class="byline">By Pragati Sinha</p></section><section id="tools" aria-label="Browse tools"><div class="filters" role="group" aria-label="Choose what you want to do">'+filters+'</div><div class="gallery">'+gallery+'</div></section>'+about+filterScript;
+await fs.writeFile(path.join(out,"index.html"),layout("Proof Sprint | Tools for Thinking",titleLine,home,"./"));
+for(const t of items){
+  const pages=t.detailed?"3 pages · One-page guide, lean canvas, detailed canvas":"2 pages · One-page guide and tool";
+  const download='<div class="download-row"><a class="download" href="'+encodeURIComponent(t.downloadName)+'" download="'+esc(t.downloadName)+'">Download guide and tool (PDF)</a><span class="note">'+pages+'</span></div>';
+  const head='<header class="toolhead"><a class="back" href="../../index.html#tools">← All tools</a><h1>'+esc(t.title)+'</h1><p>'+esc(t.subtitle)+'</p>'+(t.context?'<div class="scope-meta"><strong>Best used:</strong> '+esc(t.context)+'.</div>':"")+'<div class="scope-meta">By Pragati Sinha</div></header>';
+  const previews='<section class="pack-preview" aria-label="Preview the tool and guide"><figure><img src="canvas.png" alt="'+esc(t.coverAlt)+'" width="1320" height="1020">'+(t.detailed?'<figcaption>Lean canvas · '+esc(t.leanCaption)+'</figcaption>':"")+'</figure><details><summary>Preview the one-page guide</summary><img src="guide.png" alt="'+esc(t.guideAlt)+'" loading="lazy"></details>'+(t.detailed?'<details><summary>Preview the detailed canvas'+(t.promptCount?' ('+t.promptCount+' prompts)':'')+'</summary><img src="detailed.png" alt="'+esc(t.detailAlt)+'" loading="lazy"></details>':"")+'</section>';
+  const sharedGoals=x=>x.goals.filter(g=>t.goals.includes(g)).length;
+  const related=items.filter(x=>x.slug!==t.slug&&sharedGoals(x)>0).sort((a,b)=>sharedGoals(b)-sharedGoals(a)||a.title.localeCompare(b.title)).slice(0,3);
+  const more=related.length?'<section class="related" aria-labelledby="related-heading"><h2 id="related-heading">More to explore</h2><ul>'+related.map(x=>'<li><a href="../'+x.slug+'/index.html">'+esc(x.title)+'</a><p>'+esc(x.subtitle)+'</p></li>').join("")+'</ul></section>':"";
+  const body=head+download+previews+'<article>'+marked.parse(t.body)+more+'</article>';
+  await fs.writeFile(path.join(out,"tools",t.slug,"index.html"),layout(t.title+" | Proof Sprint",t.subtitle,body,"../../"));
+}
+console.log("Generated "+items.length+" tools. Active filters: "+categories.join(", "));

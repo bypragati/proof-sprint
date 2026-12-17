@@ -12,7 +12,7 @@ Run `npm run build`. No dependencies to install: the pinned Markdown parser is v
 
 ## Hosting
 
-Cloudflare Workers Static Assets is configured in `wrangler.jsonc`. Connect the GitHub repository as the Git source, set build command to `npm run build` and deploy command to `npx wrangler deploy`. Attach proofsprint.com after verifying the preview. Every approved commit rebuilds the static site.
+GitHub Pages hosts the static website from the public repository. Set Settings > Pages > Build and deployment > Source to GitHub Actions. The workflow in `.github/workflows/pages.yml` runs `npm run build` and publishes only `dist/` whenever a commit is pushed to `main`. It can also be started manually from Actions. Verify the site at its GitHub Pages URL before connecting the custom domain proofsprint.com through Settings > Pages and the domain registrar's DNS records. Keep domain registration with the registrar. Do not change existing email records.
 
 ## Initial approved tool set
 

@@ -3,7 +3,7 @@
 *Find where the process breaks down and what people do to get around it.*
 
 Categories: Understand
-Context: When you want to understand why a process isn't working as it should
+Context: When investigating what's not working
 
 ## What is it?
 

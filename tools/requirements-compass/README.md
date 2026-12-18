@@ -3,7 +3,7 @@
 *Separate what you know from what people want, assume or believe.*
 
 Categories: Understand
-Context: When sorting requests or shaping a project
+Context: When shaping a project
 
 ## What is it?
 

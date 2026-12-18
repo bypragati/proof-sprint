@@ -3,7 +3,7 @@
 *Explore different ways to solve a problem before choosing what to build or change.*
 
 Categories: Plan
-Context: When considering how to address a known problem
+Context: When exploring possible solutions
 
 ## What is it?
 

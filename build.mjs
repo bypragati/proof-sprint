@@ -35,6 +35,8 @@ for(const e of entries){
   const icon=files.includes("icon.svg")?"icon.svg":"canvas.png";
   const alt=(f,fallback)=>body.match(new RegExp("!\\[([^\\]]+)\\]\\("+f.replace(".","\\.")+"\\)"))?.[1].trim()||fallback;
   const coverAlt=alt("canvas.png",title+" tool");
+  const png=await fs.readFile(path.join(folder,"canvas.png"));
+  const canvasWidth=png.readUInt32BE(16), canvasHeight=png.readUInt32BE(20);
   const guideAlt=alt("guide.png",title+" guide");
   const detailed=files.includes("detailed.png");
   const detailAlt=detailed?alt("detailed.png",title+" detailed canvas"):"";
@@ -53,7 +55,7 @@ for(const e of entries){
   }
   for(const f of refs){if(!files.includes(f))throw Error("Missing asset "+e.name+"/"+f);await fs.copyFile(path.join(folder,f),path.join(dest,f))}
   await fs.copyFile(path.join(folder,"canvas.pdf"),path.join(dest,downloadName));
-  items.push({slug:e.name,title,subtitle,goals,context,icon,coverAlt,guideAlt,detailAlt,detailed,examples,promptCount,leanCaption,downloadName,body});
+  items.push({slug:e.name,title,subtitle,goals,context,icon,coverAlt,guideAlt,detailAlt,detailed,examples,promptCount,leanCaption,downloadName,body,canvasWidth,canvasHeight});
 }
 function layout(title,desc,main,base){
   return '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="'+esc(desc)+'"><title>'+esc(title)+'</title><link rel="stylesheet" href="'+base+'style.css"></head><body><div class="wrap"><header class="topbar"><a class="brand" href="'+base+'index.html"><span class="brandmark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Proof Sprint</a><nav aria-label="Main navigation"><a href="'+base+'index.html#tools">Tools</a><a href="'+base+'index.html#about">About</a></nav></header><main>'+main+'</main><footer class="footer"><a href="'+base+'index.html">Proof Sprint</a><span>Created by Pragati Sinha</span></footer></div></body></html>';
@@ -74,8 +76,8 @@ for(const t of items){
   const download='<div class="download-row"><a class="download" href="'+encodeURIComponent(t.downloadName)+'" download="'+esc(t.downloadName)+'">Download PDF</a><span class="note">'+pages+'</span></div>';
   const head='<header class="toolhead"><a class="back" href="../../index.html#tools">← All tools</a><h1>'+esc(t.title)+'</h1><p>'+esc(t.subtitle)+'</p>'+(t.context?'<div class="scope-meta"><strong>Best used:</strong> '+esc(t.context)+'.</div>':"")+'<div class="scope-meta">By Pragati Sinha</div></header>';
   // Multi-view examples benefit from an ordinary link to the full-resolution preview on phones.
-  const fullSize=(file,label)=>t.examples.length>1?'<a class="preview-full-size" href="'+esc(file)+'" aria-label="View full size: '+esc(label)+'">View full size</a>':"";
-  const previews='<section class="pack-preview" aria-label="Preview the tool and guide"><figure><img src="canvas.png" alt="'+esc(t.coverAlt)+'" width="1320" height="1020">'+fullSize("canvas.png",t.coverAlt)+(t.detailed?'<figcaption>Lean canvas · '+esc(t.leanCaption)+'</figcaption>':"")+'</figure><details><summary>Preview the one-page guide</summary><img src="guide.png" alt="'+esc(t.guideAlt)+'" loading="lazy">'+fullSize("guide.png",t.guideAlt)+'</details>'+(t.detailed?'<details><summary>Preview the detailed canvas'+(t.promptCount?' ('+t.promptCount+' prompts)':'')+'</summary><img src="detailed.png" alt="'+esc(t.detailAlt)+'" loading="lazy"></details>':"")+(t.examples.length?'<details><summary>Preview the worked example</summary>'+t.examples.map(e=>'<img src="'+esc(e.file)+'" alt="'+esc(e.alt)+'" loading="lazy">'+fullSize(e.file,e.alt)).join("")+'</details>':"")+'</section>';
+  const fullSize=(file,label)=>(t.examples.length>1||t.canvasWidth>=2400)?'<a class="preview-full-size" href="'+esc(file)+'" aria-label="View full size: '+esc(label)+'">View full size</a>':"";
+  const previews='<section class="pack-preview" aria-label="Preview the tool and guide"><figure><img src="canvas.png" alt="'+esc(t.coverAlt)+'" width="'+t.canvasWidth+'" height="'+t.canvasHeight+'">'+fullSize("canvas.png",t.coverAlt)+(t.detailed?'<figcaption>Lean canvas · '+esc(t.leanCaption)+'</figcaption>':"")+'</figure><details><summary>Preview the one-page guide</summary><img src="guide.png" alt="'+esc(t.guideAlt)+'" loading="lazy">'+fullSize("guide.png",t.guideAlt)+'</details>'+(t.detailed?'<details><summary>Preview the detailed canvas'+(t.promptCount?' ('+t.promptCount+' prompts)':'')+'</summary><img src="detailed.png" alt="'+esc(t.detailAlt)+'" loading="lazy"></details>':"")+(t.examples.length?'<details><summary>Preview the worked example</summary>'+t.examples.map(e=>'<img src="'+esc(e.file)+'" alt="'+esc(e.alt)+'" loading="lazy">'+fullSize(e.file,e.alt)).join("")+'</details>':"")+'</section>';
   const sharedGoals=x=>x.goals.filter(g=>t.goals.includes(g)).length;
   const related=items.filter(x=>x.slug!==t.slug&&sharedGoals(x)>0).sort((a,b)=>sharedGoals(b)-sharedGoals(a)||a.title.localeCompare(b.title)).slice(0,3);
   const more=related.length?'<section class="related" aria-labelledby="related-heading"><h2 id="related-heading">More to explore</h2><ul>'+related.map(x=>'<li><a href="../'+x.slug+'/index.html">'+esc(x.title)+'</a><p>'+esc(x.subtitle)+'</p></li>').join("")+'</ul></section>':"";

@@ -22,6 +22,7 @@ async function inlineMain(file){
   if(!main)throw Error("Missing main: "+file);
   main=await replaceAsync(main,/src="([^"]+)"/g,async(full,uri)=>/^https?:|^data:/.test(uri)?full:'src="'+await data(uri,path.dirname(file))+'"');
   main=await replaceAsync(main,/href="([^"]+\.pdf)"/g,async(full,uri)=>/^https?:/.test(uri)?full:'href="'+await data(uri,path.dirname(file))+'"');
+  main=main.replace(/<a class="preview-full-size"[^>]*>View full size<\/a>/g,"");
   main=main.replace(/href="tools\/([a-z0-9-]+)\/index.html"/g,'href="#tool-$1"').replace(/href="\.\.\/([a-z0-9-]+)\/index\.html"/g,'href="#tool-$1"').replace(/href="\.\.\/\.\.\/index.html#tools"/g,'href="#tools"');
   return main;
 }

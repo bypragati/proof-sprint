@@ -79,3 +79,5 @@ dialog .preview-note{font-size:13px;margin-top:20px}
 .pack-preview img{display:block;width:100%;height:auto}.pack-preview figure img{border:1px solid var(--line)}.tile-copy p.use-context{margin:10px 0 0}.tile-copy p.desc{margin:0}.about a{color:#405f4a}.toolhead .scope-meta{margin-top:14px}.download-row:last-child{margin-bottom:48px}.tile .symbol{flex-shrink:0}.pack-preview details>img{margin-top:16px}.footer a{color:inherit}
 
 .related{border-top:1px solid var(--line);padding-top:4px;margin-top:40px}.related ul{list-style:none;padding:0;margin:0}.related li{padding:10px 0}.related a{font-weight:700}.related p{font-size:15px;line-height:1.5;color:var(--muted);margin:4px 0 0}
+
+.preview-full-size{display:block;margin:6px 0 10px;text-align:right;font-size:13px;color:var(--muted)}

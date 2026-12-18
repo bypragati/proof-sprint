@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 92 92">
+  <g fill="none" stroke="#718577" stroke-width="1.5"><path d="M9 20h74"/><path d="M17 17l3 3-3 3m18-6l3 3-3 3m18-6l3 3-3 3m18-6l3 3-3 3"/></g>
+  <g fill="#718577"><path d="M10 16l4 4-4 4-4-4zm36 0l4 4-4 4-4-4zm18 0l4 4-4 4-4-4zm18 0l4 4-4 4-4-4z"/></g>
+  <path d="M28 15l5 5-5 5-5-5z" fill="#B76A46"/>
+  <g fill="#D4DED4"><rect x="5" y="29" width="10" height="5" rx="1"/><rect x="41" y="29" width="10" height="5" rx="1"/><rect x="41" y="37" width="10" height="5" rx="1"/><rect x="59" y="29" width="10" height="5" rx="1"/><rect x="77" y="29" width="10" height="5" rx="1"/></g>
+  <g fill="#B76A46"><rect x="23" y="29" width="10" height="5" rx="1"/><rect x="23" y="37" width="10" height="5" rx="1"/><rect x="23" y="45" width="10" height="5" rx="1"/><rect x="23" y="53" width="10" height="5" rx="1"/></g>
+  <g fill="none" stroke="#A7B1A8" stroke-width="1.2"><path d="M5 66h82"/><rect x="5" y="71" width="24" height="15" rx="2"/><rect x="34" y="71" width="24" height="15" rx="2"/><rect x="63" y="71" width="24" height="15" rx="2"/></g>
+  <rect x="9" y="75" width="11" height="4" rx="1" fill="#B76A46"/>
+  <rect x="39" y="75" width="11" height="4" rx="1" fill="#B76A46"/>
+</svg>

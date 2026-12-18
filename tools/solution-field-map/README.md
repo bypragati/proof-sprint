@@ -69,3 +69,7 @@ If you are still unsure which problem deserves attention, the [Requirements Comp
 ## Guide
 
 ![Guide to exploring options across solution types and ambition, and comparing them through one consistent lens.](guide.png)
+
+## Worked example
+
+![Worked Solution Field Map with lead response ideas assessed through feasibility, including multiple notes in one cell and an empty cell.](example.png)

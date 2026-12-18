@@ -54,3 +54,7 @@ The [Behavior Lens](../behavior-lens/index.html) helps you put the way work actu
 ## Guide
 
 ![Guide to sorting inputs by type, checking their evidence and marking North Star priorities.](guide.png)
+
+## Worked example
+
+![Worked Requirements Compass showing an assumed scoring fix near the edge and an evidence-backed lead response problem tagged North Star near the center.](example.png)

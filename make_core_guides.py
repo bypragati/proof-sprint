@@ -1,6 +1,6 @@
 """Printable Proof Sprint guides and canvases, adapted from the original April 2025 canvases.
 Run from the repository root with ReportLab, PyMuPDF and installed Inter TTF files.
-Source record: Proof Sprint Core Tools (Canva PDF), pages 1, 3 and 5."""
+Source record: Proof Sprint Core Tools (Canva PDF), pages 1 through 6. The worked examples are illustrative adaptations."""
 from pathlib import Path
 from reportlab.pdfgen import canvas
 from reportlab.lib.colors import HexColor, Color
@@ -96,13 +96,18 @@ def draw_guide(c,d):
     text(c,24,525,d['take_title'],14,True)
     y=block(c,24,544,d['take'],744,10.8,14.4)
     assert y<582,(d['title'],'bottom overflow')
-    footer(c,'Guide | 1 of 2');c.showPage()
-def tool_header(c,d,field):
+    footer(c,'Guide | 1 of 3');c.showPage()
+def tool_header(c,d,field,example=None):
     text(c,24,37,d['title'],23,True)
     rect(c,24,50,262,62,WHITE,LINE)
     text(c,34,65,field,9.2,True)
     rect(c,294,50,108,62,WHITE,LINE)
-    text(c,303,65,'Last Updated:',9.2,True)
+    text(c,303,65,'Example type:' if example else 'Last Updated:',9.2,True)
+    if example:
+        text(c,402,37,'Worked example',9.4,True,TERR,'right')
+        y=block(c,34,82,example,242,10.8,13.5,True,INK)
+        assert y<=122
+        text(c,303,85,'Illustrative',10.4,True)
     # Three compact instruction tiles, as in the original.
     for i,s in enumerate(d['canvas_steps']):
         x=417+i*117
@@ -143,7 +148,7 @@ def draw_circle_canvas(c,d,compass):
         circle(c,171,165,8,TERR,TERR)
         text(c,171,168.4,'N',9,True,WHITE,'center')
         text(c,185,168,'North Star tag',8.3,True,TERR)
-    footer(c,'Tool | 2 of 2');c.showPage()
+    footer(c,'Tool | 2 of 3');c.showPage()
 def draw_map_canvas(c,d):
     tool_header(c,d,'Validated Problem Statement:')
     x0=100;y0=157;cw=149;ch=134
@@ -168,7 +173,110 @@ def draw_map_canvas(c,d):
             text(c,593,y,signal+': '+label,9.2,False,MUTED);y+=16
         y+=18
     assert y<563,y
-    footer(c,'Tool | 2 of 2');c.showPage()
+    footer(c,'Tool | 2 of 3');c.showPage()
+
+def note_card(c,x,y,w,h,content,tag=None):
+    rect(c,x,y,w,h,'#FFFFFF','#A9B7AC',.8,3)
+    if tag=='N':
+        circle(c,x+3,y-3,7,TERR,TERR)
+        text(c,x+3,y,'N',8,True,WHITE,'center')
+        start=y+13
+    else:
+        start=y+13
+    yy=block(c,x+7,start,content,w-14,9.3,11.1,False,INK)
+    assert yy-11.1<y+h-3,(content,yy,y+h)
+
+def draw_circle_example(c,d,compass):
+    hypothesis='Poor lead scoring causes low conversion.' if compass else 'New sales leads wait too long for a first response.'
+    tool_header(c,d,'Problem Hypothesis:',hypothesis)
+    cx,cy=396,345
+    for r,col in [(208,PALE),(145,MID),(76,INNER)]:
+        circle(c,cx,cy,r,col,'#C4CCC4',.9)
+    line(c,cx-208,cy,cx+208,cy,'#B2BDB3',.85)
+    line(c,cx,cy-208,cx,cy+208,'#B2BDB3',.85)
+    for i,(title,_) in enumerate(d['rings']):
+        y=[158,219,279][i]
+        w=pdfmetrics.stringWidth(title,'InterBold',10)+14
+        col=[PALE,MID,INNER][i]
+        rect(c,cx-w/2,y-11,w,15,col,col,0)
+        text(c,cx,y,title,10,True,INK,'center')
+    # Put the same four quadrant labels just outside the map to make the filled notes readable.
+    for i,label in enumerate(d['labels']):
+        x=24 if i%2==0 else 640
+        y=288 if i<2 else 377
+        pill(c,x,y,label,128)
+    if compass:
+        circle(c,32,160,8,TERR,TERR)
+        text(c,32,163.4,'N',9,True,WHITE,'center')
+        text(c,45,163,'North Star tag',8.8,True,TERR)
+        notes=[
+            (313,290,81,52,'Data: 2+ hr waits linked to lower conversion.','N'),
+            (462,205,85,48,'Rebuild lead scoring to raise conversion.',None),
+            (446,263,94,60,'Reps think a live view of unclaimed leads would help.',None),
+            (265,390,91,54,'Reps say territory rules delay assignment.',None),
+            (466,429,87,48,'Personal dashboard for each rep.',None),
+        ]
+        takeaway='Focus: Check the causes of slow response before committing to a scoring rebuild.'
+    else:
+        notes=[
+            (265,256,92,58,'Reps manually check for new leads every hour.',None),
+            (462,205,84,54,'Some mornings: leads pile up before assignment.',None),
+            (446,270,91,55,'Territory checks delay lead assignment.',None),
+            (312,352,82,60,'Sales handoff: no owner for unclaimed leads.',None),
+            (439,390,96,58,'Reps keep their own spreadsheets to track leads.',None),
+        ]
+        takeaway='Investigate: Does unclear ownership at the handoff explain the delays and workarounds?'
+    for x,y,w,h,content,tag in notes:
+        note_card(c,x,y,w,h,content,tag)
+    text(c,24,572,takeaway,10.2,True,MUTED)
+    footer(c,'Worked example | 3 of 3');c.showPage()
+
+def draw_map_example(c,d):
+    tool_header(c,d,'Validated Problem Statement:','Leads go unanswered when the handoff to sales leaves ownership unclear.')
+    x0,y0,cw,ch=100,157,149,134
+    for j,label in enumerate(['Safe Bet','Stretch Goal','North Star']):
+        text(c,x0+j*cw+cw/2,147,label,11.6,True,INK,'center')
+    for i,label in enumerate(['People','Process','Technology']):
+        text(c,91,y0+i*ch+ch/2+4,label,10.8,True,INK,'right')
+        for j in range(3):
+            rect(c,x0+j*cw,y0+i*ch,cw-5,ch-5,WHITE,'#A9B7AC',.9)
+    signals={'Green':('#DDEAD8','#42633E'),'Yellow':('#F6E9B9','#805F19'),'Red':('#F4D4D1','#963F38')}
+    ideas=[
+      (0,0,0,'Green','Name one rep to own the inbound queue each day.'),
+      (0,0,1,'Green','Name a backup rep for absences.'),
+      (0,1,0,'Yellow','Rotate an on-call sales rep for live leads.'),
+      (0,2,0,'Red','Hire a dedicated inbound response team.'),
+      (1,0,0,'Green','Check unassigned leads at 10 am and 2 pm.'),
+      (1,1,0,'Green','Require leads to be accepted or reassigned within 30 minutes.'),
+      (2,0,0,'Yellow','Add a CRM alert for leads unclaimed after 10 minutes.'),
+      (2,1,0,'Yellow','Auto-assign leads to available sales reps.'),
+      (2,2,0,'Red','Route leads using real-time availability and urgency.'),
+    ]
+    for i,j,k,signal,idea in ideas:
+        x=x0+j*cw+7;y=y0+i*ch+8+k*57;w=cw-19;h=54 if i==0 and j==0 else 73
+        fill,ink=signals[signal]
+        rect(c,x,y,w,h,fill,'#A9B7AC',.65,3)
+        text(c,x+7,y+12,signal.upper(),7.7,True,ink)
+        yy=block(c,x+7,y+25,idea,w-14,9.4,11.2,False,INK)
+        assert yy-11.2 < y+h-3,(idea,yy,y+h)
+    rect(c,566,137,202,420,PALE,LINE,.75,4)
+    text(c,578,157,'Chosen lens: Feasibility',12,True)
+    y=block(c,578,179,'The team can test new roles and rules now. CRM changes need review; there is no budget for new staff or complex routing.',178,10.5,14)
+    y+=15
+    for signal,label in [('Green','Can do now'),('Yellow','Needs more investigation'),('Red','Blocked or unrealistic now')]:
+        fill,ink=signals[signal]
+        rect(c,578,y-10,10,10,fill,fill,.5,1)
+        text(c,595,y,signal,10.5,True,ink)
+        y=block(c,595,y+15,label,161,9.5,12.5)+13
+    line(c,578,y,756,y,LINE,.7);y+=17
+    text(c,578,y,'Discuss',11.4,True);y+=19
+    y=block(c,578,y,'Can we test clear ownership first? What would it take to make the red ideas possible?',178,10.4,14)
+    y+=14
+    y=block(c,578,y,'The colors reflect feasibility only. They do not tell us which idea will work best.',178,10.1,13.6,False,MUTED)
+    assert y<557,y
+    text(c,24,572,'Explore before committing: Some cells hold several ideas; others are intentionally empty.',10.2,True,MUTED)
+    footer(c,'Worked example | 3 of 3');c.showPage()
+
 for slug in sys.argv[1:] or DATA:
     d=DATA[slug]
     folder=ROOT/'tools'/slug
@@ -176,11 +284,15 @@ for slug in sys.argv[1:] or DATA:
     c=canvas.Canvas(str(out),pagesize=(W,H),pageCompression=1)
     c.setTitle(d['title']+' Guide and Tool');c.setAuthor('Pragati Sinha')
     draw_guide(c,d)
-    if slug=='solution-field-map':draw_map_canvas(c,d)
-    else:draw_circle_canvas(c,d,slug=='requirements-compass')
+    if slug=='solution-field-map':
+        draw_map_canvas(c,d)
+        draw_map_example(c,d)
+    else:
+        draw_circle_canvas(c,d,slug=='requirements-compass')
+        draw_circle_example(c,d,slug=='requirements-compass')
     c.save()
     pdf=fitz.open(out)
-    assert len(pdf)==2 and all(tuple(p.rect)==(0,0,792,612) for p in pdf)
-    for i,name in enumerate(['guide.png','canvas.png']):
+    assert len(pdf)==3 and all(tuple(p.rect)==(0,0,792,612) for p in pdf)
+    for i,name in enumerate(['guide.png','canvas.png','example.png']):
         pdf[i].get_pixmap(matrix=fitz.Matrix(5/3,5/3),alpha=False).save(folder/name)
     print(slug,'validated',len(pdf),'pages')

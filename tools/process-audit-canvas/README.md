@@ -17,19 +17,19 @@ The Process Audit Canvas helps you examine how internal process demands affect u
 
 ### 1. Map the process
 
-Identify who the process serves and what it is meant to achieve. Map its major stages across the top, from start to finish. The canvas has five columns. If needed, use more than one canvas.
+Identify who the process serves and what it is meant to achieve. Map five steps across the top: the trigger event, three core steps and the end event. If needed, use more than one canvas.
 
-### 2. Examine each stage through three lenses
+### 2. Examine each step through three lenses
 
-- **Internal reality:** What drives the tasks, checks, rules and waits at this stage?
-- **End-user reality:** What does the user need, experience and actually do?
+- **Internal reality:** Whose demand drives this step? What would we lose if we removed it? Where is the delay?
+- **End-user reality:** What do users see? What do they need vs what we make them do? What do they actually do?
 - **Business impact:** How does this affect the outcome and the business?
 
-Look across stages as well as down each column. Use data and input from the people who run and use the process. Mark assumptions and gaps in the evidence.
+Look across steps as well as down each column. Use data and input from the people who run and use the process. Mark assumptions and gaps in the evidence.
 
 ### 3. Decide what to keep, cut or fix
 
-Keep what serves the need well. Cut what isn't needed. Fix how or when the other demands are met. Explore the benefits and risks of each change before acting.
+Keep what serves the need well. Cut what isn't needed. Fix how or when the other demands are met. Consider exceptions. Separate real risks from assumptions and ask what users would gain.
 
 In the worked example, the customer sends the same logs to two teams. Passing the logs between teams could save time and effort without losing the review. The example is fictional; the times are illustrative.
 
@@ -58,7 +58,7 @@ The aim is to meet business needs with less burden, not to get rid of them. Chec
 
 [Download the printable PDF](canvas.pdf)
 
-![Five process stages across the top, with rows for internal reality, end-user reality, business impact and Keep, Cut or Fix decisions.](canvas.png)
+![Five process steps across the top, with rows for internal reality, end-user reality, business impact and Keep, Cut or Fix decisions.](canvas.png)
 
 ## Guide
 

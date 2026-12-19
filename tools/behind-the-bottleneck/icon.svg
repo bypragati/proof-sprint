@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 120" role="img" aria-label="Several items gather before a narrowed point in a process, with one item passing through">
+  <g fill="none" stroke="#718577" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14 27 H66 Q87 27 97 47 H161 M14 93 H66 Q87 93 97 73 H161"/>
+    <path d="M120 60 H158 m-8 -7 8 7 -8 7"/>
+  </g>
+  <g fill="#D4DED4" stroke="#718577" stroke-width="1.4">
+    <rect x="22" y="38" width="16" height="16" rx="2"/><rect x="22" y="65" width="16" height="16" rx="2"/>
+    <rect x="46" y="38" width="16" height="16" rx="2"/><rect x="46" y="65" width="16" height="16" rx="2"/>
+    <rect x="70" y="51" width="16" height="16" rx="2"/>
+    <rect x="100" y="52" width="16" height="16" rx="2"/>
+  </g>
+  <path d="M91 45 V75" fill="none" stroke="#B76A46" stroke-width="2.8" stroke-dasharray="3 4" stroke-linecap="round"/>
+</svg>

@@ -49,7 +49,8 @@ for(const e of entries){
   const headings=[...body.matchAll(/^## (.+)$/gm)].map(m=>m[1].trim());
   if(headings[0]!=="What is it?"||headings[1]!=="How to use it")throw Error("Expected What is it? and How to use it in "+e.name);
   if(headings.filter(h=>h==="Worth remembering").length>1)throw Error("Repeated takeaway in "+e.name);
-  const downloadName=title+" Guide and Tool.pdf";
+  // Keep decorative title quotation marks out of download filenames; preserve existing links.
+  const downloadName=title.replace(/[“”]/g,"")+" Guide and Tool.pdf";
   const refs=new Set(["canvas.png","guide.png",icon,...(detailed?["detailed.png"]:[]),...(reference?["reference.png"]:[]),...examples.map(e=>e.file)]);
   for(const match of body.matchAll(/\]\(([^)]+)\)/g)){
     const ref=match[1].trim();

@@ -1,4 +1,4 @@
-# Glossary on Steroids
+# Glossary on “Steroids”
 
 *Gather and connect scattered business knowledge.*
 
@@ -11,7 +11,7 @@ The first few weeks at a new company can feel chaotic. You're trying to make sen
 
 One habit that has helped me: start with a glossary, but don't stop at definitions.
 
-A glossary on steroids brings those pieces together in one table. Each row is a term. Read across to see what it means, the rules that apply, known exceptions and where to find more information.
+A glossary on “steroids” brings those pieces together in one table. Each row is a term. Read across to see what it means, the rules that apply, known exceptions and where to find more information.
 
 ## How to use it
 

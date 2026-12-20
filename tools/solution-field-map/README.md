@@ -1,6 +1,6 @@
 # Solution Field Map
 
-*Explore different ways to solve a problem before choosing what to build or change.*
+*Explore different ways to solve the same problem.*
 
 Categories: Plan
 Context: When exploring possible solutions

@@ -53,8 +53,6 @@ dialog .preview-note{font-size:13px;margin-top:20px}
 @media(max-width:620px){.intro{padding:52px 0 36px}.intro h1{font-size:44px}.filters{gap:5px 18px}.tile{min-height:130px}.gallery{gap:12px}.tile .name{font-size:20px}.symbol{width:80px;min-width:80px}.topbar nav{gap:18px}}
 
 /* Situational guidance, not a second taxonomy. */
-.tile{min-height:181px}
-.tile .use-context{display:block;color:#526258;font-size:12px;line-height:1.4;margin-top:10px;font-weight:400}
 [hidden]{display:none!important}
 .scope-meta{font-size:14px;color:var(--muted);margin:16px 0 0}
 .scope-meta strong{color:var(--ink)}
@@ -70,13 +68,13 @@ dialog .preview-note{font-size:13px;margin-top:20px}
 .pack-preview figcaption{font-size:13px;color:var(--muted);margin-top:8px}
 .scope-links ul{padding-left:22px;margin:8px 0 22px;line-height:1.8}
 .scope-links h3{font-size:17px;margin:20px 0 8px}
-@media(max-width:620px){.tile{min-height:157px}.scope-meta{font-size:13px}.scope-description{font-size:16px}}
+@media(max-width:620px){.scope-meta{font-size:13px}.scope-description{font-size:16px}}
 
 .filters{gap:8px 28px;align-items:center}.filter{white-space:nowrap;font-size:15px;padding:12px 0 10px}
 @media(max-width:620px){.filters{gap:4px 16px}.filter{font-size:14px;padding:10px 0 8px}}
 
 /* Real site page geometry. */
-.pack-preview img{display:block;width:100%;height:auto}.pack-preview figure img{border:1px solid var(--line)}.tile-copy p.use-context{margin:10px 0 0}.tile-copy p.desc{margin:0}.about a{color:#405f4a}.toolhead .scope-meta{margin-top:14px}.download-row:last-child{margin-bottom:48px}.tile .symbol{flex-shrink:0}.pack-preview details>img{margin-top:16px}.footer a{color:inherit}
+.pack-preview img{display:block;width:100%;height:auto}.pack-preview figure img{border:1px solid var(--line)}.tile-copy p.desc{margin:0}.about a{color:#405f4a}.toolhead .scope-meta{margin-top:14px}.download-row:last-child{margin-bottom:48px}.tile .symbol{flex-shrink:0}.pack-preview details>img{margin-top:16px}.footer a{color:inherit}
 
 .related{border-top:1px solid var(--line);padding-top:4px;margin-top:40px}.related ul{list-style:none;padding:0;margin:0}.related li{padding:10px 0}.related a{font-weight:700}.related p{font-size:15px;line-height:1.5;color:var(--muted);margin:4px 0 0}
 

@@ -1,6 +1,6 @@
 # Behavior Lens
 
-*Find where the process breaks down and what people do to get around it.*
+*Find and diagnose process friction.*
 
 Categories: Understand
 Context: When investigating what's not working

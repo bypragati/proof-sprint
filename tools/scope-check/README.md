@@ -1,6 +1,6 @@
 # Scope Check
 
-*Decide if a proposed project is worth pursuing and what it would take.*
+*Decide if a proposed project is worth pursuing.*
 
 Categories: Plan
 Context: Before committing to a project

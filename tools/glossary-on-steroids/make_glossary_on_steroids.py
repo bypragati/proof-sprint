@@ -43,7 +43,7 @@ def footer(c,kind):
     text(c,24,597,'Proof Sprint by Pragati Sinha | Free to use, not for resale | proofsprint.com',7.7,color=MUTED)
     text(c,768,597,kind,7.7,color=MUTED,align='right')
 TITLE='Glossary on Steroids'
-SUBTITLE='Connect scattered business knowledge by term.'
+SUBTITLE='Gather and connect scattered business knowledge.'
 def guide(c):
     line(c,24,18,41,18,SAGE,1.8);text(c,24,31,'TOOLS FOR THINKING',8.7,True,SAGE)
     text(c,24,56,TITLE,25,True);text(c,24,73,SUBTITLE,11,False,MUTED)

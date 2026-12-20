@@ -18,7 +18,7 @@ for name,file in [('Inter','Inter_400Regular.ttf'),('InterBold','Inter_700Bold.t
 W,H=792,612
 INK='#303432'; MUTED='#555D57'; SAGE='#718577'; LINE='#D6D9D5'; WHITE='#FFFFFF'; PALE='#F6F7F5'; MID='#E9EDE9'; TERR='#B76A46'
 TITLE='Behind the Bottleneck'
-SUBTITLE='Diagnose a known bottleneck.'
+SUBTITLE='Analyze a known bottleneck.'
 DEBT=[
  ('Accumulation','Reasonable demands pile up; total burden is overlooked.'),
  ('Duplication','Multiple tasks serve the same purpose.'),

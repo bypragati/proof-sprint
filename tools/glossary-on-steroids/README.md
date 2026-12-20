@@ -1,6 +1,6 @@
 # Glossary on Steroids
 
-*Connect scattered business knowledge by term.*
+*Gather and connect scattered business knowledge.*
 
 Categories: Understand
 Context: When business knowledge lives in many places

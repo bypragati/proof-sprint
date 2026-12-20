@@ -1,6 +1,6 @@
 # Behind the Bottleneck
 
-*Diagnose a known bottleneck.*
+*Analyze a known bottleneck.*
 
 Categories: Understand | Improve
 Context: When a bottleneck has already been identified

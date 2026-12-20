@@ -7,6 +7,7 @@ await fs.rm(out,{recursive:true,force:true});
 await fs.mkdir(out,{recursive:true});
 await fs.copyFile(path.join(root,"style.css"),path.join(out,"style.css"));
 await fs.cp(path.join(root,"fonts"),path.join(out,"fonts"),{recursive:true});
+await fs.cp(path.join(root,"assets"),path.join(out,"assets"),{recursive:true});
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const categoryOrder=["Understand","Plan","Evaluate","Improve"];
 const linkedin="https://www.linkedin.com/in/pragatisinha";
@@ -83,8 +84,8 @@ items.sort((a,b)=>a.title.localeCompare(b.title, 'en'));
 const filters=["All",...categories].map((c,i)=>'<button type="button" class="filter" aria-pressed="'+(i===0)+'" data-category="'+esc(i===0?"__all":c)+'">'+esc(c)+'</button>').join("");
 const gallery=items.map(t=>'<a class="tile" data-goals="'+esc(t.goals.join("|"))+'" href="tools/'+t.slug+'/index.html"><div class="tile-copy"><div class="name">'+esc(t.title)+'</div><p class="desc">'+esc(t.subtitle)+'</p>'+'</div><div class="symbol"><img src="tools/'+t.slug+'/'+t.icon+'" alt=""></div></a>').join("");
 const filterScript='<script>(()=>{const controls=[...document.querySelectorAll(".filter")];const cards=[...document.querySelectorAll(".tile")];controls.forEach(b=>b.addEventListener("click",()=>{controls.forEach(c=>c.setAttribute("aria-pressed",String(c===b)));cards.forEach(card=>card.hidden=b.dataset.category!=="__all"&&!card.dataset.goals.split("|").includes(b.dataset.category))}))})();</script>';
-const about='<section class="about" id="about"><h2>About Proof Sprint</h2><p>Hi, I’m Pragati Sinha. I like making complex things easier to think about.</p><p>Proof Sprint is where I share some of the ways of thinking I’ve found useful in my work. I’ve turned them into tools you can pick up, adapt and make your own.</p><p><a href="'+linkedin+'">Connect with me on LinkedIn</a></p></section>';
-const home='<section class="intro"><h1>Tools for Thinking</h1><p>'+esc(titleLine)+'</p><p class="byline">By Pragati Sinha</p><p class="philosophy">Think of these tools as highway signs, not GPS. They help you notice what matters and where to look next. You decide the route.</p></section><section id="tools" aria-label="Browse tools"><div class="filters" role="group" aria-label="Choose what you want to do">'+filters+'</div><div class="gallery">'+gallery+'</div></section>'+about+filterScript;
+const about='<section class="about" id="about"><img class="about-portrait" src="assets/pragati-sinha.webp" alt="Pragati Sinha" width="112" height="112" loading="lazy"><div class="about-copy"><h2>Hi, I’m Pragati.</h2><p>I like making complex things easier to think about.</p><p>Proof Sprint is where I share some of the ways of thinking I’ve found useful in my work. I’ve turned them into tools you can pick up, adapt and make your own.</p><p><a href="'+linkedin+'">Connect with me on LinkedIn</a></p></div></section>';
+const home='<section class="intro"><h1>Tools for Thinking</h1><p>'+esc(titleLine)+'</p><p class="byline">By <a href="'+linkedin+'">Pragati Sinha</a></p><p class="philosophy">Think highway signs, not GPS. They point. You drive.</p></section><section id="tools" aria-label="Browse tools"><div class="filters" role="group" aria-label="Choose what you want to do">'+filters+'</div><div class="gallery">'+gallery+'</div></section>'+about+filterScript;
 await fs.writeFile(path.join(out,"index.html"),layout("Proof Sprint | Tools for Thinking",titleLine,home,"./"));
 for(const t of items){
   const pageCount=2+Number(t.detailed)+t.extraCanvas.length+t.examples.length+Number(t.reference);

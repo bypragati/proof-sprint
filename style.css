@@ -84,3 +84,10 @@ dialog .preview-note{font-size:13px;margin-top:20px}
 .intro p.philosophy{font-size:16px;line-height:1.55;margin-top:18px;max-width:660px}
 .toolhead p.make-own{font-size:15px;line-height:1.55;margin-top:14px;color:var(--muted)}
 .toolhead p.make-own strong{color:var(--ink)}
+
+/* Author portrait and simple byline link, on the homepage only. */
+.intro .byline a{color:inherit}
+.about{display:flex;align-items:flex-start;gap:24px;max-width:720px}
+.about-portrait{display:block;width:112px;height:112px;flex:0 0 112px;border-radius:50%;object-fit:cover}
+.about-copy{min-width:0;flex:1}
+@media(max-width:480px){.about{flex-direction:column;gap:16px}.about-portrait{width:96px;height:96px;flex:none}}

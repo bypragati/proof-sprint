@@ -81,7 +81,8 @@ dialog .preview-note{font-size:13px;margin-top:20px}
 .preview-full-size{display:block;margin:6px 0 10px;text-align:right;font-size:13px;color:var(--muted)}
 
 /* Thinking tools guide judgment, rather than prescribe a route. */
-.intro p.philosophy{font-size:16px;line-height:1.55;margin-top:18px;max-width:660px}
+.intro p.philosophy{font-size:16px;line-height:1.55;margin-top:24px;max-width:660px;border-left:3px solid var(--sage);padding:2px 0 2px 14px}
+.intro p.philosophy strong{display:block;color:var(--ink)}
 .toolhead p.make-own{font-size:15px;line-height:1.55;margin-top:14px;color:var(--muted)}
 .toolhead p.make-own strong{color:var(--ink)}
 

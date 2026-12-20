@@ -1,6 +1,6 @@
-# Glossary on “Steroids”
+# Context Glossary
 
-*Gather and connect scattered business knowledge.*
+*Capture the business context behind key terms.*
 
 Categories: Understand
 Context: When business knowledge lives in many places
@@ -11,14 +11,14 @@ The first few weeks at a new company can feel chaotic. You're trying to make sen
 
 One habit that has helped me: start with a glossary, but don't stop at definitions.
 
-A glossary on “steroids” brings those pieces together in one table. Each row is a term. Read across to see what it means, the rules that apply, known exceptions and where to find more information.
+The Context Glossary goes beyond definitions. Each row captures a term, what it means in your business, the rules that apply and when those rules don’t apply. It helps you understand why the term matters and how to use it in your work.
 
 ## How to use it
 
 Start with a few terms you keep hearing or reading. Add one row per term. Fill in what you know and build on it as you learn.
 
 - **Term and business meaning:** What does it mean here? Include aliases, acronyms or different meanings across teams.
-- **Business rules:** What must be true? What rules apply?
+- **Business rules:** What must be true? What rules shape the meaning or use of this term?
 - **Exceptions and edge cases:** When does the usual rule not apply? What happens instead? What unusual cases are known?
 - **Related terms:** Link to other rows and build a shared vocabulary.
 - **Sources:** Link to the exact documents or sections that support the rules.
@@ -32,11 +32,11 @@ A definition tells you what a word means. It doesn't tell you how the business w
 
 Imagine the definition of an active customer lives in a reporting guide, the exceptions in a billing policy, and the exception paths in a process map.
 
-All three documents exist. But the connections between them are not explicit.
+All three documents exist. But without the rules and exceptions, you may not know who actually counts as an active customer. For example, a customer with an overdue payment might still count during a grace period.
 
-The glossary helps establish those connections. It reduces how much business context people, and AI systems, must piece together from scattered documentation.
+This matters even more when AI uses business documents. A definition alone may not give it enough context to apply a rule correctly. The glossary makes that context easier for people and AI to find and use.
 
-It does not replace the source documents. Make the approved entries and sources available to the AI. Mark what you do not know.
+Keep the source documents. Make approved entries and their sources available to AI. Mark what you do not know.
 
 ## The tool
 
@@ -46,10 +46,10 @@ It does not replace the source documents. Make the approved entries and sources 
 
 ## Guide
 
-![One-page guide for connecting scattered business knowledge through a living glossary.](guide.png)
+![One-page guide for capturing the business meaning, rules and exceptions behind key terms.](guide.png)
 
 ## Worked example
 
-![First three rows of a connected glossary: active customer, active subscription and payment grace period, showing rules, exceptions, links and gaps.](example-1.png)
+![First three rows of the Context Glossary: active customer, active subscription and payment grace period, showing rules, exceptions, links and gaps.](example-1.png)
 
-![Three more connected rows for free trial, overdue payment and suspended subscription, continuing the same glossary and source references.](example-2.png)
+![Three more rows of the Context Glossary for free trial, overdue payment and suspended subscription, continuing the same glossary and source references.](example-2.png)

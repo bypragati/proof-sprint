@@ -1,4 +1,4 @@
-# 10-Line Use Case
+# AI Use Case Brief
 
 *Define a concrete AI use case.*
 
@@ -11,7 +11,7 @@ Context: When you have an AI idea worth exploring
 
 A use case describes a specific situation: what starts it, who does what, and how AI might help.
 
-The 10-Line Use Case helps you turn one pain point into a short sketch that others can react to. It's a way to make an idea tangible before investing in it.
+The AI Use Case Brief uses ten short prompts to turn one pain point into a use case that others can react to. It makes the idea tangible before you invest in it.
 
 ## How to use it
 

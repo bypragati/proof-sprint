@@ -42,17 +42,17 @@ def footer(c,kind):
     line(c,24,583,768,583)
     text(c,24,597,'Proof Sprint by Pragati Sinha | Free to use, not for resale | proofsprint.com',7.7,color=MUTED)
     text(c,768,597,kind,7.7,color=MUTED,align='right')
-TITLE='Glossary on “Steroids”'
-SUBTITLE='Gather and connect scattered business knowledge.'
+TITLE='Context Glossary'
+SUBTITLE='Capture the business context behind key terms.'
 def guide(c):
     line(c,24,18,41,18,SAGE,1.8);text(c,24,31,'TOOLS FOR THINKING',8.7,True,SAGE)
     text(c,24,56,TITLE,25,True);text(c,24,73,SUBTITLE,11,False,MUTED)
     line(c,24,89,768,89,SAGE,.8);line(c,316,109,316,487,LINE,.6)
     y=116
     for t,b in [
-        ('What it helps you do','Bring scattered business knowledge together, one term at a time. Connect meanings, rules, exceptions, related terms and the sources that explain them.'),
+        ('What it helps you do','Capture more than definitions. Bring together the meanings, business rules, exceptions, related terms and sources that help you understand a term and apply it correctly.'),
         ('When to use it','When you are new to a company or team and trying to make sense of its language, people and processes. Also useful for gathering business context for AI.'),
-        ('Example','“Active customer” may be defined in a reporting guide, with exceptions in a billing policy and exception paths in a process map. Connect all three.'),
+        ('Example','“Active customer” may be defined in a reporting guide. A billing policy explains who counts during a grace period; a process map shows what happens when it ends.'),
         ('Where to keep it','Use a shared spreadsheet, document or wiki. Start small and keep adding rows.')
     ]:
         text(c,24,y,t,15,True);y=block(c,24,y+19,b,273,11,14.4)+13
@@ -60,14 +60,14 @@ def guide(c):
     text(c,338,116,'A way to work through it',16,True);y=144
     for n,(t,b) in enumerate([
         ('Start with a few terms','Create one row for each term you keep hearing or reading. Record what it means here. Include aliases and acronyms; note differences across teams.'),
-        ('Connect what you learn','Capture rules and known exceptions as you come across them. Link related terms to their rows and each rule to its exact source. You do not need every answer at once.'),
+        ('Capture the context','Record the rules that shape each term, when they do not apply and what happens instead. Link related terms to their rows and each rule to its exact source. You do not need every answer at once.'),
         ('Keep it current','Record questions, gaps or conflicting rules instead of guessing. Check with the people who know, and update the table as you learn. Share approved entries and relevant source documents with AI when needed.')
     ],1):
         text(c,338,y,f'{n:02d}',11,True,SAGE);text(c,368,y,t,14,True);y=block(c,368,y+19,b,400,10.9,14.1)+12
     assert y<491
     line(c,24,505,768,505,SAGE,.8)
     text(c,24,525,'A definition is a starting point.',14,True)
-    assert block(c,24,543,'All the documents may exist without the connections between them being clear. The glossary connects the pieces of business context that people and AI would otherwise have to find and interpret.',744,10.7,13.2)<578
+    assert block(c,24,543,'A definition is not enough to apply a business rule correctly. Capture the rules and exceptions alongside the meaning so people and AI have the context they need. Keep the source documents.',744,10.7,13.2)<578
     footer(c,'Guide | 1 of 4');c.showPage()
 
 columns=[
@@ -121,7 +121,7 @@ example_rows=[
 def tool(c,example=False,part=1):
     text(c,24,34,TITLE,23,True);text(c,24,51,SUBTITLE,10.7,False,MUTED)
     text(c,768,27,'Add one row per term.',10,True,INK,'right')
-    text(c,768,42,'Connect rules and sources as you learn.',9.5,False,MUTED,'right')
+    text(c,768,42,'Capture rules, exceptions and sources.',9.5,False,MUTED,'right')
     if example:text(c,768,56,f'Fictional worked example | {part} of 2',9,False,TERR,'right')
     line(c,24,66,768,66,SAGE,.8)
     x0=24;top=74;header=80;row_h=133

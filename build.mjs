@@ -12,10 +12,17 @@ const categoryOrder=["Understand","Plan","Evaluate","Improve"];
 const linkedin="https://www.linkedin.com/in/pragatisinha";
 const titleLine="Practical frameworks for making complex things easier to think through.";
 const entries=(await fs.readdir(path.join(root,"tools"),{withFileTypes:true})).filter(e=>e.isDirectory()).sort((a,b)=>a.name.localeCompare(b.name));
+// Keep the source folders and old public links stable when a tool is renamed.
+const renamedTools={
+  "10-line-use-case":{slug:"ai-use-case-brief",legacyDownload:"10-Line Use Case Guide and Tool.pdf"},
+  "glossary-on-steroids":{slug:"context-glossary",legacyDownload:"Glossary on Steroids Guide and Tool.pdf"}
+};
 const items=[];
 for(const e of entries){
   if(!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(e.name))throw Error("Invalid folder name: "+e.name);
-  const folder=path.join(root,"tools",e.name), dest=path.join(out,"tools",e.name);
+  const rename=renamedTools[e.name];
+  const slug=rename?.slug||e.name;
+  const folder=path.join(root,"tools",e.name), dest=path.join(out,"tools",slug);
   const source=(await fs.readFile(path.join(folder,"README.md"),"utf8")).replace(/\r\n/g,"\n");
   const first=source.match(/^# ([^\n]+)\n+\*([^\n]+)\*\s*\n/);
   if(!first)throw Error("Missing title or subtitle in "+e.name);
@@ -59,7 +66,7 @@ for(const e of entries){
   }
   for(const f of refs){if(!files.includes(f))throw Error("Missing asset "+e.name+"/"+f);await fs.copyFile(path.join(folder,f),path.join(dest,f))}
   await fs.copyFile(path.join(folder,"canvas.pdf"),path.join(dest,downloadName));
-  items.push({slug:e.name,title,subtitle,goals,context,icon,coverAlt,guideAlt,detailAlt,detailed,extraCanvas,examples,reference,referenceAlt,promptCount,leanCaption,downloadName,body,canvasWidth,canvasHeight});
+  items.push({slug,legacySlug:rename?e.name:null,legacyDownload:rename?.legacyDownload,title,subtitle,goals,context,icon,coverAlt,guideAlt,detailAlt,detailed,extraCanvas,examples,reference,referenceAlt,promptCount,leanCaption,downloadName,body,canvasWidth,canvasHeight});
 }
 function layout(title,desc,main,base){
   return '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="'+esc(desc)+'"><title>'+esc(title)+'</title><link rel="stylesheet" href="'+base+'style.css"></head><body><div class="wrap"><header class="topbar"><a class="brand" href="'+base+'index.html"><span class="brandmark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Proof Sprint</a><nav aria-label="Main navigation"><a href="'+base+'index.html#tools">Tools</a><a href="'+base+'index.html#about">About</a></nav></header><main>'+main+'</main><footer class="footer"><a href="'+base+'index.html">Proof Sprint</a><span>Created by Pragati Sinha</span></footer></div></body></html>';
@@ -86,6 +93,15 @@ for(const t of items){
   const related=items.filter(x=>x.slug!==t.slug&&sharedGoals(x)>0).sort((a,b)=>sharedGoals(b)-sharedGoals(a)||a.title.localeCompare(b.title)).slice(0,3);
   const more=related.length?'<section class="related" aria-labelledby="related-heading"><h2 id="related-heading">More to explore</h2><ul>'+related.map(x=>'<li><a href="../'+x.slug+'/index.html">'+esc(x.title)+'</a><p>'+esc(x.subtitle)+'</p></li>').join("")+'</ul></section>':"";
   const body=head+download+previews+'<article>'+marked.parse(t.body)+more+'</article>';
-  await fs.writeFile(path.join(out,"tools",t.slug,"index.html"),layout(t.title+" | Proof Sprint",t.subtitle,body,"../../"));
+  const publishedFolder=path.join(out,"tools",t.slug);
+  await fs.writeFile(path.join(publishedFolder,"index.html"),layout(t.title+" | Proof Sprint",t.subtitle,body,"../../"));
+  // Old article URLs redirect to the new name. Old image and PDF URLs remain usable.
+  if(t.legacySlug){
+    const legacyFolder=path.join(out,"tools",t.legacySlug);
+    await fs.cp(publishedFolder,legacyFolder,{recursive:true});
+    await fs.copyFile(path.join(publishedFolder,t.downloadName),path.join(legacyFolder,t.legacyDownload));
+    const target="../"+t.slug+"/index.html",canonical="https://proofsprint.com/tools/"+t.slug+"/";
+    await fs.writeFile(path.join(legacyFolder,"index.html"),'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="canonical" href="'+canonical+'"><meta http-equiv="refresh" content="0; url='+target+'"><title>'+esc(t.title)+' | Proof Sprint</title></head><body><p><a href="'+target+'">'+esc(t.title)+'</a></p></body></html>');
+  }
 }
 console.log("Generated "+items.length+" tools. Active filters: "+categories.join(", "));

@@ -42,7 +42,7 @@ def footer(c,kind):
     line(c,24,583,768,583)
     text(c,24,597,'Proof Sprint by Pragati Sinha | Free to use, not for resale | proofsprint.com',7.7,color=MUTED)
     text(c,768,597,kind,7.7,color=MUTED,align='right')
-TITLE='10-Line Use Case'
+TITLE='AI Use Case Brief'
 SUBTITLE='Define a concrete AI use case.'
 def header(c,example=False):
     text(c,24,34,TITLE,23,True);text(c,24,51,SUBTITLE,10.7,False,MUTED)
@@ -75,7 +75,7 @@ def guide(c):
     line(c,24,89,768,89,SAGE,.8);line(c,316,109,316,487,LINE,.6)
     y=116
     for title,body in [
-        ('What it helps you do','Turn one pain point into a use case that people can picture, discuss and refine. A use case describes what starts a situation, who does what, and how AI might help.'),
+        ('What it helps you do','Use ten short prompts to turn one pain point into a use case people can picture, discuss and refine. A use case describes what starts a situation, who does what, and how AI might help.'),
         ('When to use it','When you have a specific pain point and an AI idea worth exploring. Before designing a pilot or committing to a solution.'),
         ('Who to involve','People familiar with the process and those who may help build or test the idea.'),
         ('Example','Sorting support tickets: rather than saying “AI for support,” show how a new ticket is routed today and what AI might do differently.')

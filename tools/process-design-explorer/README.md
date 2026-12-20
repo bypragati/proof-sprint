@@ -1,6 +1,6 @@
 # Process Design Explorer
 
-*Map what must be true to achieve an outcome.*
+*What must be true to achieve the outcome we want?*
 
 Categories: Plan | Improve
 
@@ -10,7 +10,7 @@ When we design a process, it's tempting to start with the steps. We draw a flow,
 
 The Process Design Explorer helps you do that thinking first. Start with the outcome you want. Work backwards to uncover what must be true for that outcome to be possible. Then look for ways to meet those needs without adding more work than necessary.
 
-Suppose your goal is this: an eligible customer receives the correct refund promptly. The customer must be eligible, the amount must be correct, the money must reach them and it must arrive on time. These are conditions, not steps in a process. Knowing the original purchase may help establish both eligibility and the refund amount. You may only need to establish it once.
+Suppose your goal is this: an eligible customer receives the correct refund promptly. The customer must be eligible, the amount must be correct, the money must reach them, and it must arrive on time. These are conditions. A process may use a step like checking a receipt to meet one of them. Knowing the original purchase may help establish both eligibility and the refund amount. You may only need to establish it once.
 
 Use the map before designing a new process or rethinking an existing one from the ground up.
 
@@ -18,7 +18,7 @@ Use the map before designing a new process or rethinking an existing one from th
 
 ### Define the outcome
 
-What are you trying to achieve? Why does it matter? What must we preserve? For a refund, you may want to reduce the wait without losing accuracy, fraud controls or customer trust.
+What are you trying to achieve? Why does it matter? What must we preserve? For a refund, you may want to reduce the wait without losing accuracy, fraud controls, or customer trust.
 
 ### Work backwards
 
@@ -47,7 +47,7 @@ Connect ideas to the conditions they relate to. Some conditions may turn out to 
 
 **What must be true is not the same as how we make it true.**
 
-We often introduce new processes, systems or automation without retiring the work they were meant to replace. Old reports, spreadsheets, approvals and checks can live on alongside their replacements. That is one way process debt builds up. Designing new work is also a chance to remove old work.
+We often introduce new processes, systems, or automation without retiring the work they were meant to replace. Old reports, spreadsheets, approvals, and checks can live on alongside their replacements. That is one way process debt builds up. Designing new work is also a chance to remove old work.
 
 The map is not the process itself. It helps you discover how it could be designed before drawing the first step.
 
@@ -63,4 +63,4 @@ The map is not the process itself. It helps you discover how it could be designe
 
 ## Worked example
 
-![Illustrative customer refund outcome, connected conditions including shared purchase information, and ideas for simpler design.](example.png)
+![Customer refund outcome, connected conditions including shared purchase information, and ideas for simpler design.](example.png)

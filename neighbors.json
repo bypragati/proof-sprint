@@ -1,0 +1,79 @@
+{
+  "ai-use-case-brief": [
+    "requirements-compass",
+    "ai-pilot-canvas",
+    "solution-field-map"
+  ],
+  "ai-pilot-canvas": [
+    "ai-use-case-brief",
+    "invisible-work-canvas",
+    "ai-safety-card"
+  ],
+  "ai-safety-card": [
+    "ai-pilot-canvas",
+    "context-glossary"
+  ],
+  "behavior-lens": [
+    "requirements-compass",
+    "solution-field-map",
+    "behind-the-bottleneck"
+  ],
+  "behind-the-bottleneck": [
+    "process-gate",
+    "process-audit-canvas",
+    "behavior-lens"
+  ],
+  "bye-canvas": [
+    "hi-canvas",
+    "context-glossary"
+  ],
+  "context-glossary": [
+    "hi-canvas",
+    "bye-canvas",
+    "ai-use-case-brief"
+  ],
+  "hi-canvas": [
+    "bye-canvas",
+    "context-glossary"
+  ],
+  "invisible-work-canvas": [
+    "pivot-radar",
+    "scope-check",
+    "ai-pilot-canvas"
+  ],
+  "pivot-radar": [
+    "invisible-work-canvas",
+    "scope-check",
+    "solution-field-map"
+  ],
+  "process-audit-canvas": [
+    "process-gate",
+    "behind-the-bottleneck",
+    "behavior-lens"
+  ],
+  "process-design-explorer": [
+    "process-gate",
+    "process-audit-canvas",
+    "solution-field-map"
+  ],
+  "process-gate": [
+    "process-design-explorer",
+    "process-audit-canvas",
+    "behind-the-bottleneck"
+  ],
+  "requirements-compass": [
+    "behavior-lens",
+    "solution-field-map",
+    "scope-check"
+  ],
+  "scope-check": [
+    "requirements-compass",
+    "pivot-radar",
+    "invisible-work-canvas"
+  ],
+  "solution-field-map": [
+    "requirements-compass",
+    "behavior-lens",
+    "pivot-radar"
+  ]
+}

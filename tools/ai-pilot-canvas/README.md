@@ -1,9 +1,9 @@
 # AI Pilot Canvas
 
-*Find out whether an AI solution is worth a larger investment.*
+*Is this AI pilot worth a bigger investment?*
 
 Categories: Evaluate
-Context: Before, during and after an AI pilot
+Context: Before, during, and after an AI pilot
 Detailed prompts: 43
 Lean caption: Space to think and work through a pilot.
 
@@ -37,7 +37,7 @@ Before expanding, we may need to see how it handles more varied requests and whe
 
 Agree on what would be good enough for each decision before you start.
 
-The learning loop brings you back to the assumptions you started with. What has the evidence taught you? Does it make sense to continue, change direction or stop?
+The learning loop brings you back to the assumptions you started with. What has the evidence taught you? Does it make sense to continue, change direction, or stop?
 
 You don't need all the answers before you begin. Some questions may simply help you see what you need to find out.
 
@@ -45,13 +45,13 @@ Use the lean canvas to think and work through the pilot. The detailed version ha
 
 ## Worth remembering
 
-A pilot is an opportunity to learn, not simply to build something smaller.
+A pilot can save you a lot of work, even if you scrap the idea. What did you learn that changed your mind?
 
 ## The tool
 
 [Download the printable PDF](canvas.pdf)
 
-![ AI Pilot Canvas with baseline, readiness, pilot, implementation and learning loop, including success signals and failure points. ](canvas.png)
+![ AI Pilot Canvas with baseline, readiness, pilot, implementation, and learning loop, including success signals and failure points. ](canvas.png)
 
 ## Guide
 
@@ -59,4 +59,4 @@ A pilot is an opportunity to learn, not simply to build something smaller.
 
 ## Detailed canvas
 
-![ Detailed AI Pilot Canvas with 43 questions across baseline, readiness, pilot, implementation and learning loop. ](detailed.png)
+![ Detailed AI Pilot Canvas with 43 questions across baseline, readiness, pilot, implementation, and learning loop. ](detailed.png)

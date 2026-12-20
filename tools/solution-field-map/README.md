@@ -1,70 +1,43 @@
 # Solution Field Map
 
-*Explore different ways to solve the same problem.*
+*What other ways could we solve this problem?*
 
 Categories: Plan
 Context: When exploring possible solutions
 
 ## What is it?
 
-By the time a problem reaches a delivery team, someone may have already decided on a solution. The conversation then becomes about how to make it work, not whether it is the right approach.
+Sometimes a team gets the solution along with the problem. “Leads sit for hours. Can we get the system to assign them?”
 
-The Solution Field Map helps you explore both the type of change you could make and how far you could go. You might discover that a small process change is enough, or that a more ambitious technical solution is worth exploring.
+Suppose the real gap is that nobody owns a lead when it comes in. You could put one rep in charge each day. You could set a rule that reps have 30 minutes to accept a lead before it goes to someone else. Or you could have the CRM assign leads to reps who are free.
 
-Suppose you've found that sales leads go unanswered because it's unclear who owns them. You could put one sales rep in charge of unassigned leads each day (People fix), introduce a rule that leads must be accepted within 30 minutes or reassigned (Process fix), or configure the CRM to automatically assign leads to available reps (Technology fix).
-
-The map gives you a way to explore these possibilities before settling on one.
+The Solution Field Map helps you explore what could change and how far you could go.
 
 ## How to use it
 
-Write the problem you have evidence for in the Validated Problem Statement field. If you're still working out what the real problem is, you may not be ready to choose a solution.
+**Name the problem.** Write down what you have evidence for. In our example, leads go unanswered because nobody knows who should pick them up.
 
-The rows show three ways you could address the problem: **People, Process and Technology.** The columns show how ambitious each proposed change is, from a small adjustment to a more fundamental change in how work gets done.
+**Explore the options.** The rows show what could change. The columns show how far you could go. Place one idea per note. You can have several in a box or leave it empty.
 
-- **Safe Bet:** A small change or step forward.
-- **Stretch Goal:** A more substantial change to the way things work today.
-- **North Star:** A more ambitious vision of what could be possible.
+Sometimes the easiest place to start is the North Star. Ask people what they’d ideally like to achieve. Put that on the map.
 
-Write one solution idea per note and place it in the box where its solution type and ambition level meet. Each box can hold multiple notes. Explore all nine boxes before narrowing your options, but don't feel you have to fill every box.
+Then work backwards. If that's out of reach today, what would still make a real difference? That's a Stretch Goal. What smaller change could you try with what you have? That's a Safe Bet.
 
-Some ideas may fit more than one box. Put them where they fit best or split them into parts.
+Try that conversation across people, process, and technology. A team that wants a system to route leads in real time might be able to test the idea by putting one rep in charge of the queue each day.
 
-For example, in the Process row, a Safe Bet could be a daily check of unassigned leads. A Stretch Goal might involve changing how leads are assigned and escalated. A North Star could involve rethinking the handoff between marketing and sales altogether.
+**Choose one lens.** Are we able to do it (feasibility)? Do we want to (appetite)? How sure are we it'll work (confidence)? Pick the question that matters most today. Use that same question to tag each idea green, yellow, or red.
 
-Once you've mapped your ideas, choose one lens based on what matters most to your project:
-
-- **Feasibility:** Can we make this change with the time and resources available?
-- **Appetite:** Are people willing to make this change?
-- **Confidence:** How sure are we that this change will solve the problem?
-
-Use green, yellow and red traffic-light tags to reflect the team's assessment of each idea through the chosen lens. The tool provides guidance on what each color means. Apply the same lens across the entire map.
-
-Just because you can imagine a solution doesn't mean it's possible or practical right now. The traffic-light tags help bring those concerns into the discussion. If an idea is red for feasibility, ask what would need to change to make it possible rather than dismissing it outright.
-
-Take a moment to look at the map as a whole. Are all your ideas in the Technology row? Have you overlooked smaller changes? Is everything green? What might that tell you about the team's thinking?
-
-Use what the map reveals to decide which ideas deserve further investigation or testing before committing to a solution.
+If an idea is red, ask what would have to change to make it possible. If everything is green, did you give yourselves room to be ambitious?
 
 ## Worth remembering
 
-The traffic-light colors aren't a ranking, and the North Star isn't automatically the "best" solution to every problem.
-
-The aim isn't to fill nine boxes. It's to notice the possibilities you may not have considered. If an entire row or column is empty, ask whether there really are no useful options there or whether the team simply hasn't explored them.
-
-You can use this for a change plan, too. For example, if people aren't using a new system, explore whether the better response is to change a process, help people build a skill or improve the system itself.
-
-If you are still unsure which problem deserves attention, the [Requirements Compass](../requirements-compass/index.html) can help. If you know the problem but haven't yet understood what's causing it, the [Behavior Lens](../behavior-lens/index.html) can help you investigate further.
-
-## Solution Field Map elsewhere
-
-- [The Solution Field Map: Stress Test Your Options Before You Build](https://medium.com/analysts-corner/the-solution-field-map-stress-test-your-options-before-you-build-1b879b15bafc) (Medium)
-- [The Change Manager's Real Job (and Why Most Get It Wrong)](https://medium.com/analysts-corner/the-change-managers-real-job-and-why-most-get-it-wrong-f37d088902af) (Medium, applying the tools to change plans)
+Look at the empty spaces. If every idea sits in the technology row, what might you have missed about the people or the process?
 
 ## The tool
 
 [Download the printable PDF](canvas.pdf)
 
-![Nine-cell grid with People, Process and Technology rows and Safe Bet, Stretch Goal and North Star columns, with a separate color tag legend.](canvas.png)
+![Nine-cell grid with People, Process, and Technology rows and Safe Bet, Stretch Goal, and North Star columns, with a separate color tag legend.](canvas.png)
 
 ## Guide
 

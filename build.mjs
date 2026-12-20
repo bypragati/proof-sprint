@@ -40,6 +40,7 @@ for(const e of entries){
   const guideAlt=alt("guide.png",title+" guide");
   const detailed=files.includes("detailed.png");
   const detailAlt=detailed?alt("detailed.png",title+" detailed canvas"):"";
+  const extraCanvas=files.filter(f=>/^canvas-part-[0-9]+\.png$/.test(f)).sort((a,b)=>Number(a.match(/\d+/)[0])-Number(b.match(/\d+/)[0])).map(f=>({file:f,alt:alt(f,title+" continued")}));
   const reference=files.includes("reference.png");
   const referenceAlt=reference?alt("reference.png",title+" visual reference"):"";
   const examples=files.filter(f=>/^example(?:-[a-z0-9]+)*\.png$/.test(f)).sort().map(f=>({file:f,alt:alt(f,title+" worked example")}));
@@ -51,14 +52,14 @@ for(const e of entries){
   if(headings.filter(h=>h==="Worth remembering").length>1)throw Error("Repeated takeaway in "+e.name);
   // Keep decorative title quotation marks out of download filenames; preserve existing links.
   const downloadName=title.replace(/[“”]/g,"")+" Guide and Tool.pdf";
-  const refs=new Set(["canvas.png","guide.png",icon,...(detailed?["detailed.png"]:[]),...(reference?["reference.png"]:[]),...examples.map(e=>e.file)]);
+  const refs=new Set(["canvas.png","guide.png",icon,...(detailed?["detailed.png"]:[]),...(reference?["reference.png"]:[]),...extraCanvas.map(e=>e.file),...examples.map(e=>e.file)]);
   for(const match of body.matchAll(/\]\(([^)]+)\)/g)){
     const ref=match[1].trim();
     if(/^[a-zA-Z0-9_.-]+\.(?:png|jpg|jpeg|webp|svg|pdf)$/i.test(ref))refs.add(ref);
   }
   for(const f of refs){if(!files.includes(f))throw Error("Missing asset "+e.name+"/"+f);await fs.copyFile(path.join(folder,f),path.join(dest,f))}
   await fs.copyFile(path.join(folder,"canvas.pdf"),path.join(dest,downloadName));
-  items.push({slug:e.name,title,subtitle,goals,context,icon,coverAlt,guideAlt,detailAlt,detailed,examples,reference,referenceAlt,promptCount,leanCaption,downloadName,body,canvasWidth,canvasHeight});
+  items.push({slug:e.name,title,subtitle,goals,context,icon,coverAlt,guideAlt,detailAlt,detailed,extraCanvas,examples,reference,referenceAlt,promptCount,leanCaption,downloadName,body,canvasWidth,canvasHeight});
 }
 function layout(title,desc,main,base){
   return '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="'+esc(desc)+'"><title>'+esc(title)+'</title><link rel="stylesheet" href="'+base+'style.css"></head><body><div class="wrap"><header class="topbar"><a class="brand" href="'+base+'index.html"><span class="brandmark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Proof Sprint</a><nav aria-label="Main navigation"><a href="'+base+'index.html#tools">Tools</a><a href="'+base+'index.html#about">About</a></nav></header><main>'+main+'</main><footer class="footer"><a href="'+base+'index.html">Proof Sprint</a><span>Created by Pragati Sinha</span></footer></div></body></html>';
@@ -72,15 +73,15 @@ const about='<section class="about" id="about"><h2>About Proof Sprint</h2><p>Hi,
 const home='<section class="intro"><h1>Tools for Thinking</h1><p>'+esc(titleLine)+'</p><p class="byline">By Pragati Sinha</p></section><section id="tools" aria-label="Browse tools"><div class="filters" role="group" aria-label="Choose what you want to do">'+filters+'</div><div class="gallery">'+gallery+'</div></section>'+about+filterScript;
 await fs.writeFile(path.join(out,"index.html"),layout("Proof Sprint | Tools for Thinking",titleLine,home,"./"));
 for(const t of items){
-  const pageCount=2+Number(t.detailed)+t.examples.length+Number(t.reference);
+  const pageCount=2+Number(t.detailed)+t.extraCanvas.length+t.examples.length+Number(t.reference);
   const exampleLabel=t.examples.length===1?"worked example":t.examples.length===2?"two worked example views":t.examples.length+" worked example views";
-  const pack=t.detailed?("One-page guide, lean canvas, detailed canvas"+(t.examples.length?", "+exampleLabel:"")):(t.examples.length?"One-page guide, tool and "+exampleLabel:"One-page guide and tool");
+  const pack=t.extraCanvas.length?("One-page guide, "+(1+t.extraCanvas.length)+"-part canvas"+(t.examples.length?" and "+exampleLabel:"")):t.detailed?("One-page guide, lean canvas, detailed canvas"+(t.examples.length?", "+exampleLabel:"")):(t.examples.length?"One-page guide, tool and "+exampleLabel:"One-page guide and tool");
   const pages=pageCount+" pages · "+(t.reference?pack.replace(/ and (?=[^,]+$)/,", ")+" and visual reference":pack);
   const download='<div class="download-row"><a class="download" href="'+encodeURIComponent(t.downloadName)+'" download="'+esc(t.downloadName)+'">Download PDF</a><span class="note">'+pages+'</span></div>';
   const head='<header class="toolhead"><a class="back" href="../../index.html#tools">← All tools</a><h1>'+esc(t.title)+'</h1><p>'+esc(t.subtitle)+'</p>'+'<div class="scope-meta">By Pragati Sinha</div></header>';
   // Multi-view examples benefit from an ordinary link to the full-resolution preview on phones.
   const fullSize=(file,label)=>(t.examples.length>1||t.canvasWidth>=2400)?'<a class="preview-full-size" href="'+esc(file)+'" aria-label="View full size: '+esc(label)+'">View full size</a>':"";
-  const previews='<section class="pack-preview" aria-label="Preview the tool and guide"><figure><img src="canvas.png" alt="'+esc(t.coverAlt)+'" width="'+t.canvasWidth+'" height="'+t.canvasHeight+'">'+fullSize("canvas.png",t.coverAlt)+(t.detailed?'<figcaption>Lean canvas · '+esc(t.leanCaption)+'</figcaption>':"")+'</figure><details><summary>Preview the one-page guide</summary><img src="guide.png" alt="'+esc(t.guideAlt)+'" loading="lazy">'+fullSize("guide.png",t.guideAlt)+'</details>'+(t.detailed?'<details><summary>Preview the detailed canvas'+(t.promptCount?' ('+t.promptCount+' prompts)':'')+'</summary><img src="detailed.png" alt="'+esc(t.detailAlt)+'" loading="lazy"></details>':"")+(t.examples.length?'<details><summary>Preview the worked example</summary>'+t.examples.map(e=>'<img src="'+esc(e.file)+'" alt="'+esc(e.alt)+'" loading="lazy">'+fullSize(e.file,e.alt)).join("")+'</details>':"")+(t.reference?'<details><summary>Preview the visual reference</summary><img src="reference.png" alt="'+esc(t.referenceAlt)+'" loading="lazy">'+fullSize("reference.png",t.referenceAlt)+'</details>':"")+'</section>';
+  const previews='<section class="pack-preview" aria-label="Preview the tool and guide"><figure><img src="canvas.png" alt="'+esc(t.coverAlt)+'" width="'+t.canvasWidth+'" height="'+t.canvasHeight+'">'+fullSize("canvas.png",t.coverAlt)+(t.detailed?'<figcaption>Lean canvas · '+esc(t.leanCaption)+'</figcaption>':"")+'</figure>'+t.extraCanvas.map((e,i)=>'<details><summary>Preview the canvas, part '+(i+2)+'</summary><img src="'+esc(e.file)+'" alt="'+esc(e.alt)+'" loading="lazy">'+fullSize(e.file,e.alt)+'</details>').join('')+'<details><summary>Preview the one-page guide</summary><img src="guide.png" alt="'+esc(t.guideAlt)+'" loading="lazy">'+fullSize("guide.png",t.guideAlt)+'</details>'+(t.detailed?'<details><summary>Preview the detailed canvas'+(t.promptCount?' ('+t.promptCount+' prompts)':'')+'</summary><img src="detailed.png" alt="'+esc(t.detailAlt)+'" loading="lazy"></details>':"")+(t.examples.length?'<details><summary>Preview the worked example</summary>'+t.examples.map(e=>'<img src="'+esc(e.file)+'" alt="'+esc(e.alt)+'" loading="lazy">'+fullSize(e.file,e.alt)).join("")+'</details>':"")+(t.reference?'<details><summary>Preview the visual reference</summary><img src="reference.png" alt="'+esc(t.referenceAlt)+'" loading="lazy">'+fullSize("reference.png",t.referenceAlt)+'</details>':"")+'</section>';
   const sharedGoals=x=>x.goals.filter(g=>t.goals.includes(g)).length;
   const related=items.filter(x=>x.slug!==t.slug&&sharedGoals(x)>0).sort((a,b)=>sharedGoals(b)-sharedGoals(a)||a.title.localeCompare(b.title)).slice(0,3);
   const more=related.length?'<section class="related" aria-labelledby="related-heading"><h2 id="related-heading">More to explore</h2><ul>'+related.map(x=>'<li><a href="../'+x.slug+'/index.html">'+esc(x.title)+'</a><p>'+esc(x.subtitle)+'</p></li>').join("")+'</ul></section>':"";

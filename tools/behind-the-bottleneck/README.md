@@ -53,10 +53,6 @@ Test whether a change reduces the wait or build-up without moving the problem el
 
 ![Behind the Bottleneck canvas with fields for the known bottleneck and evidence, three columns to trace demands, their effect, and possible changes, and eleven cause prompts in a reference strip below the table.](canvas.png)
 
-## Guide
-
-![One-page guide for naming a known bottleneck, tracing what holds it up and exploring possible changes.](guide.png)
-
 ## Worked example
 
 ![Sales quote review bottleneck showing five demands, their potential contribution to the queue, and ideas for changes.](example.png)

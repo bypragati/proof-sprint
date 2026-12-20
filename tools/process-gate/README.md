@@ -71,10 +71,6 @@ Process debt is the burden that builds up when we keep adding to a process witho
 
 ![A horizontal process with four steps, five gates, space for conditions below each gate, and three areas for rethinking them.](canvas.png)
 
-## Guide
-
-![One-page guide for mapping the process, brainstorming gate conditions, and exploring ways to reduce the burden.](guide.png)
-
 ## Worked example
 
 ![Equipment request at five gates, showing how eight conditions pile up before review.](example-map.png)

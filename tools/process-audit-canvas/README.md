@@ -47,10 +47,6 @@ If we save one team an hour by making every customer spend ten more minutes on a
 
 ![Five process steps across the top, with rows for internal reality, end-user reality, business impact, and Keep, Cut, or Fix decisions.](canvas.png)
 
-## Guide
-
-![One-page guide to mapping the process, examining its three lenses, and deciding what to keep, cut, or fix.](guide.png)
-
 ## Worked example
 
 ![A support ticket audit showing how a queue, standard script, and repeat review delay a repair and create extra work, with specific Keep, Cut, or Fix choices.](example.png)

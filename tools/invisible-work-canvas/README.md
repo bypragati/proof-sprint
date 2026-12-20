@@ -41,10 +41,6 @@ The point isn't to avoid all new work. It's to know what you're taking on, who w
 
 ![Invisible Work Canvas, part 2: the six-column hidden-work table, pattern check, workload summary, and decision.](canvas-part-2.png)
 
-## Guide
-
-![One-page guide to spotting hidden work and reviewing capacity, ownership, and whether the proposed change solves the problem.](guide.png)
-
 ## Worked example
 
 ![Coffee shop loyalty program example, part 1: declining visits, the proposed app, the morning queue, and three possible outcomes.](example-1.png)

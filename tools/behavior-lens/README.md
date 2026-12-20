@@ -44,10 +44,6 @@ If several sales reps keep their own spreadsheets, find out what those sheets le
 
 ![Four quadrants for inefficiencies, bottlenecks, misalignment, and workarounds. Three rings show minor, significant, and critical impact.](canvas.png)
 
-## Guide
-
-![Guide to gathering observed behavior, mapping friction, and looking for patterns worth investigating.](guide.png)
-
 ## Worked example
 
 ![Worked Behavior Lens showing manual checks, assignment delays, the use of spreadsheets, and unclear lead ownership at the sales handoff.](example.png)

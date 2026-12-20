@@ -57,10 +57,6 @@ The map is not the process itself. It helps you discover how it could be designe
 
 ![Landscape canvas with an outcome box, open space for branching and converging conditions, and six design opportunity prompts next to room for ideas.](canvas.png)
 
-## Guide
-
-![One-page guide for defining an outcome, working backwards through conditions, and exploring design opportunities.](guide.png)
-
 ## Worked example
 
 ![Customer refund outcome, connected conditions including shared purchase information, and ideas for simpler design.](example.png)

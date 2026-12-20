@@ -35,10 +35,6 @@ A brief gives you an idea to test. You still need to check whether the problem i
 
 ![Ten prompts for defining one AI use case, with the current and proposed workflows side by side.](canvas.png)
 
-## Guide
-
-![One-page guide for turning a pain point into an AI use case brief.](guide.png)
-
 ## Worked example
 
 ![Support ticket triage use case showing the people, event, problem, current steps, AI-assisted steps, data, expected value, and two success measures.](example.png)

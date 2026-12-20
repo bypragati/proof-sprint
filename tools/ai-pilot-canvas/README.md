@@ -53,10 +53,6 @@ A pilot can save you a lot of work, even if you scrap the idea. What did you lea
 
 ![ AI Pilot Canvas with baseline, readiness, pilot, implementation, and learning loop, including success signals and failure points. ](canvas.png)
 
-## Guide
-
-![ Guide to starting with a baseline, exploring AI readiness, designing a small useful pilot, considering implementation, and returning to the evidence. ](guide.png)
-
 ## Detailed canvas
 
 ![ Detailed AI Pilot Canvas with 43 questions across baseline, readiness, pilot, implementation, and learning loop. ](detailed.png)

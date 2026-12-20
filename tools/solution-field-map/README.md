@@ -39,10 +39,6 @@ Look at the empty spaces. If every idea sits in the technology row, what might y
 
 ![Nine-cell grid with People, Process, and Technology rows and Safe Bet, Stretch Goal, and North Star columns, with a separate color tag legend.](canvas.png)
 
-## Guide
-
-![Guide to exploring options across solution types and ambition, and comparing them through one consistent lens.](guide.png)
-
 ## Worked example
 
 ![Worked Solution Field Map with lead response ideas assessed through feasibility, including multiple notes in one cell and an empty cell.](example.png)

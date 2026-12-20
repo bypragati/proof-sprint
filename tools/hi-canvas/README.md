@@ -33,10 +33,6 @@ Understanding how things work is not the same as agreeing that they should work 
 
 ![Hi Canvas with five discovery areas, a first 30 days plan, and space for notes.](canvas.png)
 
-## Guide
-
-![One-page guide to learning the context, unwritten rules, and relationships of a new team.](guide.png)
-
 ## Worked example
 
 ![Hi Canvas for a new customer onboarding lead, including a manual exception check, key relationships, and first-month actions.](example.png)

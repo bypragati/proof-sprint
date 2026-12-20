@@ -48,10 +48,6 @@ The arrows suggest an order of inquiry, not a script.
 
 ![ Scope Check lean canvas showing the connected areas of inquiry from Problem Check to Value Check and back to Greenlight Check. ](canvas.png)
 
-## Guide
-
-![ Guide to exploring a proposed project, pausing to examine evidence, and distilling what the team has learned. ](guide.png)
-
 ## Detailed canvas
 
 ![ Detailed Scope Check canvas with the original prompts, arranged in their intended sequence. ](detailed.png)

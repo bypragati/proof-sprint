@@ -40,10 +40,6 @@ A reporting guide defines an active customer. A billing policy explains who coun
 
 ![A glossary table with one row per business term and columns for the local meaning, business rules, exceptions and edge cases, related terms, sources, and open questions.](canvas.png)
 
-## Guide
-
-![One-page guide for capturing the business meaning, rules and exceptions behind key terms.](guide.png)
-
 ## Worked example
 
 ![First three rows of the Context Glossary: active customer, active subscription, and payment grace period, showing rules, exceptions, links, and gaps.](example-1.png)

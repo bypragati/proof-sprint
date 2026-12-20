@@ -35,10 +35,6 @@ Stick to work, not gossip or private details. Link to records rather than copyin
 
 ![Bye Canvas with six aligned areas to capture active work, undocumented context, relationships, useful practices, friction, and advice, with a final reflection.](canvas.png)
 
-## Guide
-
-![One-page guide to passing on work and knowledge before leaving a role.](guide.png)
-
 ## Worked example
 
 ![Bye Canvas for a departing customer onboarding lead, including handover owners, key decisions, workarounds, and advice.](example.png)

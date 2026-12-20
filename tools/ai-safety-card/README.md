@@ -38,7 +38,3 @@ I'd like to test this card in practice. If you try it, I'd love to hear what you
 [Download the printable PDF](canvas.pdf)
 
 ![ AI Safety Card with urgent escalation instructions, context, observed and expected behavior, frequency, consequence, reach, and optional observations. ](canvas.png)
-
-## Guide
-
-![ Guide explaining why observations about AI matter, and when and how to report them safely. ](guide.png)

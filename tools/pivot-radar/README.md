@@ -40,10 +40,6 @@ What would it take for the organization to absorb the change? You might need mor
 
 ![Printable Pivot Radar with space for one proposed change or options for the same goal, the six change dimensions, score columns, and a blank six-axis radar chart.](canvas.png)
 
-## Guide
-
-![One-page guide to anticipating stretch before change planning, scoring against the team's current workload and interpreting radar shapes.](guide.png)
-
 ## Worked example
 
 ![Three options to reduce onboarding delays following a major system rollout, showing high technical and dependency stretch for option B and broad stretch on option C.](example.png)

@@ -42,10 +42,6 @@ Ask what that one thing would change. A wish can point to a real need. Even stro
 
 ![Four quadrants for real problems, assumed solutions, perceived constraints, and wants and wishes. Three rings show evidence strength, with strongest evidence at the center.](canvas.png)
 
-## Guide
-
-![Guide to sorting inputs by type, checking their evidence, and marking North Star priorities.](guide.png)
-
 ## Worked example
 
 ![Worked Requirements Compass showing an assumed scoring fix near the edge and an evidence-backed lead response problem tagged North Star near the center.](example.png)

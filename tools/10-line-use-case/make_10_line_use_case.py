@@ -75,18 +75,18 @@ def guide(c):
     line(c,24,89,768,89,SAGE,.8);line(c,316,109,316,487,LINE,.6)
     y=116
     for title,body in [
-        ('What it helps you do','Turn one pain point into a use case that people can picture, discuss and refine. A use case describes who does what, when, and where AI fits.'),
+        ('What it helps you do','Turn one pain point into a use case that people can picture, discuss and refine. A use case describes what starts a situation, who does what, and how AI might help.'),
         ('When to use it','When you have a specific pain point and an AI idea worth exploring. Before designing a pilot or committing to a solution.'),
         ('Who to involve','People familiar with the process and those who may help build or test the idea.'),
-        ('Example','Support ticket triage: rather than saying “AI for support,” show how a new ticket is currently routed and what AI might do differently.')
+        ('Example','Sorting support tickets: rather than saying “AI for support,” show how a new ticket is routed today and what AI might do differently.')
     ]:
         text(c,24,y,title,15,True);y=block(c,24,y+19,body,273,11,14.4)+13
     assert y<491
     text(c,338,116,'A way to work through it',16,True);y=144
     for n,(t,b) in enumerate([
         ('Name one scenario','Use prompts 1-5 to name the use case, business process, problem, actors and trigger. Choose a real event and roles, not individual names.'),
-        ('Contrast today with a possible future','In prompts 6 and 7, show three key steps today and three with AI. Use concrete actions. What would AI do? Where does a person review or take over? Think of the proposed flow as an idea to test.'),
-        ('Describe what would make it worthwhile','In prompts 8-10, name the key data sources, expected value and one or two key performance indicators (KPIs) you would watch. Mark estimates and unknowns. Check that a business colleague can picture the scenario and a builder knows what to ask next.')
+        ('Show today and with AI','In prompts 6 and 7, show three key steps today and three with AI. Use concrete actions. What would AI do? Where does a person review or take over? Think of the proposed flow as an idea to test.'),
+        ('Describe what would make it worthwhile','In prompts 8-10, name the information AI would need, expected value and one or two key performance indicators (KPIs) you would watch. Mark estimates and unknowns. Check that a business colleague can picture the scenario and a builder knows what to ask next.')
     ],1):
         text(c,338,y,f'{n:02d}',11,True,SAGE);text(c,368,y,t,14,True);y=block(c,368,y+19,b,400,10.9,14.1)+12
     assert y<491
@@ -95,11 +95,11 @@ def guide(c):
     footer(c,'Guide | 1 of 3');c.showPage()
 def tool(c,example=False):
     header(c,example)
-    field(c,24,74,350,60,1,'Use case title','Short verb phrase.','Suggest support ticket priorities',example)
-    field(c,384,74,384,60,2,'Business area / process','Where does this live?','Customer support: first-line inbox triage.',example)
-    field(c,24,141,744,61,3,'Primary problem (one sentence)','What is painful or costly about today?','Agents read and classify each ticket manually; urgent tickets can wait in the general queue.',example)
-    field(c,24,209,366,66,4,'Primary actors','Roles, not names.','Customer, first-line support agent, queue manager.',example)
-    field(c,400,209,368,66,5,'Trigger','What real event starts this use case?','A new ticket arrives in the general inbox.',example)
+    field(c,24,74,350,60,1,'Use case title','Short action phrase.','Suggest ticket type and priority',example)
+    field(c,384,74,384,60,2,'Business area / process','Which area or process is this in?','Customer support: sorting new tickets.',example)
+    field(c,24,141,744,61,3,'Primary problem (one sentence)','What problem are you trying to solve?','Agents read and classify each ticket manually; urgent tickets can wait in the general queue.',example)
+    field(c,24,209,366,66,4,'Primary actors','Which roles are involved? Not names.','Customer, support agent.',example)
+    field(c,400,209,368,66,5,'Trigger','What real event starts this use case?','A customer submits a ticket to the general inbox.',example)
     workflow(c,24,284,366,173,6,'Today: 3 key steps (as-is)','What happens now?',[
         'Agent opens and reads the new ticket.',
         'Agent assigns the issue type and priority.',
@@ -110,9 +110,9 @@ def tool(c,example=False):
         'Agent reviews and confirms or corrects the suggestion.',
         'Agent routes the ticket; uncertain cases get manual review.'
     ],example)
-    field(c,24,466,240,109,8,'Key data used','Systems, files or other sources.','Ticket text, ticket metadata, queue labels and priority rules.',example)
-    field(c,274,466,240,109,9,'Expected value','What improves if this works?','Faster triage without delaying urgent tickets.',example)
-    field(c,524,466,244,109,10,'1-2 KPIs to watch','What measures would signal progress?','• Median time from arrival to routing.\n• % of urgent tickets correctly flagged.',example)
+    field(c,24,466,240,109,8,'Key data used','What information would AI use, and from where?','Ticket text, ticket metadata, queue labels and priority rules.',example)
+    field(c,274,466,240,109,9,'Expected value','What improves if this works?','Faster ticket sorting without delaying urgent tickets.',example)
+    field(c,524,466,244,109,10,'1-2 KPIs to watch','How would you measure success?','• Median time from arrival to routing.\n• % of urgent tickets correctly flagged.',example)
     footer(c,'Worked example | 3 of 3' if example else 'Canvas | 2 of 3');c.showPage()
 if __name__=='__main__':
     c=canvas.Canvas(str(ROOT/'canvas.pdf'),pagesize=(W,H))

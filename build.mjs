@@ -1,11 +1,14 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
+import {createHash} from 'node:crypto';
 import {marked} from "./vendor/marked.mjs";
 
 const root=process.cwd(), out=path.join(root,"dist");
 await fs.rm(out,{recursive:true,force:true});
 await fs.mkdir(out,{recursive:true});
-await fs.copyFile(path.join(root,"style.css"),path.join(out,"style.css"));
+const stylesheet=await fs.readFile(path.join(root,"style.css"));
+const styleVersion=createHash("sha256").update(stylesheet).digest("hex").slice(0,12);
+await fs.writeFile(path.join(out,"style.css"),stylesheet);
 await fs.cp(path.join(root,"fonts"),path.join(out,"fonts"),{recursive:true});
 await fs.cp(path.join(root,"assets"),path.join(out,"assets"),{recursive:true});
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -77,7 +80,7 @@ for(const e of entries){
   items.push({slug,legacySlug:rename?e.name:null,legacyDownload:rename?.legacyDownload,title,subtitle,goals,context,icon,coverAlt,guideAlt,detailAlt,detailed,extraCanvas,examples,reference,referenceAlt,promptCount,leanCaption,downloadName,body,canvasWidth,canvasHeight});
 }
 function layout(title,desc,main,base){
-  return '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="'+esc(desc)+'"><title>'+esc(title)+'</title><link rel="stylesheet" href="'+base+'style.css"></head><body><div class="wrap"><header class="topbar"><a class="brand" href="'+base+'index.html"><span class="brandmark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Proof Sprint</a><nav aria-label="Main navigation"><a href="'+base+'index.html#tools">Tools</a><a href="'+base+'index.html#about">About</a></nav></header><main>'+main+'</main><footer class="footer"><a href="'+base+'index.html">Proof Sprint</a><span>Created by Pragati Sinha</span></footer></div></body></html>';
+  return '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="'+esc(desc)+'"><title>'+esc(title)+'</title><link rel="stylesheet" href="'+base+'style.css?v='+styleVersion+'"></head><body><div class="wrap"><header class="topbar"><a class="brand" href="'+base+'index.html"><span class="brandmark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Proof Sprint</a><nav aria-label="Main navigation"><a href="'+base+'index.html#tools">Tools</a><a href="'+base+'index.html#about">About</a></nav></header><main>'+main+'</main><footer class="footer"><a href="'+base+'index.html">Proof Sprint</a><span>Created by Pragati Sinha</span></footer></div></body></html>';
 }
 const categories=categoryOrder.filter(c=>items.some(t=>t.goals.includes(c)));
 items.sort((a,b)=>a.title.localeCompare(b.title, 'en'));

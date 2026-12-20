@@ -76,6 +76,8 @@ def guide(c):
     assert y<498,y
     line(c,24,504,768,504,SAGE,.8);text(c,24,524,"A process can work well for its teams and still ask too much of its users.",13.3,True)
     assert block(c,24,543,"That burden affects the business too. The aim is to meet business needs with less burden, not to get rid of them. Check that a change does not just shift the burden or risk to someone else.",743,10.8,13.4,color=MUTED)<581
+    text(c,24,575,'Make it your own.',9.8,True)
+    text(c,24+pdfmetrics.stringWidth('Make it your own.  ','InterBold',9.8),575,'Use the questions that help you understand the process. Leave irrelevant cells blank.',9.8,color=MUTED)
     footer(c,"Guide | 1 of 3");c.showPage()
 
 # Shared row prompts retain the full four-lens audit. No summary, ribbon or score.

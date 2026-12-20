@@ -68,13 +68,15 @@ def guide(c):
         ('Test three possible outcomes','Consider failure, low adoption and success. What work does each create?'),
         ('List the invisible work','For each process step, name who does it now and after the change. Add new steps, note the extra tasks and estimate added hours per week. Mark work that disappears, changes hands or multiplies.'),
         ('Check the burden','Count steps that disappear. Add up new hours. Do the roles fit the work, and do those people have room?'),
-        ('Decide with eyes open','Check capacity, ownership and whether the change solves the problem. Go, pilot or stop and rethink.')],1):
+        ('Decide with eyes open','Use capacity, ownership and fit with the problem to guide your decision: go, pilot or stop and rethink.')],1):
         text(c,338,y,f'{n:02d}',11,True,SAGE);text(c,368,y,t,13.5,True)
         y=block(c,368,y+18,b,400,10.6,13.1)+7
     assert y<497,y
     line(c,24,505,768,505,SAGE,.8)
     text(c,24,525,'Worth remembering',14,True)
     assert block(c,24,543,'New work is not always bad. But a change that adds work without taking any away can compound the load on a team. Know who will carry it, and whether it solves the right problem.',744,10.7,13.5)<578
+    text(c,24,575,'Make it your own.',9.8,True)
+    text(c,24+pdfmetrics.stringWidth('Make it your own.  ','InterBold',9.8),575,'Use the canvas to inform your judgment. The decision prompts are not an automatic verdict.',9.8,color=MUTED)
     footer(c,'Guide',1);c.showPage()
 
 def section(c,y,label,desc):

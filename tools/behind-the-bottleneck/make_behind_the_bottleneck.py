@@ -115,6 +115,8 @@ def guide(c):
     line(c,24,505,768,505,SAGE,.8)
     text(c,24,525,'The point where work gets held up may not be where the cause lies.',14,True)
     assert block(c,24,543,'Process debt is only one possible cause. Removing tasks that do not contribute to the bottleneck may not ease it. Before making changes, test whether they reduce the hold-up without shifting the problem or losing a necessary check.',744,10.7,13.2)<579
+    text(c,24,575,'Make it your own.',9.8,True)
+    text(c,24+pdfmetrics.stringWidth('Make it your own.  ','InterBold',9.8),575,'Use the prompts that help explain the hold-up. Leave the rest aside.',9.8,color=MUTED)
     footer(c,'Guide | 1 of 4');c.showPage()
 def header(c,example=False):
     text(c,24,33,TITLE,23,True)

@@ -62,6 +62,8 @@ def guide(c):
     line(c,24,505,768,505,SAGE,.8)
     text(c,24,525,DATA['remember_title'],14,True)
     assert block(c,24,543,DATA['remember'],744,10.7,13.2)<578
+    text(c,24,575,'Make it your own.',9.8,True)
+    text(c,24+pdfmetrics.stringWidth('Make it your own.  ','InterBold',9.8),575,'Use the prompts to learn what matters in this role. Revisit the canvas as you learn.',9.8,color=MUTED)
     footer(c,'Guide | 1 of 3');c.showPage()
 
 def measure(s,w,size,leading,bold=False):

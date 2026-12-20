@@ -68,6 +68,8 @@ def guide(c):
     line(c,24,505,768,505,SAGE,.8)
     text(c,24,525,'A definition is a starting point.',14,True)
     assert block(c,24,543,'A definition is not enough to apply a business rule correctly. Capture the rules and exceptions alongside the meaning so people and AI have the context they need. Keep the source documents.',744,10.7,13.2)<578
+    text(c,24,575,'Make it your own.',9.8,True)
+    text(c,24+pdfmetrics.stringWidth('Make it your own.  ','InterBold',9.8),575,'Adapt the table to your business. Start with what you know and build on it.',9.8,color=MUTED)
     footer(c,'Guide | 1 of 4');c.showPage()
 
 columns=[

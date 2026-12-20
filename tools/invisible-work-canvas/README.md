@@ -23,7 +23,7 @@ The Invisible Work Canvas helps you see the work a proposed change quietly adds 
 
 **Check the burden.** Count the steps that disappear. Add up the new hours and check whether they fall to people who have room and whose roles fit the work.
 
-**Make a decision.** Check three things: capacity, ownership and whether this is the right change for the problem. Go ahead if all three hold. Run a pilot if one is unproven. Stop and rethink if one fails outright.
+**Make a decision.** Check three things: capacity, ownership and whether this is the right change for the problem. Use these criteria to guide your decision. You might go ahead if all three hold, run a pilot if one is unproven, or stop and rethink if one fails outright.
 
 ## Worth remembering
 

@@ -79,3 +79,8 @@ dialog .preview-note{font-size:13px;margin-top:20px}
 .related{border-top:1px solid var(--line);padding-top:4px;margin-top:40px}.related ul{list-style:none;padding:0;margin:0}.related li{padding:10px 0}.related a{font-weight:700}.related p{font-size:15px;line-height:1.5;color:var(--muted);margin:4px 0 0}
 
 .preview-full-size{display:block;margin:6px 0 10px;text-align:right;font-size:13px;color:var(--muted)}
+
+/* Thinking tools guide judgment, rather than prescribe a route. */
+.intro p.philosophy{font-size:16px;line-height:1.55;margin-top:18px;max-width:660px}
+.toolhead p.make-own{font-size:15px;line-height:1.55;margin-top:14px;color:var(--muted)}
+.toolhead p.make-own strong{color:var(--ink)}

@@ -31,7 +31,7 @@ You can share the canvas before a conversation, work through it together or use 
 
 ## Worth remembering
 
-The arrows suggest an order of inquiry, not a script. Use what helps you move your work forward.
+The arrows suggest an order of inquiry, not a script.
 
 ## Scope Check elsewhere
 

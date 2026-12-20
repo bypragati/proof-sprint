@@ -11,6 +11,13 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"
 const categoryOrder=["Understand","Plan","Evaluate","Improve"];
 const linkedin="https://www.linkedin.com/in/pragatisinha";
 const titleLine="Practical frameworks for making complex things easier to think through.";
+// The default is for thinking surfaces. A reporting card and a living glossary
+// have different jobs, so their guidance describes the actual way to use them.
+const defaultUseNote="Use it as a thinking surface, not a checklist.";
+const useNotes={
+  "ai-safety-card":"Share what you know and flag what you don’t.",
+  "context-glossary":"Adapt the table to your business."
+};
 const entries=(await fs.readdir(path.join(root,"tools"),{withFileTypes:true})).filter(e=>e.isDirectory()).sort((a,b)=>a.name.localeCompare(b.name));
 // Keep the source folders and old public links stable when a tool is renamed.
 const renamedTools={
@@ -85,7 +92,7 @@ for(const t of items){
   const pack=t.extraCanvas.length?("One-page guide, "+(1+t.extraCanvas.length)+"-part canvas"+(t.examples.length?" and "+exampleLabel:"")):t.detailed?("One-page guide, lean canvas, detailed canvas"+(t.examples.length?", "+exampleLabel:"")):(t.examples.length?"One-page guide, tool and "+exampleLabel:"One-page guide and tool");
   const pages=pageCount+" pages · "+(t.reference?pack.replace(/ and (?=[^,]+$)/,", ")+" and visual reference":pack);
   const download='<div class="download-row"><a class="download" href="'+encodeURIComponent(t.downloadName)+'" download="'+esc(t.downloadName)+'">Download PDF</a><span class="note">'+pages+'</span></div>';
-  const head='<header class="toolhead"><a class="back" href="../../index.html#tools">← All tools</a><h1>'+esc(t.title)+'</h1><p>'+esc(t.subtitle)+'</p>'+'<div class="scope-meta">By Pragati Sinha</div><p class="make-own"><strong>Make it your own.</strong> Use what helps you move your work forward.</p></header>';
+  const head='<header class="toolhead"><a class="back" href="../../index.html#tools">← All tools</a><h1>'+esc(t.title)+'</h1><p>'+esc(t.subtitle)+'</p>'+'<div class="scope-meta">By Pragati Sinha</div><p class="make-own"><strong>Make it your own.</strong> '+esc(useNotes[t.slug]||defaultUseNote)+'</p></header>';
   // Multi-view examples benefit from an ordinary link to the full-resolution preview on phones.
   const fullSize=(file,label)=>(t.examples.length>1||t.canvasWidth>=2400)?'<a class="preview-full-size" href="'+esc(file)+'" aria-label="View full size: '+esc(label)+'">View full size</a>':"";
   const previews='<section class="pack-preview" aria-label="Preview the tool and guide"><figure><img src="canvas.png" alt="'+esc(t.coverAlt)+'" width="'+t.canvasWidth+'" height="'+t.canvasHeight+'">'+fullSize("canvas.png",t.coverAlt)+(t.detailed?'<figcaption>Lean canvas · '+esc(t.leanCaption)+'</figcaption>':"")+'</figure>'+t.extraCanvas.map((e,i)=>'<details><summary>Preview the canvas, part '+(i+2)+'</summary><img src="'+esc(e.file)+'" alt="'+esc(e.alt)+'" loading="lazy">'+fullSize(e.file,e.alt)+'</details>').join('')+'<details><summary>Preview the one-page guide</summary><img src="guide.png" alt="'+esc(t.guideAlt)+'" loading="lazy">'+fullSize("guide.png",t.guideAlt)+'</details>'+(t.detailed?'<details><summary>Preview the detailed canvas'+(t.promptCount?' ('+t.promptCount+' prompts)':'')+'</summary><img src="detailed.png" alt="'+esc(t.detailAlt)+'" loading="lazy"></details>':"")+(t.examples.length?'<details><summary>Preview the worked example</summary>'+t.examples.map(e=>'<img src="'+esc(e.file)+'" alt="'+esc(e.alt)+'" loading="lazy">'+fullSize(e.file,e.alt)).join("")+'</details>':"")+(t.reference?'<details><summary>Preview the visual reference</summary><img src="reference.png" alt="'+esc(t.referenceAlt)+'" loading="lazy">'+fullSize("reference.png",t.referenceAlt)+'</details>':"")+'</section>';

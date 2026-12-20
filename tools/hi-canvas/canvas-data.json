@@ -1,0 +1,184 @@
+{
+  "title": "Hi Canvas",
+  "subtitle": "Learn how a new team really works.",
+  "role": "Joining as customer onboarding lead",
+  "instructions": [
+    "Understand the role and how work gets done.",
+    "Identify key people and learn from them.",
+    "Plan your first 30 days."
+  ],
+  "guide": [
+    [
+      "What it helps you do",
+      "Go beyond formal onboarding. Learn how work gets done, its unwritten rules, key relationships and common pitfalls. Use that knowledge to plan your first 30 days."
+    ],
+    [
+      "When to use it",
+      "When joining a team, starting a new role, taking over a project or picking up new responsibilities. Add to it as you learn."
+    ],
+    [
+      "Who to involve",
+      "Talk to your manager and teammates. Include those who know the work well or can help you get things done."
+    ],
+    [
+      "Example",
+      "A new customer onboarding lead learns that billing must check special contract terms before sales can promise a start date. They plan to shadow the setup team and review open cases."
+    ]
+  ],
+  "steps": [
+    [
+      "Understand the role",
+      "Learn why the role or team exists, what matters now and what success looks like over the next few months. Ask how work actually gets done and what newcomers often miss."
+    ],
+    [
+      "Identify key people",
+      "Find the people who make decisions, know the history or have the skills you need. Ask what worked well, what to avoid and what they wish they had known."
+    ],
+    [
+      "Plan your first 30 days",
+      "Use what you learn to spot quick wins, gaps in your knowledge and immediate risks. Pick a few concrete actions. Update the canvas as you learn."
+    ]
+  ],
+  "remember_title": "Learn how it works before deciding what to change.",
+  "remember": "Understanding an unwritten rule does not mean accepting it forever. Find out why it exists. It may solve a real problem or hide one.",
+  "sections": [
+    {
+      "title": "What am I stepping into?",
+      "sub": "The context that defines this role, project, or team.",
+      "fields": [
+        {
+          "label": "Purpose",
+          "prompt": "Why does this role, team, or project exist?",
+          "answer": "Help new customers get set up and ready to use our services."
+        },
+        {
+          "label": "Current priorities",
+          "prompt": "What matters most right now?",
+          "answer": "Reduce time to setup; clear the backlog of complex accounts."
+        },
+        {
+          "label": "Desired outcomes",
+          "prompt": "What does success look like in 30, 90, and 180 days?",
+          "answer": "30: learn flow. 90: reduce delays. 180: make setup more predictable."
+        }
+      ]
+    },
+    {
+      "title": "How does work really get done?",
+      "sub": "The real operating system: documented and undocumented.",
+      "fields": [
+        {
+          "label": "Formal processes",
+          "prompt": "What documented processes should I follow?",
+          "answer": "Onboarding checklist and exception approval guide."
+        },
+        {
+          "label": "Unwritten rules",
+          "prompt": "What should I know that isn't written down?",
+          "answer": "Check non-standard contracts with billing before promising a start date."
+        },
+        {
+          "label": "Common pitfalls",
+          "prompt": "What mistakes do newcomers typically make here?",
+          "answer": "Treat every account as standard; miss billing cutoffs."
+        }
+      ]
+    },
+    {
+      "title": "Who matters?",
+      "sub": "The relationships worth mapping before you start moving.",
+      "fields": [
+        {
+          "label": "Key stakeholders",
+          "headers": [
+            "Name",
+            "Why They Matter"
+          ],
+          "rows": 2,
+          "answers": [
+            [
+              "Sales lead",
+              "Sets customer expectations"
+            ],
+            [
+              "Billing lead",
+              "Approves exceptions"
+            ]
+          ]
+        },
+        {
+          "label": "Subject matter experts",
+          "headers": [
+            "Name",
+            "Area of Expertise"
+          ],
+          "rows": 2,
+          "answers": [
+            [
+              "Setup specialist",
+              "Account setup"
+            ],
+            [
+              "Billing analyst",
+              "Non-standard contracts"
+            ]
+          ]
+        },
+        {
+          "label": "Important relationships",
+          "prompt": "Who should I invest time with in the first two weeks?",
+          "answer": "Shadow setup specialists; meet sales and billing leads."
+        }
+      ]
+    },
+    {
+      "title": "What should I focus on first?",
+      "sub": "Where attention creates the most traction.",
+      "fields": [
+        {
+          "label": "Quick wins",
+          "prompt": "What can I accomplish in the first 30 days to build credibility?",
+          "answer": "Clarify billing handoff in the checklist."
+        },
+        {
+          "label": "Critical knowledge",
+          "prompt": "What do I need to understand before making any significant moves?",
+          "answer": "Which contracts need review and why; how delays are tracked."
+        },
+        {
+          "label": "Immediate risks",
+          "prompt": "What needs attention right away, before it becomes a problem?",
+          "answer": "Four complex accounts have promised dates but no billing review."
+        }
+      ]
+    },
+    {
+      "title": "Advice from those who came before",
+      "sub": "What experience would tell you, if you asked.",
+      "fields": [
+        {
+          "label": "Lessons learned",
+          "prompt": "What worked well in this role or on this team?",
+          "answer": "A short daily check-in cleared blocked accounts early."
+        },
+        {
+          "label": "Things to avoid",
+          "prompt": "What created unnecessary friction or set people back?",
+          "answer": "Change checklist steps without asking setup and billing."
+        },
+        {
+          "label": "Success tips",
+          "prompt": "What gave people the most leverage here?",
+          "answer": "Share the blocked-account list with sales before customer calls."
+        }
+      ]
+    }
+  ],
+  "plan": [
+    "Shadow three standard and two complex setups.",
+    "Meet sales and billing leads.",
+    "Review the four open exception cases.",
+    "Test an updated handoff checklist with the team."
+  ],
+  "notes": "Confirm what counts as setup complete. Check whether the billing cutoff can change."
+}

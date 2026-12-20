@@ -1,0 +1,237 @@
+{
+  "title": "Bye Canvas",
+  "subtitle": "Pass on unspoken knowledge before you leave.",
+  "role": "Leaving the customer onboarding lead role",
+  "instructions": [
+    "Capture the work you are leaving behind.",
+    "Share context, relationships and lessons.",
+    "Pass on advice and review your notes."
+  ],
+  "guide": [
+    [
+      "What it helps you do",
+      "Go beyond handing over responsibilities. Explain the history behind decisions. Share useful practices, key contacts and workarounds. Capture knowledge that might otherwise walk out the door."
+    ],
+    [
+      "When to use it",
+      "Use it before leaving a team, role or project. Start early enough to review your notes with others."
+    ],
+    [
+      "Who to involve",
+      "The departing person, their manager and people taking over the work. If no successor is named, agree who will look after the handover."
+    ],
+    [
+      "Example",
+      "A departing onboarding lead explains why billing checks contracts with special terms. This must happen before sales promises a start date. They list who handles exceptions and what work is still open."
+    ]
+  ],
+  "steps": [
+    [
+      "Capture the work",
+      "List responsibilities, active work and open commitments. Confirm the new owners. Link to current records."
+    ],
+    [
+      "Share context and lessons",
+      "Explain why past decisions were made. Note who knows the work, useful routines and workarounds. Be clear about what to keep or change."
+    ],
+    [
+      "Pass on advice and review",
+      "Share what you wish you had known and what knowledge is hardest to replace. Review your notes with someone who will use them before you leave."
+    ]
+  ],
+  "remember_title": "Capture what is hard to discover.",
+  "remember": "Focus on knowledge that helps others avoid mistakes, delays or needless work. Link to existing records. Keep the notes about work, not gossip or private information.",
+  "sections": [
+    {
+      "title": "What am I leaving behind?",
+      "sub": "The active work, commitments, and responsibilities that need a new owner.",
+      "fields": [
+        {
+          "label": "Responsibilities",
+          "headers": [
+            "Responsibility",
+            "New Owner"
+          ],
+          "rows": 3,
+          "answers": [
+            [
+              "Setup queue",
+              "Setup lead"
+            ],
+            [
+              "Exception review",
+              "Billing lead"
+            ],
+            [
+              "Weekly status",
+              "Sales lead"
+            ]
+          ]
+        },
+        {
+          "label": "Active work",
+          "headers": [
+            "Work Item",
+            "Status"
+          ],
+          "rows": 3,
+          "answers": [
+            [
+              "4 complex accounts",
+              "Billing review open"
+            ],
+            [
+              "Checklist update",
+              "Draft in team docs"
+            ],
+            [
+              "Setup dashboard",
+              "Data check due"
+            ]
+          ]
+        },
+        {
+          "label": "Open commitments",
+          "headers": [
+            "Commitment",
+            "Due Date"
+          ],
+          "rows": 2,
+          "answers": [
+            [
+              "Customer updates",
+              "Friday"
+            ],
+            [
+              "Dashboard review",
+              "Next Tuesday"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "What do people need to know?",
+      "sub": "The context that lives only in your head.",
+      "fields": [
+        {
+          "label": "Important context",
+          "prompt": "What is critical but undocumented? What would break without this knowledge?",
+          "answer": "Check special terms with billing before promising dates."
+        },
+        {
+          "label": "Historical decisions",
+          "prompt": "What decisions shaped the current situation, and why were they made that way?",
+          "answer": "Check added after invoice errors."
+        },
+        {
+          "label": "Lessons learned",
+          "prompt": "What would you do differently if you were starting over?",
+          "answer": "Agree with sales on when setup is complete."
+        }
+      ]
+    },
+    {
+      "title": "Who should people talk to?",
+      "sub": "The relationships that took you time to build.",
+      "fields": [
+        {
+          "label": "Key relationships",
+          "headers": [
+            "Person",
+            "Why They Matter"
+          ],
+          "rows": 2,
+          "answers": [
+            [
+              "Sales lead",
+              "Knows commitments"
+            ],
+            [
+              "Billing lead",
+              "Owns exceptions"
+            ]
+          ]
+        },
+        {
+          "label": "Trusted experts",
+          "headers": [
+            "Person",
+            "Expertise"
+          ],
+          "rows": 2,
+          "answers": [
+            [
+              "Setup specialist",
+              "Account setup"
+            ],
+            [
+              "Billing analyst",
+              "Special contract terms"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "What should continue?",
+      "sub": "The things that work, and shouldn't be casually abandoned.",
+      "fields": [
+        {
+          "label": "Valuable practices",
+          "prompt": "What consistently creates value here?",
+          "answer": "Review blocked accounts before customer calls."
+        },
+        {
+          "label": "Effective routines",
+          "prompt": "What rhythms or habits should the next person protect?",
+          "answer": "Daily 15-minute check-in for blocked accounts."
+        }
+      ]
+    },
+    {
+      "title": "What should be challenged?",
+      "sub": "The friction, workarounds, and debt worth naming before you go.",
+      "fields": [
+        {
+          "label": "Friction points",
+          "prompt": "What causes unnecessary effort or slows things down?",
+          "answer": "Sales and setup repeat status updates."
+        },
+        {
+          "label": "Workarounds",
+          "prompt": "What exists only because something else is broken?",
+          "answer": "Separate sheet for missing setup status."
+        },
+        {
+          "label": "Outdated approaches",
+          "prompt": "What would you stop if you had the authority?",
+          "answer": "Retire extra reports once status is reliable."
+        }
+      ]
+    },
+    {
+      "title": "What do you wish you knew when you started?",
+      "sub": "The honest version of the onboarding guide that doesn't exist.",
+      "fields": [
+        {
+          "label": "Advice",
+          "prompt": "What would you tell someone walking into this role tomorrow?",
+          "answer": "Shadow a complex setup first."
+        },
+        {
+          "label": "Hidden challenges",
+          "prompt": "What is harder than it looks from the outside?",
+          "answer": "Contract exceptions can delay start dates."
+        },
+        {
+          "label": "Success tips",
+          "prompt": "What gave you the most leverage here?",
+          "answer": "Build trust with billing; warn sales early."
+        }
+      ]
+    }
+  ],
+  "final_prompt": "What knowledge would disappear if this page didn't exist?",
+  "final_answer": "Why we review non-standard contracts before promising a start date, and who can help unblock those cases."
+}

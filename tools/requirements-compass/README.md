@@ -9,13 +9,15 @@ Context: When shaping a project
 
 Requirements often arrive as a mixed bag of problems, solutions, constraints, and wishes. They can all sound equally important and urgent. The Requirements Compass sorts each input by the kind of claim it is and how much evidence backs it.
 
-A team wants to rebuild its lead scoring model. The data shows that leads are waiting hours for a first response. The problem may have little to do with scoring. A new scoring model may do little to cut that wait.
+A team wants to rebuild its lead scoring model. The data shows that leads are waiting hours for a first response. A new scoring model won’t shorten that wait unless scoring is the cause. First find out why the leads are waiting.
 
 ## How to use it
 
 Write your current understanding of the problem in the problem hypothesis field, then be prepared to revise it as the map takes shape.
 
-Gather requests, ideas, limits, and observations without filtering them yet. Place each note in the quadrant that fits it best:
+**Gather the inputs.** Collect requests, ideas, limits, and observations without filtering them yet.
+
+**Map what you gathered.** Place each note in the quadrant that fits it best:
 
 - **Real problems:** Issues you can see or have evidence for.
 - **Assumed solutions:** Proposed fixes you haven't yet shown will solve the problem.
@@ -24,7 +26,7 @@ Gather requests, ideas, limits, and observations without filtering them yet. Pla
 
 The quadrant tells you what kind of input it is. The ring tells you how much evidence supports it. Move each note toward the center if you have strong evidence, or toward the edge if you have little or none. Use data, observations, and tests to judge the evidence. How close a note is to the center depends on what backs it up, not on who raised it.
 
-**If we solved one problem, which other requests might fall away?** Tag a problem as your North Star when you have good evidence for it and solving it could make a real difference. What would that help you achieve?
+**Choose a focus.** Tag a problem as your North Star when you have good evidence for it and solving it would move you closer to the outcome you care about. If you solved it, which other requests might fall away?
 
 In our lead scoring example, you might investigate whether leads that wait longer for a response are more likely to go cold. If the evidence supports this, improving response times may be a better focus for the project than rebuilding the scoring model.
 
@@ -34,7 +36,7 @@ Use what you have learned to decide which problems the project should focus on, 
 
 A long list of requests can get a lot shorter when someone says, “If we could just get this one thing right, I'd be happy.”
 
-Ask what that one thing would change. A wish can point to a real need. Even strong evidence on its own can't tell you which need matters most.
+Ask what that one thing would change. A wish can point to a real need. Even strong evidence on its own can't tell you which need matters most. That takes judgment about the outcome you want. The North Star tag is where you make that judgment.
 
 ## The tool
 

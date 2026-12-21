@@ -11,7 +11,7 @@ A customer reports a service issue. It takes 24 hours for the ticket to reach th
 
 Along the way, each team follows its own process. The customer waits, repeats information, and chases updates. Every team may be able to defend its own step. But who owns those 24 hours?
 
-The Process Audit Canvas sets each step's internal demands beside what customers or other users go through and what it costs the business. You can then decide, step by step, what to keep, cut, or fix.
+The Process Audit Canvas sets what each step requires beside what customers or other users go through and what it costs the business. You can then decide, step by step, what to keep, cut, or fix.
 
 ## How to use it
 
@@ -19,15 +19,15 @@ The Process Audit Canvas sets each step's internal demands beside what customers
 
 Identify who the process serves and what it is meant to achieve. Map five steps across the top: the trigger event, three core steps, and the end event. If needed, use more than one canvas.
 
-### 2. Examine each step through three lenses
+### 2. Examine each step
 
 - **Internal reality:** Whose demand drives this step? What would we lose if we removed it? Where is the delay?
 - **End-user reality:** What do users see? What do they need? What do we make them do? What do they actually do?
-- **Business impact:** How does this affect the outcome and the business?
+- **Business impact:** What does this step mean for time to reach the outcome, completion, quality, lasting value, the risk of losing users, or the work of supporting them?
 
 Look across steps as well as down each column. Use data and input from the people who run and use the process. Mark assumptions and gaps in the evidence.
 
-### 3. Decide what to keep, cut, or fix
+### 3. Keep, cut, or fix
 
 Keep what serves the need well. Cut what isn't needed. Fix how or when the other demands are met. Consider exceptions. Separate real risks from assumptions and ask what users would gain.
 

@@ -7,26 +7,28 @@ Context: When business knowledge lives in many places
 
 ## What is it?
 
-Some of the hardest terms to understand when joining a company are the ordinary ones. “Active customer” sounds obvious until finance, support, and sales each count it differently. The same ambiguity becomes a problem when you give an AI tool business context.
+Some of the hardest terms to understand when joining a company are the ordinary ones. “Active customer” sounds obvious until someone asks whether a customer with an overdue payment still counts. An AI tool given only the definition may count the wrong cases, too.
 
 One habit that has helped me: start with a glossary, but don't stop at definitions.
 
-Each row captures a term, what it means in your business, the rules that apply, and when those rules don’t apply. Each row answers the question that comes after the definition: does this rule apply to the case in front of me?
+Each row captures a term, what it means in your business, the rules that apply, and when those rules don’t apply. Together, those details answer the question that comes after the definition: does this rule apply to the case in front of me?
 
 ## How to use it
 
-Start with a few terms you keep hearing or reading. Add one row per term. Fill in what you know and build on it as you learn.
+**Start with a few terms.** Choose terms you keep hearing or reading. Add one row per term. Fill in what you know and build on it as you learn.
 
 - **Term and business meaning:** What does it mean here? Include aliases, acronyms, or different meanings across teams.
+
+**Connect the rules.** Record the rules that give the term meaning in practice, and connect it to related terms.
 - **Business rules:** What must be true? What rules shape the meaning or use of this term?
 - **Exceptions and edge cases:** When does the usual rule not apply? What happens instead? What unusual cases are known?
 - **Related terms:** Link to other rows and build a shared vocabulary.
+**Check the gaps.** Check the entries against their sources and flag questions that remain open.
+
 - **Sources:** Link to the exact documents or sections that support the rules.
 - **Still to clarify:** Capture gaps, conflicting rules, and questions that remain open.
 
-Keep it somewhere others can correct it as the business changes.
-
-Keep the sources and mark what you still need to check. If your team uses AI, share approved entries and sources through the tools your business allows.
+Keep the glossary somewhere others can correct it as the business changes. If your team uses AI, share approved entries and sources through the tools your business allows.
 
 ## Worth remembering
 

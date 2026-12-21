@@ -7,9 +7,9 @@ Context: Before leaving a team, role, or project
 
 ## What is it?
 
-Imagine taking over a role. You have a task list, a folder of documents, and a few names to contact. Then you hit a snag. Why was this step added? Who knows how to fix it?
+When you leave a team or project, you take years of small discoveries with you. A conventional handover covers the tasks, files, and names someone will need. But it may leave them wondering why a step was added or who knows how to fix a tricky problem.
 
-Most handovers cover tasks and files. The Bye Canvas captures what those can leave out: why decisions were made, who knows what, which routines work, and which workarounds exist because something is broken.
+The Bye Canvas is for you, the person leaving. Use it to share the things that a standard handover misses: why decisions were made, who knows what, which routines work, and which workarounds exist because something is broken. Give the next person a head start, rather than leaving them to learn it all again.
 
 For example, a departing onboarding lead explains why billing checks special contract terms before sales promises a start date. They record who handles exceptions and what work remains open.
 
@@ -17,9 +17,9 @@ For example, a departing onboarding lead explains why billing checks special con
 
 **Capture the work.** List your responsibilities, active work, and open commitments. Confirm new owners and link to the current records.
 
-**Share context and lessons.** Explain the history behind decisions, who knows the work, useful routines, and workarounds. Say which routines you'd protect, and what you'd change if you had the authority.
+**Share the history.** Explain why key decisions were made, who knows the work, which routines help, and the workarounds people rely on. Say which routines you'd protect, and what you'd change if you had the authority.
 
-**Pass on advice and review.** Share what you wish you had known and what knowledge is hardest to replace. Review your notes before leaving. If no successor is named, agree with your manager who will look after the handover.
+**Review it together.** Share what you wish you had known and what knowledge is hardest to replace. Walk through the notes with someone who will use them before leaving. If no successor is named, agree with your manager who will look after the handover.
 
 The [Hi Canvas](../hi-canvas/index.html) shows the same handoff from the new team member’s side.
 

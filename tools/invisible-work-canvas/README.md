@@ -13,9 +13,19 @@ The Invisible Work Canvas compares work before and after a proposed change, then
 
 ## How to use it
 
-**Compare work before and after.** Include informal fixes and separate the change from the problem it is meant to solve. Test what work arises if the change fails, gets little use, or succeeds. The coffee shop could still have to honor rewards and resolve complaints even if few customers use the app; high adoption could mean more work at the counter.
+### Part 1: Explore the change
 
-**Follow the work.** On the second board, compare who performs each task today and who would do it after the change. Include new tasks. Check whether work truly disappears, changes hands, or multiplies. Estimate additional weekly hours, and look at who carries them.
+**Describe the change.** Separate the change from the problem it is meant to solve.
+
+**Compare before and after.** Include informal fixes. Which parts of the problem would remain?
+
+**Test three outcomes.** Explore what work arises if the change fails, gets little use, or succeeds. Even if few customers use the app, staff still have to honor rewards and resolve complaints. If many use it, more of that work lands at the counter.
+
+### Part 2: Follow the work
+
+**List the extra work.** Compare who performs each task today and who would do it after the change. Include new tasks. Check whether work disappears, changes hands, or multiplies.
+
+**Estimate the hours.** Add up the weekly hours of extra work and look at who carries them.
 
 **Weigh the change.** Consider capacity, ownership, and fit with the original problem. These checks guide your judgment rather than dictate a verdict. Depending on what you learn, you might proceed, run a pilot, or stop and rethink.
 
@@ -23,7 +33,7 @@ The Invisible Work Canvas compares work before and after a proposed change, then
 
 A change that adds work without taking any away can make an already stretched team even busier. The work doesn't go away just because it doesn't appear in the project plan.
 
-In the worked example, the app creates an estimated 16 hours of work each week. Most of it falls to the owner, who already works 60-hour weeks. Meanwhile, the long morning queue is what drives regulars away. A second barista may solve that problem better than a loyalty app.
+In the worked example, the app creates an estimated 16 hours of work each week. Most of it falls to the owner, who already works 60-hour weeks. Meanwhile, Tom’s comment about ordering ahead elsewhere points to the morning queue, not loyalty. Testing whether a second barista shortens the wait may be a better next move than launching an app.
 
 New work can be worth taking on. In this case, the owner needs to weigh those additional hours against what the app would actually do about the queue.
 

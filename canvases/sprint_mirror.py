@@ -174,7 +174,7 @@ def scene(b,i,x,y):
 
 areas=[
     ('Backlog to Done','How does work move from a request to completion?','Where does work slow down? What do we still have to figure out after we start?'),
-    ('Team Interfaces','What happens when we rely on another team?','When we need help from another team, how early do we ask?'),
+    ('Working with other teams','What happens when we rely on another team?','When we need help from another team, how early do we ask?'),
     ('Sprint Pace','How steady or rushed does the work feel?','Who has to rush at the end of the sprint? When does their work come in?'),
     ('Problem Focus','Do we know what problem we’re trying to solve?','Who needs the work we’re doing? How will it help them?'),
     ('Team Dynamics','How do we work together within our team?','What happens when someone asks for help or questions a decision?'),

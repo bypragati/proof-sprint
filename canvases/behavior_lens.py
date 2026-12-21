@@ -7,10 +7,11 @@ cues=['Where do people spend more time or effort than needed?',
       'What do people do outside the usual process to get by?']
 items=[
 ('Hourly checks cost reps time on every shift.',-174,-89,'Hourly checks'),
-('Leads pile up before assignment.',181,-211,'Waiting leads'),
+('Leads pile up before assignment.',108,-171,'Waiting leads'),
 ('Territory checks delay assignment by an hour.',175,-58,'Territory checks'),
 ('No owner. Some leads get no reply.',-53,42,'No owner'),
-('Reps duplicate lead tracking in spreadsheets.',154,99,'Duplicate tracking')]
+('Reps duplicate lead tracking in spreadsheets.',154,99,'Duplicate tracking'),
+('An occasional extra click to open a lead.',-255,-145,'Extra click')]
 test='Does unclear ownership at the handoff explain the delays and workarounds?'
 def quadrant(b,x,y,i):
     b.dot(x,y,14,paper,sage,1.25)
@@ -40,8 +41,8 @@ def right(b,example):
         y=104
         for name,nums,body in [
             ('Critical',[4],'Some leads get no reply at all. Where does ownership get lost?'),
-            ('Significant',[1,3,5],'Territory checks delay assignment. Reps spend time checking for leads and tracking them twice.'),
-            ('Minor',[2],'Leads pile up before assignment. How often does that happen?')]:
+            ('Significant',[1,2,3,5],'Leads pile up before assignment. Territory checks delay assignment, and reps check and track leads by hand.'),
+            ('Minor',[6],'An occasional extra click is a small nuisance, not a meaningful delay.')]:
             b.text(x,y,name+' impact',19,'B')
             for j,v in enumerate(nums): b.num(x+321-(len(nums)-1-j)*36,y+10,v,14,dark,14)
             y=b.para(x,y+40,body,344,17,24)+38

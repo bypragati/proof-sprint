@@ -9,7 +9,7 @@ Context: When investigating what's not working
 
 A process map can tell you how work is meant to happen. It doesn't always tell you where people struggle, what they do outside the system, or why they find their own ways to get things done.
 
-When you map a process, you often discover problems along the way. But making sense of how all the steps fit together takes a lot of attention. The problems you discover often end up as notes on the side, rather than becoming the focus of the discussion.
+Mapping a process turns up problems, but fitting the steps together takes most of the room’s attention. The problems often end up as notes in the margin.
 
 The Behavior Lens flips that around. Instead of mapping the flow of work and noting the problems, you map the problems themselves.
 
@@ -17,20 +17,20 @@ New sales leads are waiting too long for a response. The Behavior Lens brings to
 
 ## How to use it
 
-Start by writing the problem or part of a process you want to understand in the problem hypothesis field. Gather examples of what people do: watch them work, look at support tickets, or speak with people who do the work every day.
+**Gather observations.** Write down what you think is going wrong, such as “New leads wait too long for a first reply.” That is your problem hypothesis. Gather examples of what people do: watch them work, look at support tickets, or speak with people who do the work every day.
 
-Place observations in the quadrant that best describes what you saw:
+**Map each issue.** Place observations in the quadrant that best describes what you saw:
 
 - **Inefficiencies:** Work that is more time-consuming or manual than it needs to be.
 - **Bottlenecks:** Places where work stops or slows down.
 - **Misalignment:** Gaps at the edges of a process, where work passes between people, teams, or systems. These often surface during handoffs or escalations.
 - **Workarounds:** Ways people get by outside the official process, such as side spreadsheets, direct messages, or skipped steps.
 
-**How much does it matter?** Place each issue closer to the center as its impact grows. A small nuisance goes near the edge. An issue that delays work or creates costly rework belongs in the middle. Put the most serious threats to the outcome or to people near the center.
+Place each issue closer to the center as its impact grows. A small nuisance goes near the edge. An issue that delays work or creates costly rework belongs in the middle. Put issues that jeopardize the outcome or cause serious harm near the center.
 
 Weigh both what one occurrence costs and what it adds up to over time. A rare error can be serious, and a few minutes lost on every lead can cost a team hours. If you disagree about where a note goes, ask what each person has seen.
 
-**What might explain the pattern?** In the example, reps check for leads by hand and keep their own lists. Could unclear ownership at the handoff explain both? Check that idea with the people doing the work.
+**Look for patterns.** In the example, reps check for leads by hand and keep their own lists. Could unclear ownership at the handoff explain both? Check that idea with the people doing the work.
 
 ## Worth remembering
 
@@ -46,4 +46,4 @@ If several sales reps keep their own spreadsheets, find out what those sheets le
 
 ## Worked example
 
-![Worked Behavior Lens showing manual checks, assignment delays, the use of spreadsheets, and unclear lead ownership at the sales handoff.](example.png)
+![Worked Behavior Lens showing an occasional extra click, manual checks, assignment delays, spreadsheet tracking, and unclear lead ownership at the sales handoff.](example.png)

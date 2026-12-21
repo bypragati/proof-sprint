@@ -7,9 +7,9 @@ Context: When joining a team or taking on a new role
 
 ## What is it?
 
-Your first day on a new team comes with documents, meetings, and a long list of names. What rarely comes with it is a map of how things really work.
+When you join a new team or project, formal onboarding gives you access, documents, meetings, and a list of names. It rarely tells you how the work really gets done.
 
-Formal onboarding covers systems and policies. The Hi Canvas captures what you might otherwise learn by getting it wrong: the unwritten rules, who makes decisions, and where newcomers tend to slip. Those discoveries shape your first 30 days.
+The Hi Canvas is for you, the person joining. Use it to guide your own conversations and capture what you learn about the unwritten rules, who makes decisions, which relationships matter, and where newcomers tend to slip. These are things you might otherwise learn by getting them wrong.
 
 For example, a new customer onboarding lead learns that billing must check special contract terms before sales can promise a start date. That shapes who they meet and what they focus on in their first month.
 
@@ -17,9 +17,9 @@ For example, a new customer onboarding lead learns that billing must check speci
 
 **Understand the role.** Learn why the role or team exists, what matters now, and what success looks like over the next few months. Ask how work actually gets done and what newcomers often miss.
 
-**Identify key people.** Find the people who make decisions, know the history, or have the skills you need. Ask what worked well, what to avoid, and what they wish they had known.
+**Find the right people.** Work out who makes decisions, knows the history, or has the skills you need. Ask what worked well, what to avoid, and what they wish they had known.
 
-**Plan your first 30 days.** Use what you learn to spot quick wins, gaps in your knowledge, and immediate risks. Pick a few concrete actions. Update the canvas as you learn.
+**Choose a starting point.** Use what you learn to decide what you can accomplish in your first month, what you still need to learn, and what can’t wait. Pick a few concrete actions. Update the canvas as you learn.
 
 Taking over from someone? The [Bye Canvas](../bye-canvas/index.html) shows the same handoff from their side.
 

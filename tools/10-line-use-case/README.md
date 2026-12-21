@@ -15,11 +15,11 @@ The AI Use Case Brief puts the current and proposed workflows side by side, alon
 
 ## How to use it
 
-**Name one scenario.** The process, the problem, the people involved, and the event that starts the work should all point to the same situation.
+**Name one use case.** The process, the problem, the people involved, and the event that starts the work should all point to the same situation.
 
-**Show today and with AI.** Describe three key steps as they happen now, then three steps with AI. Be clear about what AI does and what a person still does. In the ticket triage example, AI suggests the ticket type and priority, but an agent confirms or corrects the suggestion before routing it. Where does AI hand off?
+**Compare the two paths.** Describe three key steps as they happen now, then three steps with AI. Be clear about what AI does and what a person still does. Where does AI hand off? In the ticket-sorting example, AI suggests the ticket type and priority, but an agent confirms or corrects the suggestion before routing it.
 
-**Describe what would make it worthwhile.** Name the information AI would need, the benefit you expect, and one or two measures of success. Mark guesses as guesses.
+**Define the benefit.** Name the information AI would need, the benefit you expect, and one or two measures of success. Mark guesses as guesses.
 
 Try reading the brief to two people: someone who knows the business and someone who would help build the solution. Can the first picture the scenario? Does the second know what to investigate next?
 

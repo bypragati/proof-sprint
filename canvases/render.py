@@ -1,6 +1,7 @@
 """Export all print and whiteboard boards from the approved vector masters and side panels."""
 from design import *
 from content import panels
+from master_edits import edit_master
 import os,sys,subprocess,json,re,shutil,hashlib
 from tempfile import TemporaryDirectory
 ROOT=HERE.parent
@@ -52,7 +53,8 @@ def sides(b,slug,file,kind,title,question):
         assert length(name,20,'B')<=307,(slug,name)
         y=b.step(95,y+gap,j+offset,name,body,298)
     x=b.w-393
-    b.reading_key(x)
+    heading='What it means' if slug in ('process-design-explorer','process-gate','pivot-radar') or (slug=='invisible-work-canvas' and offset==4) else 'What to look for' if slug in ('behind-the-bottleneck','process-audit-canvas','invisible-work-canvas') else 'Questions to ask'
+    b.reading_key(x,heading)
     y=108
     for n,(name,body) in enumerate(key):
         b.line(x,y+9,x+18,y+9,sage,3)
@@ -62,6 +64,7 @@ def sides(b,slug,file,kind,title,question):
     end=b.box(x,y+7,345,*close,True)
     assert end<=b.h-76,(slug,kind,end)
 def central(p,slug,file):
+    edit_master(p,slug,file)
     y={'10-line-use-case':71,'ai-pilot-canvas':83,'ai-safety-card':92,'behind-the-bottleneck':66,'bye-canvas':71,'glossary-on-steroids':71,'hi-canvas':71,'invisible-work-canvas':71,'pivot-radar':71,'process-audit-canvas':115,'process-design-explorer':80,'process-gate':125}[slug]
     if file=='reference':y=73
     audit=slug=='process-audit-canvas'
@@ -85,8 +88,9 @@ def layout(slug,name,q,outdir):
     elif slug=='solution-field-map':w,h=1940,1010
     elif audit:w,h=2752,1460
     else:w,h=standard
-    doc=master(slug);pack=fitz.open()
-    assert len(doc)==len(boards(slug))+1
+    doc=None if slug in ('requirements-compass','solution-field-map') else master(slug)
+    pack=fitz.open()
+    if doc is not None:assert len(doc)==len(boards(slug))+1
     for idx,(file,kind) in enumerate(boards(slug)):
         with TemporaryDirectory() as temp:
             path=Path(temp)/'board.pdf'
@@ -134,7 +138,8 @@ def render(slug):
     with fitz.open(folder/'canvas.pdf') as pdf:
         for n,(file,kind) in enumerate(boards(slug)):
             p=pdf[n]; s=p.get_text()
-            assert 'Proof Sprint by Pragati\n' in s and 'WHAT IT MEANS' in s and 'not for resale' not in s,(slug,kind,s[-100:])
+            assert 'Proof Sprint by Pragati Sinha | Free to use | proofsprint.com' in s and any(h in s for h in ('WHAT IT MEANS','QUESTIONS TO ASK','WHAT TO LOOK FOR')) and 'not for resale' not in s,(slug,kind,s[-100:])
+            assert any(l.get('uri')=='https://proofsprint.com/' for l in p.get_links()),(slug,kind,'footer link missing')
             if len(pdf)>1:
                 with fitz.open() as sheet:
                     sheet.insert_pdf(pdf,from_page=n,to_page=n)

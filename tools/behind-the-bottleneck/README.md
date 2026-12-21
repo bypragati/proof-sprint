@@ -15,13 +15,13 @@ Behind the Bottleneck starts where work stalls and traces what must happen to re
 
 ## How to use it
 
-### Name the bottleneck
+### Name the hold-up
 
 Choose a point where work repeatedly gets held up. Describe where it happens and how you know. Look at wait times, queues, returned work, or feedback from the people involved.
 
 Invite people who carry out the work, set its rules, or rely on its outcome.
 
-### Trace what holds it up
+### Trace what feeds it
 
 In the first column, list what must happen to reach or pass the bottleneck, in the order it happens. Include relevant tasks, checks, approvals, decisions, information, and waits.
 
@@ -33,7 +33,7 @@ In the middle column, explore whether and how each item contributes to the bottl
 
 Record what you know and mark what you still need to check. Some steps may have little to do with the delay.
 
-### Explore possible changes
+### Explore a change
 
 In the last column, ask what could change. Could you remove or combine a check? Collect information later? Change how work is assigned or when it is reviewed? Could you add capacity where it is needed?
 
@@ -43,7 +43,7 @@ In the worked example, asking for a billing contact before quote review can send
 
 **The point where work gets held up may not be where the cause lies.**
 
-Process debt is one possible cause, not the only one. A long list of tasks is not proof that they cause the bottleneck. Removing tasks that do not contribute to the hold-up may not ease it.
+Process debt is one possible cause, not the only one. A long list of tasks is not proof that they cause the bottleneck. Cutting a task that doesn’t feed the hold-up won’t shorten the wait, though it may still be worth cutting.
 
 Test whether a change reduces the wait or build-up without moving the problem elsewhere or losing a necessary check.
 

@@ -80,12 +80,16 @@ class Board:
             assert length(answer,20,'B')<=w-44
             self.text(x+22,y+50,answer,20,'B')
         else:self.line(x+22,y+73,x+w-22,y+73,border,1)
-    def reading_key(self,x):
-        self.cap(x,48,'What it means')
+    def reading_key(self,x,heading='What it means'):
+        self.cap(x,48,heading)
     def finish(self,name,kind):
         a=self.h-57
         self.line(48,a,self.w-48,a,faint,1.2)
-        self.text(48,a+19,'Proof Sprint by Pragati',13,'R',muted)
+        prefix='Proof Sprint by Pragati Sinha | Free to use | '
+        url='proofsprint.com'
+        self.text(48,a+19,prefix+url,13,'R',muted)
+        start=48+length(prefix,13)
+        self.c.linkURL('https://proofsprint.com/',(start,self.h-a-36,start+length(url,13),self.h-a-15),relative=1,thickness=0)
         self.text(self.w-48,a+19,name+'   /   '+kind,13,'B',muted,'right')
         self.c.showPage();self.c.save()
         with fitz.open(self.path) as doc:

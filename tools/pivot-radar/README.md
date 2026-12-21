@@ -13,12 +13,12 @@ The Pivot Radar plots a proposed change against six kinds of strain, from workfl
 
 ## How to use it
 
-**Name the proposed change.** Assess one change or compare options for the same goal. If you are comparing, consider a small change (Safe Bet), a more substantial change (Stretch Goal), and a bold change (North Star).
+**Name the change.** Assess one change or compare options for the same goal. If you are comparing, consider a small change (Safe Bet), a more substantial change (Stretch Goal), and a bold change (North Star).
 
 **Score the stretch.** Think about the team's current workload and the changes it has already taken on. Assess what the proposed change would demand in six areas:
 
 - **Workflow disruption:** How much does day-to-day work change?
-- **Team strain:** What would the team have to put aside to take this on?
+- **Team strain:** How much would the team have to put aside to take this on?
 - **Technology impact:** What systems, data, or tools must change?
 - **Change in habits:** How much would people need to change how they work or see their role?
 - **Lack of support:** Who would actively support the change, and where would support be missing?
@@ -26,13 +26,13 @@ The Pivot Radar plots a proposed change against six kinds of strain, from workfl
 
 Score each area from 0 (little or no stretch) to 5 (major stretch). Discuss what is driving each score.
 
-**Look at the shape.** Mark each score on its axis, from 0 at the center to 5 at the edge. Join the six points. A small shape suggests little stretch. A spike points to one area that needs attention. A wide shape suggests demands across many areas.
+**Plot the shape.** Mark each score on its axis, from 0 at the center to 5 at the edge. Join the six points. A small shape suggests little stretch. A spike points to one area that needs attention. A wide shape suggests demands across many areas.
+
+In the worked example, managers worry that a checklist adds admin, but support connecting systems to avoid entering the same information twice. The two system changes still demand technical help and time from other teams. Use the shape to discuss what the team would need to take on each change.
 
 ## Worth remembering
 
-A large shape tells you something about the demands of a change, not its value. In the worked example, a new checklist asks relatively little of the team, while the system changes demand technical help and support from other teams. Either might be worthwhile.
-
-What would it take for the organization to absorb the change? You might need more time, training, resources, or support. You might need to phase the work or wait until the team has room for it.
+A large shape tells you something about the demands of a change, not its value. A small change isn’t automatically a better investment. Any of the three options could be the right call.
 
 ## The tool
 

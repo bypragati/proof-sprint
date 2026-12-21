@@ -17,7 +17,7 @@ Even a wait can be a condition. A request may have to sit for two days before an
 
 ## How to use it
 
-### Map the process
+### Map the steps and gates
 
 Map the process across the top of the canvas. Keep the steps broad. Three to five is usually right, and a process that needs more than seven is easier to review in parts.
 
@@ -27,9 +27,9 @@ Mark the gates, including those for triggering and exiting the process.
 - **Gates between steps:** What must happen or be true before the next step can begin?
 - **Exit gate:** What must happen or be true for the process to be considered complete?
 
-The canvas shows four steps and five gates. In the worked example, handoff and close is the fourth step. Add or remove steps and gates to suit your process.
+The canvas shows four steps and five gates. Add or remove steps and gates to suit your process.
 
-### Brainstorm the conditions
+### List the conditions
 
 Bring together the people who use the process, those who carry out its steps, and those responsible for its rules, checks, approvals, and decisions.
 

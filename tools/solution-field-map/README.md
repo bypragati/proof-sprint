@@ -15,19 +15,19 @@ The Solution Field Map lays out answers to the same problem along two axes: what
 
 ## How to use it
 
-**Name the problem.** Start with the problem you have evidence for. In our example, leads go unanswered because nobody knows who should pick them up.
+Start with the problem you have evidence for. In our example, leads go unanswered because nobody knows who should pick them up.
 
-**Explore the options.** The rows show what could change. The columns show how far you could go. Place one idea per note. You can have several in a box or leave it empty.
+**Explore by row.** The rows show what could change. The columns show how far you could go. Place one idea per note. You can have several in a box or leave it empty.
 
-Sometimes the easiest place to start is the North Star. Ask people what they’d ideally like to achieve. Put that on the map.
+**Vary the ambition.** Sometimes the easiest place to start is the North Star. Ask people what they’d ideally like to achieve. Put that on the map.
 
 Then work backwards. If that's out of reach today, what would still make a real difference? That's a Stretch Goal. What smaller change could you try with what you have? That's a Safe Bet.
 
-Try that conversation across people, process, and technology. A team that wants a system to route leads in real time might be able to test the idea by putting one rep in charge of the queue each day.
+Try that conversation across people, process, and technology. A team that wants a system to route leads in real time might first learn whether clear ownership is enough by putting one rep in charge of the queue each day.
 
 **Choose one lens.** Feasibility, appetite, and confidence are different questions. A red tag could mean an idea is beyond our budget, lacks support, or has little evidence behind it. Choose the question that matters most today and apply the same lens to every idea.
 
-If an idea is red, ask what would have to change to make it possible. If everything is green, did you give yourselves room to be ambitious?
+If an idea is red, ask what would have to change to turn it green. If everything is green, did you give yourselves room to be ambitious?
 
 ## Worth remembering
 

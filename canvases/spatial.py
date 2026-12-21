@@ -32,7 +32,7 @@ def compass(b,title,q,i):
         b.text(x+34,ry+24,body,16);ry+=67
     assert ry<930,ry
     if i:
-        data=[('2+ hour waits linked to lower conversion.',-66,-49,'Long waits'),('Rebuild the scoring model.',212,-209,'Scoring model'),('A live view of unclaimed leads might help.',166,-72,'Live view'),('Reps say rules for territories cause delays.',-169,119,'Territory rules'),('A dashboard for each rep.',219,201,'Rep dashboard')]
+        data=[('2+ hour waits linked to lower conversion.',-66,-49,'Long waits'),('Rebuild the scoring model.',212,-209,'Scoring model'),('A live view of unclaimed leads might help.',296,-55,'Live view'),('Reps say rules for territories cause delays.',-169,119,'Territory rules'),('A dashboard for each rep.',219,201,'Rep dashboard')]
         y=b.box(48,y+25,345,'Lead response','The team wants to rebuild lead scoring. How well does the evidence support that fix?')
         b.cap(48,y+32,'What the team gathered');y+=78
         for num,(txt,dx,dy,lab) in enumerate(data,1):
@@ -44,7 +44,7 @@ def compass(b,title,q,i):
         b.box(48,y,345,'Focus','Check the causes of slow response before committing to a scoring rebuild.',True)
     else:
         y=b.box(48,y+33,345,'Problem hypothesis','Write the problem as you understand it today. Be ready to change your mind.')
-        for n,(a,c) in enumerate([('Gather the inputs','Collect requests, ideas, limits, and observations. Put one on each note. Wait to sort them.'),('Map what you heard','Pick a quadrant by type. Move a note closer to the center as the evidence gets stronger.'),('Choose a focus','Which problems deserve attention? Which need more evidence? Which can you set aside for now?')],1):
+        for n,(a,c) in enumerate([('Gather the inputs','Collect requests, ideas, limits, and observations. Put one on each note. Wait to sort them.'),('Map what you gathered','Pick a quadrant by type. Move a note closer to the center as the evidence gets stronger.'),('Choose a focus','Which problems deserve attention? Which need more evidence? Which can you set aside for now?')],1):
             y=b.step(95,y+34,n,a,c,298)
     b.num(x+15,ry+22,'N',15,rustink,14);b.text(x+45,ry+12,'North Star tag',18,'B',rustink)
     end=b.para(x,ry+50,'If you solved one well-supported problem, which other requests might fall away?',345,17,24)
@@ -67,7 +67,7 @@ def field(b,title,q,i):
     side=b.w-393;b.reading_key(side)
     if not i:
         y=b.box(48,y+34,345,'Validated problem','Start with a problem you have evidence for. What other ways could you solve it?')
-        for k,(title,body) in enumerate([('Explore by row','What could people do differently? What could change in the process or the technology?'),('Vary the ambition','Try starting with the ideal. Work back to a stretch goal, then a smaller step. Use one note per idea.'),('Choose one lens','Use the same question to tag every idea. What would have to change to make a red idea possible?')],1):
+        for k,(title,body) in enumerate([('Explore by row','What could people do differently? What could change in the process or the technology?'),('Vary the ambition','Try starting with the ideal. Work back to a stretch goal, then a smaller step. Use one note per idea.'),('Choose one lens','Use the same question to tag every idea. What would have to change to turn a red idea green?')],1):
             y=b.step(95,y+35,k,title,body,296)
         b.para(48,y+32,'A box can hold several ideas or stay empty. What might an empty row tell you?',343,17,24,'I',muted)
         y=104
@@ -77,7 +77,7 @@ def field(b,title,q,i):
                 b.rect(side,y,75,26,fill,7);b.text(side+37.5,y+6,label,14,'B',fg,'center')
                 b.para(side+87,y+4,value,260,16,21);y+=36
             y+=44
-        b.box(side,y,345,'Reading the colors','The tags show one side of each idea. Use them to decide what to explore next.')
+        b.box(side,y,345,'Reading the colors','The tags show each idea through one lens. Use them to decide what to explore next.')
     else:
         y=b.box(48,y+35,345,'Lead response','The team needs someone to pick up every lead. What could change, from a daily assignment to live routing?')
         for n,(title,body) in enumerate([('People','Try one queue owner with a backup, rotate the role, or hire a team.'),('Process','Check twice a day or agree how quickly someone must accept a lead.'),('Technology','Compare a simple alert with assigning leads or routing them in real time.')],1):

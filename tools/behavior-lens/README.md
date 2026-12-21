@@ -13,22 +13,22 @@ When you map a process, you often discover problems along the way. But making se
 
 The Behavior Lens flips that around. Instead of mapping the flow of work and noting the problems, you map the problems themselves.
 
-Suppose you've found that new sales leads are waiting too long for a response. You know what is going wrong, but you don't yet know why. The Behavior Lens helps you put the way work actually happens under a microscope to find out what is causing the delay.
+New sales leads are waiting too long for a response. The Behavior Lens brings together what people actually do around that problem and sorts the observations by type and impact. The patterns can point to causes that a process map might miss.
 
 ## How to use it
 
-Start by writing the problem or part of a process you want to understand in the problem hypothesis field. Gather examples of what people do: watch them work, look at support tickets, or speak with people who do the work every day. Write one issue per note.
+Start by writing the problem or part of a process you want to understand in the problem hypothesis field. Gather examples of what people do: watch them work, look at support tickets, or speak with people who do the work every day.
 
-Place each note in the part of the circle that fits it best:
+Place observations in the quadrant that best describes what you saw:
 
 - **Inefficiencies:** Work that is more time-consuming or manual than it needs to be.
 - **Bottlenecks:** Places where work stops or slows down.
 - **Misalignment:** Gaps at the edges of a process, where work passes between people, teams, or systems. These often surface during handoffs or escalations.
-- **Workarounds:** Other ways people find to get work done.
+- **Workarounds:** Ways people get by outside the official process, such as side spreadsheets, direct messages, or skipped steps.
 
 **How much does it matter?** Place each issue closer to the center as its impact grows. A small nuisance goes near the edge. An issue that delays work or creates costly rework belongs in the middle. Put the most serious threats to the outcome or to people near the center.
 
-Consider what happens if it goes wrong once. Then ask what it adds up to over time. A rare error can be serious. A few minutes lost on every lead can cost a team hours. If you disagree about where a note goes, ask what each person has seen.
+Weigh both what one occurrence costs and what it adds up to over time. A rare error can be serious, and a few minutes lost on every lead can cost a team hours. If you disagree about where a note goes, ask what each person has seen.
 
 **What might explain the pattern?** In the example, reps check for leads by hand and keep their own lists. Could unclear ownership at the handoff explain both? Check that idea with the people doing the work.
 

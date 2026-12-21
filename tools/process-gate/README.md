@@ -9,7 +9,7 @@ Context: When designing or auditing a process
 
 A process map shows the steps. Process Gate asks what has to happen before you can take the next one. Use it to design a new process or review an existing one.
 
-Imagine an employee requesting a laptop. Before the request can be reviewed, the employee may need to provide a shipping address, obtain manager approval, and enter a cost center.
+An employee requests a laptop. Before the request can be reviewed, the employee may need to provide a shipping address, obtain manager approval, and enter a cost center.
 
 The point just before the review is a **gate**. Each thing that must happen or be true before the review can begin is a **condition**.
 
@@ -19,7 +19,7 @@ Even a wait can be a condition. A request may have to sit for two days before an
 
 ### Map the process
 
-Map the process across the top of the canvas. Start with three broad steps. Aim for five or fewer, and use no more than seven. If you need more, review the process in smaller parts.
+Map the process across the top of the canvas. Keep the steps broad. Three to five is usually right, and a process that needs more than seven is easier to review in parts.
 
 Mark the gates, including those for triggering and exiting the process.
 
@@ -47,13 +47,11 @@ Does something need to happen at this point? Could it happen elsewhere? Does it 
 
 Move notes worth rethinking into the three areas below the map.
 
-- **Could we meet this condition at another gate?** Think about changing when it is met. Could we collect the shipping address when the equipment is ready to ship?
-- **Could we meet this condition another way?** Think about changing how it is met, including ways to handle it outside the process without holding up a gate. Could the system supply the employee ID instead of asking the employee to enter it again?
-- **Could we do without this condition?** Think about removing it or limiting when it applies. Could we ask for the old device ID only when replacing a device?
+- **Could we meet this condition at another gate?** Could we collect the shipping address when the equipment is ready to ship?
+- **Could we meet this condition another way?** Could the system supply the employee ID instead of asking the employee to enter it again?
+- **Could we do without this condition?** Could we ask for the old device ID only when replacing a device?
 
-Keep the original note colors so you can trace each condition back to its gate. Use the prompts to explore possibilities, not as a checklist.
-
-The exercise surfaces opportunities to simplify the process. Moving a note below the map does not mean its condition has been removed.
+Keep the original note colors so you can trace each proposed change back to the gate it would affect. Before removing a check, consider what it protects.
 
 If you want to work back from the outcome before drawing any steps, try [Process Design Explorer](../process-design-explorer/index.html).
 

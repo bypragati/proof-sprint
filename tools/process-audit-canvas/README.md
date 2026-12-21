@@ -7,11 +7,11 @@ Context: When auditing an existing process
 
 ## What is it?
 
-Imagine a customer reporting a service issue. It takes 24 hours for the ticket to reach the team that can fix it. The repair takes 20 minutes.
+A customer reports a service issue. It takes 24 hours for the ticket to reach the team that can fix it. The repair takes 20 minutes.
 
-Along the way, each team follows its own process. The customer waits, repeats information, and chases updates. Each step may serve a valid business need. But what happens when we look at the process as a whole?
+Along the way, each team follows its own process. The customer waits, repeats information, and chases updates. Every team may be able to defend its own step. But who owns those 24 hours?
 
-The Process Audit Canvas helps you examine how internal process demands affect users and the business. Use it to audit an existing process and decide what to keep, cut, or fix.
+The Process Audit Canvas sets each step's internal demands beside what customers or other users go through and what it costs the business. You can then decide, step by step, what to keep, cut, or fix.
 
 ## How to use it
 

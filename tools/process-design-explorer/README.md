@@ -8,9 +8,9 @@ Categories: Plan | Improve
 
 When we design a process, it's tempting to start with the steps. We draw a flow, add a check here, an approval there, and soon we have a process. But have we worked out what it actually needs to achieve?
 
-The Process Design Explorer helps you do that thinking first. Start with the outcome you want. Work backwards to uncover what must be true for that outcome to be possible. Then look for ways to meet those needs without adding more work than necessary.
+The Process Design Explorer maps what must be true for an outcome before you draw the process. Working backwards makes it easier to see shared conditions and find ways of meeting them with less work.
 
-Suppose your goal is this: an eligible customer receives the correct refund promptly. The customer must be eligible, the amount must be correct, the money must reach them, and it must arrive on time. These are conditions. A process may use a step like checking a receipt to meet one of them. Knowing the original purchase may help establish both eligibility and the refund amount. You may only need to establish it once.
+Take a refund. The goal: an eligible customer receives the correct refund promptly. The customer must be eligible, the amount must be correct, the money must reach them, and it must arrive on time. These are conditions. A process may use a step like checking a receipt to meet one of them. Knowing the original purchase may help establish both eligibility and the refund amount. You may only need to establish it once.
 
 Use the map before designing a new process or rethinking an existing one from the ground up.
 
@@ -26,7 +26,7 @@ Ask what must be true for the outcome to be possible. Write each condition on a 
 
 Try writing conditions as states, not actions. "The original purchase is known" leaves room to consider several ways of finding it. "Ask the customer for a receipt" assumes a way of doing it.
 
-Draw lines between conditions to show how they depend on each other. A dependency is how one condition relies on another. If the same condition supports two or more branches, link them to one note. The words in your outcome can help you get started. Explore further where useful.
+Draw lines between conditions to show how they depend on each other. If the same condition supports two or more branches, link them to one note. Start with the words in your outcome: eligible, correct, receives, and promptly each point to a condition.
 
 ### Explore design opportunities
 
@@ -48,8 +48,6 @@ Connect ideas to the conditions they relate to. Some conditions may turn out to 
 **What must be true is not the same as how we make it true.**
 
 We often introduce new processes, systems, or automation without retiring the work they were meant to replace. Old reports, spreadsheets, approvals, and checks can live on alongside their replacements. That is one way process debt builds up. Designing new work is also a chance to remove old work.
-
-The map is not the process itself. It helps you discover how it could be designed before drawing the first step.
 
 ## The tool
 

@@ -9,7 +9,7 @@ Context: Before leaving a team, role, or project
 
 Imagine taking over a role. You have a task list, a folder of documents, and a few names to contact. Then you hit a snag. Why was this step added? Who knows how to fix it?
 
-The Bye Canvas goes beyond handing over responsibilities. It helps you pass on the history behind decisions, relationships, useful practices, workarounds, and knowledge that might otherwise be lost.
+Most handovers cover tasks and files. The Bye Canvas captures what those can leave out: why decisions were made, who knows what, which routines work, and which workarounds exist because something is broken.
 
 For example, a departing onboarding lead explains why billing checks special contract terms before sales promises a start date. They record who handles exceptions and what work remains open.
 
@@ -17,7 +17,7 @@ For example, a departing onboarding lead explains why billing checks special con
 
 **Capture the work.** List your responsibilities, active work, and open commitments. Confirm new owners and link to the current records.
 
-**Share context and lessons.** Explain the history behind decisions, who knows the work, useful routines, and workarounds. Be specific about what is worth keeping or changing.
+**Share context and lessons.** Explain the history behind decisions, who knows the work, useful routines, and workarounds. Say which routines you'd protect, and what you'd change if you had the authority.
 
 **Pass on advice and review.** Share what you wish you had known and what knowledge is hardest to replace. Review your notes before leaving. If no successor is named, agree with your manager who will look after the handover.
 

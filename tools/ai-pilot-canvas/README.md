@@ -9,19 +9,17 @@ Lean caption: Space to think and work through a pilot.
 
 ## What is it?
 
-A pilot is a small test that helps you learn before making a larger commitment.
-
-Suppose we test an AI tool that drafts replies for customer service agents. The replies look good. The agents find the tool helpful.
+A support team tests an AI tool that drafts replies for its agents. The drafts read well, and the agents like having them.
 
 What have we actually established?
 
-We don't yet know whether the agents save time once they check and correct the replies. Or how well the AI handles unusual requests. Even if the pilot shows an improvement, there's still the question of what it would take to make AI part of daily work.
+We don't yet know whether the agents save time once they check and correct each draft, or how well AI handles unusual requests. Even a clear improvement leaves questions about who catches mistakes, how agents are trained, and what ongoing support costs.
 
-The AI Pilot Canvas helps you explore these questions before making a larger commitment.
+The AI Pilot Canvas puts those questions in the order a pilot raises them: is AI worth testing, what does the test need to prove, and what would it take to scale?
 
 ## How to use it
 
-Start with a baseline. How is the work done today, and what does it take?
+Start with a baseline the pilot can beat. For the support team, that includes the time agents already spend drafting and checking replies.
 
 The canvas then explores three areas:
 
@@ -38,8 +36,6 @@ Before expanding, we may need to see how it handles more varied requests and whe
 Agree on what would be good enough for each decision before you start.
 
 The learning loop brings you back to the assumptions you started with. What has the evidence taught you? Does it make sense to continue, change direction, or stop?
-
-You don't need all the answers before you begin. Some questions may simply help you see what you need to find out.
 
 Use the lean canvas to think and work through the pilot. The detailed version has 43 questions for deeper exploration or to keep as a desk reference.
 

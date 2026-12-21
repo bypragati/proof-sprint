@@ -9,7 +9,7 @@ Context: When joining a team or taking on a new role
 
 Your first day on a new team comes with documents, meetings, and a long list of names. What rarely comes with it is a map of how things really work.
 
-The Hi Canvas goes beyond formal onboarding. It helps you discover how work gets done, the unwritten rules, key relationships, and common pitfalls. Use what you learn to plan your first 30 days.
+Formal onboarding covers systems and policies. The Hi Canvas captures what you might otherwise learn by getting it wrong: the unwritten rules, who makes decisions, and where newcomers tend to slip. Those discoveries shape your first 30 days.
 
 For example, a new customer onboarding lead learns that billing must check special contract terms before sales can promise a start date. That shapes who they meet and what they focus on in their first month.
 

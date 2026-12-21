@@ -7,11 +7,11 @@ Context: At a team retrospective, once you have a few sprints to look back on
 
 ## What is it?
 
-Imagine your team works in two-week cycles called sprints. It’s Friday, the last day of a sprint, and five tasks land on the tester’s desk at once. Everyone agrees to leave more time for testing next sprint. Two weeks later, it happens again.
+It’s Friday, the last day of a sprint, and five tasks land on the tester’s desk at once. Everyone agrees to leave more time for testing next sprint. Two weeks later, it happens again.
 
-I’ve sat through a lot of sprint retrospectives, the meetings where a team looks back at how it worked. The stories changed every sprint. The patterns didn’t.
+I’ve sat through a lot of sprint retrospectives. The stories changed every sprint. The patterns didn’t.
 
-I made Sprint Mirror so teams could see those patterns. It’s a board where everyone votes on pictures that remind them of how the team works. Together, you pick one thing to change next sprint.
+I made Sprint Mirror so teams could see those patterns. It’s a board where everyone votes on pictures that remind them of how the team works. The votes give you a place to start the conversation and choose one thing to change next sprint.
 
 ## How to use it
 
@@ -19,7 +19,7 @@ I made Sprint Mirror so teams could see those patterns. It’s a board where eve
 
 **Give everyone three votes.** Look across all six boxes. Choose three pictures in total and put a dot under each one. For example, the tester might pick the wildfire in the Sprint Pace box to show what Fridays feel like.
 
-**Ask what people saw.** Add up the dots in each box. Discuss the one or two boxes with the most votes. Suppose a developer picked the campfire. How can the same sprint feel calm to the developer and frantic to the tester?
+**Ask what people saw.** Add up the dots in each box and discuss the one or two with the most votes. The developer may have picked the campfire while the tester chose the wildfire. How can the same sprint feel calm to one and frantic to the other? Ask why they chose those pictures, rather than interpreting the votes for them.
 
 **Choose one change to try.** Pick a pattern and ask what might explain it. In our example, the developers finish tasks throughout the week but send them all for testing on Friday. They agree to send each task as soon as it’s ready. The tester offers to track when the work comes in.
 

@@ -9,13 +9,13 @@ Context: When exploring possible solutions
 
 Sometimes a team gets the solution along with the problem. “Leads sit for hours. Can we get the system to assign them?”
 
-Suppose the real gap is that nobody owns a lead when it comes in. You could put one rep in charge each day. You could set a rule that reps have 30 minutes to accept a lead before it goes to someone else. Or you could have the CRM assign leads to reps who are free.
+The real gap may be that nobody owns a lead when it comes in. You could put one rep in charge each day. You could set a rule that reps have 30 minutes to accept a lead before it goes to someone else. Or you could have the CRM assign leads to reps who are free.
 
-The Solution Field Map helps you explore what could change and how far you could go.
+The Solution Field Map lays out answers to the same problem along two axes: what you'd change (people, process, or technology) and how far you'd go.
 
 ## How to use it
 
-**Name the problem.** Write down what you have evidence for. In our example, leads go unanswered because nobody knows who should pick them up.
+**Name the problem.** Start with the problem you have evidence for. In our example, leads go unanswered because nobody knows who should pick them up.
 
 **Explore the options.** The rows show what could change. The columns show how far you could go. Place one idea per note. You can have several in a box or leave it empty.
 
@@ -25,7 +25,7 @@ Then work backwards. If that's out of reach today, what would still make a real 
 
 Try that conversation across people, process, and technology. A team that wants a system to route leads in real time might be able to test the idea by putting one rep in charge of the queue each day.
 
-**Choose one lens.** Are we able to do it (feasibility)? Do we want to (appetite)? How sure are we it'll work (confidence)? Pick the question that matters most today. Use that same question to tag each idea green, yellow, or red.
+**Choose one lens.** Feasibility, appetite, and confidence are different questions. A red tag could mean an idea is beyond our budget, lacks support, or has little evidence behind it. Choose the question that matters most today and apply the same lens to every idea.
 
 If an idea is red, ask what would have to change to make it possible. If everything is green, did you give yourselves room to be ambitious?
 

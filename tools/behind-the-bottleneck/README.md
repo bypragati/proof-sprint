@@ -7,11 +7,11 @@ Context: When a bottleneck has already been identified
 
 ## What is it?
 
-A bottleneck is a point in a process where work slows down, piles up, or keeps coming back for rework.
+Here, a bottleneck includes any point where work slows down, piles up, or keeps coming back for rework.
 
 You may know where the hold-up occurs without knowing why. For example, sales quotes may sit for days waiting for review. Is the team short of people? Are quotes being returned for missing data? Does every quote need the same level of review?
 
-Behind the Bottleneck helps you understand what contributes to a known bottleneck and explore what could change. Trace what must happen to reach or pass that point, rather than audit the entire process.
+Behind the Bottleneck starts where work stalls and traces what must happen to reach or pass that point. The rest of the process can wait.
 
 ## How to use it
 
@@ -37,7 +37,7 @@ Record what you know and mark what you still need to check. Some steps may have 
 
 In the last column, ask what could change. Could you remove or combine a check? Collect information later? Change how work is assigned or when it is reviewed? Could you add capacity where it is needed?
 
-The worked example follows sales quotes through a review queue. Some demands may be adding to the wait. Others still serve an important purpose. The ideas in the last column are changes to explore, not decisions already made.
+In the worked example, asking for a billing contact before quote review can send quotes back for information that isn't needed until order setup. Sales Ops still needs to check prices, discounts, and terms. Standard checks for routine quotes could free up expert review time for unusual ones.
 
 ## Worth remembering
 

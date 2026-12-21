@@ -9,7 +9,7 @@ Lean caption: The numbered boxes and arrows show the order of inquiry.
 
 ## What is it?
 
-Scope Check helps you think through a project before committing to it. It brings forward conversations that often happen too late: what resources we have, whether we can absorb the change, and whether the project is still worth the effort. It can also help when new information changes an earlier decision.
+Scope Check brings forward conversations that often happen too late: what problem we're solving, what resources we have, whether we can absorb the change, and whether the benefits justify the effort. Use it before committing to a project, or return to it when new information changes an earlier decision.
 
 Scope Check was the first thinking tool I created. It started with about fifty questions across ten areas. When I shared it with colleagues, a few couldn't imagine sitting down with their stakeholders and asking every one of them.
 
@@ -21,7 +21,7 @@ At the top, write a short statement describing what you hope the project will ac
 
 The ten boxes are numbered and linked by arrows. Start with Problem Check at the top left.
 
-Technology is central to many of the projects we work on. But that doesn't mean it should be our starting point. What technology makes possible is a much more useful conversation when we understand the problem, the people involved, and the resources we have to work with.
+There's a reason Technical Viability comes fourth. What technology makes possible is a much more useful conversation once we understand the problem, the people involved, and the resources we have to work with.
 
 Follow the first seven boxes in Explore & Diverge. Let each conversation inform the next. By Value Check, you'll have a better idea of what the project might take and can weigh that against the benefits.
 

@@ -7,15 +7,15 @@ Context: When shaping a project
 
 ## What is it?
 
-Requirements often arrive as a mixed bag of problems, solutions, constraints, and wishes. They can all sound equally important and urgent. The Requirements Compass helps you look past the noise and question what is worth solving.
+Requirements often arrive as a mixed bag of problems, solutions, constraints, and wishes. They can all sound equally important and urgent. The Requirements Compass sorts each input by the kind of claim it is and how much evidence backs it.
 
-For instance, a team may be keen to rebuild its lead scoring model. But suppose the data shows that leads are waiting hours for a first response. The problem may have little to do with scoring. A new scoring model may do little to cut that wait.
+A team wants to rebuild its lead scoring model. The data shows that leads are waiting hours for a first response. The problem may have little to do with scoring. A new scoring model may do little to cut that wait.
 
 ## How to use it
 
-Write the problem as you understand it today in the problem hypothesis field. It is a starting point, not a given fact.
+Write your current understanding of the problem in the problem hypothesis field, then be prepared to revise it as the map takes shape.
 
-Gather requests, ideas, limits, and observations. Write one item per note, on paper or a digital whiteboard. Don't filter them yet. Put each note in the quadrant (part of the circle) that fits it best:
+Gather requests, ideas, limits, and observations without filtering them yet. Place each note in the quadrant that fits it best:
 
 - **Real problems:** Issues you can see or have evidence for.
 - **Assumed solutions:** Proposed fixes you haven't yet shown will solve the problem.

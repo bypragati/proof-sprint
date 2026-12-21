@@ -9,7 +9,7 @@ Context: Before taking on a new project or major change
 
 Your team has just rolled out a new system and adapted to a new way of working. Now another major project is on the table. Even a good idea can ask too much of a team at the wrong time.
 
-The Pivot Radar helps you see how far a proposed change will stretch your people, processes, and technology. It helps you think about change capacity: how much change your organization can absorb right now. Use it before committing to a major project or planning the change.
+The Pivot Radar plots a proposed change against six kinds of strain, from workflow disruption to external dependencies. Score each in light of what the team is already carrying, then look at the shape to see where support might be needed.
 
 ## How to use it
 
@@ -18,19 +18,19 @@ The Pivot Radar helps you see how far a proposed change will stretch your people
 **Score the stretch.** Think about the team's current workload and the changes it has already taken on. Assess what the proposed change would demand in six areas:
 
 - **Workflow disruption:** How much does day-to-day work change?
-- **Team strain:** Can the team absorb the extra work?
+- **Team strain:** What would the team have to put aside to take this on?
 - **Technology impact:** What systems, data, or tools must change?
-- **Change in habits:** What habits, norms, or beliefs must change?
-- **Lack of support:** How much resistance or lack of support is there?
+- **Change in habits:** How much would people need to change how they work or see their role?
+- **Lack of support:** Who would actively support the change, and where would support be missing?
 - **External dependencies:** What do you need from people or systems outside your control?
 
-Score each area from 0 (little or no stretch) to 5 (major stretch). Higher means more strain, including less available capacity or support. Discuss what is driving each score.
+Score each area from 0 (little or no stretch) to 5 (major stretch). Discuss what is driving each score.
 
 **Look at the shape.** Mark each score on its axis, from 0 at the center to 5 at the edge. Join the six points. A small shape suggests little stretch. A spike points to one area that needs attention. A wide shape suggests demands across many areas.
 
 ## Worth remembering
 
-The radar gives you a starting point for change planning, not a change plan. A large shape does not make a change a bad idea, and a small shape does not make it a good one.
+A large shape tells you something about the demands of a change, not its value. In the worked example, a new checklist asks relatively little of the team, while the system changes demand technical help and support from other teams. Either might be worthwhile.
 
 What would it take for the organization to absorb the change? You might need more time, training, resources, or support. You might need to phase the work or wait until the team has room for it.
 

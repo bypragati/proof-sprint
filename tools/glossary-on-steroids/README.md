@@ -7,11 +7,11 @@ Context: When business knowledge lives in many places
 
 ## What is it?
 
-The first few weeks at a new company can feel chaotic. You're trying to make sense of the people, the processes, the acronyms, and the lingo. Each conversation or document gives you another piece of the puzzle.
+Some of the hardest terms to understand when joining a company are the ordinary ones. “Active customer” sounds obvious until finance, support, and sales each count it differently. The same ambiguity becomes a problem when you give an AI tool business context.
 
 One habit that has helped me: start with a glossary, but don't stop at definitions.
 
-Each row captures a term, what it means in your business, the rules that apply, and when those rules don’t apply. It helps you understand why the term matters and how to use it in your work.
+Each row captures a term, what it means in your business, the rules that apply, and when those rules don’t apply. Each row answers the question that comes after the definition: does this rule apply to the case in front of me?
 
 ## How to use it
 
@@ -24,7 +24,7 @@ Start with a few terms you keep hearing or reading. Add one row per term. Fill i
 - **Sources:** Link to the exact documents or sections that support the rules.
 - **Still to clarify:** Capture gaps, conflicting rules, and questions that remain open.
 
-Keep the table in a shared document, spreadsheet, or wiki. Add rows as you learn. Update the rules when the business changes.
+Keep it somewhere others can correct it as the business changes.
 
 Keep the sources and mark what you still need to check. If your team uses AI, share approved entries and sources through the tools your business allows.
 

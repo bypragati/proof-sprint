@@ -9,7 +9,7 @@ Context: When shaping a project
 
 Requirements often arrive as a mixed bag of problems, solutions, constraints, and wishes. They can all sound equally important and urgent. The Requirements Compass sorts each input by the kind of claim it is and how much evidence backs it.
 
-A team wants to rebuild its lead scoring model. The data shows that leads are waiting hours for a first response. A new scoring model won’t shorten that wait unless scoring is the cause. First find out why the leads are waiting.
+A team wants to rebuild its lead scoring model, which helps sales prioritize leads. The data shows that leads are waiting hours for a first response. A new scoring model won’t shorten that wait unless scoring is the cause. First find out why the leads are waiting.
 
 ## How to use it
 

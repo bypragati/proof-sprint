@@ -28,7 +28,7 @@ Score each area from 0 (little or no stretch) to 5 (major stretch). Discuss what
 
 **Plot the shape.** Mark each score on its axis, from 0 at the center to 5 at the edge. Join the six points. A small shape suggests little stretch. A spike points to one area that needs attention. A wide shape suggests demands across many areas.
 
-In the worked example, managers worry that a checklist adds admin, but support connecting systems to avoid entering the same information twice. The two system changes still demand technical help and time from other teams. Use the shape to discuss what the team would need to take on each change.
+In the worked example, managers worry that Option A, a checklist, adds admin, but support Option B, connecting systems to avoid entering the same information twice. The two system changes still demand technical help and time from other teams. Use the shape to discuss what the team would need to take on each change.
 
 ## Worth remembering
 

@@ -14,7 +14,7 @@ await fs.cp(path.join(root,"assets"),path.join(out,"assets"),{recursive:true});
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const categoryOrder=["Understand","Plan","Evaluate","Improve"];
 const linkedin="https://www.linkedin.com/in/pragatisinha";
-const titleLine="Practical tools for deciding what to build, change, or improve at work.";
+const titleLine="Free, downloadable canvases and guides for deciding what to build, change, or improve at work.";
 // The default is for thinking surfaces. A reporting card and a living glossary
 // have different jobs, so their guidance describes the actual way to use them.
 const defaultUseNote="Use it as a thinking surface, not a checklist.";
@@ -108,16 +108,16 @@ for(const t of items){
   const count=boards.length;
   const pdfName=esc(t.title)+".pdf";
   const pngName=board=>esc(t.title+" - "+board.label+".png");
-  const download='<div class="download-row"><a class="download" href="'+encodeURIComponent(t.downloadName)+'" download="'+pdfName+'">Download PDF</a><a class="download png" href="canvas.png" download="'+pngName(boards[0])+'">Download PNG</a></div>'+
-    '<p class="pack-note">PDF · '+count+(count===1?' page':' pages')+' · Non-fillable'+(t.slug==="process-audit-canvas"?' · Large format':'')+'<span>PNG · '+primary+' for whiteboards</span></p>';
+  const download='<div class="download-row"><a class="download" href="'+encodeURIComponent(t.downloadName)+'" download="'+pdfName+'">Download full PDF</a><a class="download png" href="canvas.png" download="'+pngName(boards[0])+'">Download PNG</a></div>'+
+    '<p class="pack-note">PDF · '+count+(count===1?' page':' pages')+' · Non-fillable'+(t.slug==="process-audit-canvas"?' · Large format':'')+'<span>PNG · For online whiteboards</span></p>';
   const hasSymbol=t.icon==="icon.svg";
   const head='<header class="toolhead'+(hasSymbol?' has-symbol':'')+'"><a class="back" href="../../index.html#tools">← All tools</a><div class="tool-title-copy"><h1>'+esc(t.title)+'</h1><p>'+esc(t.subtitle)+'</p></div>'+(hasSymbol?'<div class="tool-symbol"><img src="'+t.icon+'" alt=""></div>':'')+'<div class="scope-meta">By Pragati Sinha</div><p class="make-own"><strong>Make it your own.</strong> '+esc(useNotes[t.slug]||defaultUseNote)+'</p></header>';
   const previews='<section class="pack-preview" aria-label="Canvas previews">'+boards.map((board,i)=>{
     const file=esc(board.file), label=esc(board.label), alt=esc(board.alt);
     const size=i?' loading="lazy"':' width="'+t.canvasWidth+'" height="'+t.canvasHeight+'"';
-    const full='<a href="'+file+'" aria-label="View full size: '+label+'">View full size</a>';
+    const full='<a href="'+file+'" aria-label="View image: '+label+'">View image</a>';
     const png=i?'<a href="'+file+'" download="'+pngName(board)+'">Download PNG</a>':'';
-    const pdf=count>1?'<a href="'+file.replace('.png','-sheet.pdf')+'" download="'+pngName(board).replace('.png','.pdf')+'">Single-page PDF</a>':'';
+    const pdf=count>1?'<a href="'+file.replace('.png','-sheet.pdf')+'" download="'+pngName(board).replace('.png','.pdf')+'" aria-label="Download this page (PDF): '+label+'">Download this page (PDF)</a>':'';
     const item='<img src="'+file+'" alt="'+alt+'"'+size+'><div class="board-links">'+full+pdf+png+'</div>';
     return i?'<details><summary>'+label+'</summary>'+item+'</details>':'<figure>'+item+'</figure>';
   }).join('')+'</section>';

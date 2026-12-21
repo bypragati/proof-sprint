@@ -15,7 +15,7 @@ The Invisible Work Canvas compares work before and after a proposed change, then
 
 ### Part 1: Explore the change
 
-**Describe the change.** Separate the change from the problem it is meant to solve.
+**Describe the change.** On the first canvas page, separate the change from the problem it is meant to solve.
 
 **Compare before and after.** Include informal fixes. Which parts of the problem would remain?
 
@@ -23,7 +23,7 @@ The Invisible Work Canvas compares work before and after a proposed change, then
 
 ### Part 2: Follow the work
 
-**List the extra work.** Compare who performs each task today and who would do it after the change. Include new tasks. Check whether work disappears, changes hands, or multiplies.
+**List the extra work.** On the second canvas page, compare who performs each task today and who would do it after the change. Include new tasks. Check whether work disappears, changes hands, or multiplies.
 
 **Estimate the hours.** Add up the weekly hours of extra work and look at who carries them.
 
@@ -33,7 +33,7 @@ The Invisible Work Canvas compares work before and after a proposed change, then
 
 A change that adds work without taking any away can make an already stretched team even busier. The work doesn't go away just because it doesn't appear in the project plan.
 
-In the worked example, the app creates an estimated 16 hours of work each week. Most of it falls to the owner, who already works 60-hour weeks. Meanwhile, Tom’s comment about ordering ahead elsewhere points to the morning queue, not loyalty. Testing whether a second barista shortens the wait may be a better next move than launching an app.
+In the worked example, the app creates an estimated 16 hours of work each week. Most of it falls to the owner, who already works 60-hour weeks. Meanwhile, a regular customer’s comment about ordering ahead elsewhere points to the morning queue, not loyalty. Testing whether a second barista shortens the wait may be a better next move than launching an app.
 
 New work can be worth taking on. In this case, the owner needs to weigh those additional hours against what the app would actually do about the queue.
 

@@ -25,7 +25,7 @@ Then work backwards. If that's out of reach today, what would still make a real 
 
 Try that conversation across people, process, and technology. A team that wants a system to route leads in real time might first learn whether clear ownership is enough by putting one rep in charge of the queue each day.
 
-**Choose one lens.** Feasibility, appetite, and confidence are different questions. A red tag could mean an idea is beyond our budget, lacks support, or has little evidence behind it. Choose the question that matters most today and apply the same lens to every idea.
+**Choose one lens.** Tag each idea green, yellow, or red through one lens. Feasibility, appetite, and confidence are different questions. A red tag could mean an idea is beyond our budget, lacks support, or has little evidence behind it. Choose the question that matters most today and apply the same lens to every idea.
 
 If an idea is red, ask what would have to change to turn it green. If everything is green, did you give yourselves room to be ambitious?
 

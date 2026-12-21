@@ -29,11 +29,13 @@ The canvas is organized around three areas:
 
 **Design the test.** Pick a task small enough to test. Say what success looks like and which failures would stop the pilot. For the support team, start with routine requests and check how much time agents save after reviewing each draft.
 
-**Plan for what follows.** There is a difference between what is good enough to keep testing and what is good enough to scale. A small, safe pilot might show that agents save time on routine requests. That doesn’t mean the tool is ready for everyone. Before expanding, test the cases the pilot avoided and check whether people can catch its mistakes. We also need to know whether the gains hold up once we factor in extra checks and support.
+**Plan for what follows.** There is a difference between what is good enough to keep testing and what is good enough to scale. A small, safe pilot might show that agents save time on routine requests. That doesn’t mean the tool is ready for everyone.
+
+Before expanding, test the cases the pilot avoided and check whether people can catch its mistakes. We also need to know whether the gains hold up once we factor in extra checks and support.
 
 Agree on what would be good enough for each decision before you start.
 
-The learning loop brings you back to the assumptions you started with. What has the evidence taught you? Does it make sense to continue, change direction, or stop?
+The learning loop at the bottom of the canvas brings you back to the assumptions you started with. What has the evidence taught you? Does it make sense to continue, change direction, or stop?
 
 The detailed version has 43 questions for deeper exploration or to keep as a desk reference.
 

@@ -47,7 +47,7 @@ Connect ideas to the conditions they relate to. Some conditions may turn out to 
 
 **What must be true is not the same as how we make it true.**
 
-We often introduce new processes, systems, or automation without retiring the work they were meant to replace. Old reports, spreadsheets, approvals, and checks can live on alongside their replacements. That is one way process debt builds up. Designing new work is also a chance to remove old work.
+We often introduce new processes, systems, or automation without retiring the work they were meant to replace. Old reports, spreadsheets, approvals, and checks can live on alongside their replacements. That is one form of process debt: the burden created when we keep adding to a process without rethinking it as a whole. Designing new work is also a chance to remove old work.
 
 ## The tool
 

@@ -75,5 +75,10 @@
     "requirements-compass",
     "behavior-lens",
     "pivot-radar"
+  ],
+  "sprint-mirror": [
+    "behind-the-bottleneck",
+    "process-gate",
+    "invisible-work-canvas"
   ]
 }

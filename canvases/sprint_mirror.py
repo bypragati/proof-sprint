@@ -1,0 +1,233 @@
+"""Sprint Mirror. Diagram coordinates for each scene are in a 100 x 68 unit frame."""
+from design import ink, paper, dark, sage, soft, mid, border, faint, muted, rust, rustink, peach, length
+from reportlab.lib.colors import HexColor
+
+
+def scene(b,i,x,y):
+    c=b.c
+    c.saveState()
+    c.translate(x-50,b.h-y)
+    c.scale(1,-1)
+    def line(*pts,col=ink,t=2,fill=None):
+        p=c.beginPath()
+        p.moveTo(*pts[:2])
+        for j in range(2,len(pts),2):p.lineTo(*pts[j:j+2])
+        if fill:p.close()
+        c.drawPath(p,**b.style(fill,col,t))
+    def dot(x,y,r=3,f=ink,edge=None):
+        c.circle(x,y,r,**b.style(f,edge,1.8))
+    def box(x,y,w,h,f=soft,edge=dark,r=1):
+        c.roundRect(x,y,w,h,r,**b.style(f,edge,1.9))
+    def person(x,y,arms,legs,lean=0,size=1,color=ink):
+        c.saveState()
+        c.translate(x,y); c.scale(size,size)
+        dot(0,0,5.4,color)
+        line(0,10,lean,26,t=8,col=color)
+        for arm in arms: line(0,10,*arm,t=4.3,col=color)
+        for leg in legs: line(lean,25,*leg,t=5.4,col=color)
+        c.restoreState()
+    def briefcase(x,y):
+        box(x+5,y-3,6,4,paper,dark)
+        box(x,y,16,11,sage,dark,2)
+        line(x+1,y+5,x+15,y+5,col=paper,t=1.2)
+    def fire(x,y,s=1):
+        c.saveState(); c.translate(x,y);c.scale(s,s)
+        p=c.beginPath();p.moveTo(0,0)
+        p.curveTo(-22,-2,-10,-17,-12,-22)
+        p.curveTo(-9,-21,-6,-17,-6,-14)
+        p.curveTo(1,-24,-5,-28,-1,-36)
+        p.curveTo(13,-25,6,-17,10,-16)
+        p.lineTo(14,-23);p.curveTo(21,-11,15,0,0,0)
+        c.drawPath(p,**b.style(rust,None,1))
+        line(-5,-1,-6,-9,-2,-6,1,-18,6,-6,4,-1,fill=peach,col=None)
+        c.restoreState()
+    def sign(x,y,d):
+        line(x-12*d,y,x+12*d,y,x+17*d,y+4,x+12*d,y+8,x-12*d,y+8,col=dark,fill=mid)
+    def wall(x):
+        box(x,5,24,58,soft,sage,0)
+        for j in range(6):
+            y=5+9.6*j
+            line(x,y,x+24,y,col=sage,t=1.3)
+            for xx in ([7,19] if j%2 else [12]):line(x+xx,y,x+xx,y+9.6,col=sage,t=1.1)
+    def climb(x,y):
+        person(x,y,[(8,9,15,-3),(3,14,11,10)],[(7,25,9,34),(-4,35,-10,42)],-4,.76)
+    if i==0:
+        box(5,39,32,5,mid)
+        for xx in [8,34]:line(xx,44,xx,60,col=dark,t=3)
+        dot(22,20,10,paper,sage);line(22,13,22,20,28,20,col=dark)
+        person(56,12,[(-11,17,-6,23),(9,19,18,18)],[(-6,36,-13,46),(6,33,12,46)],-2)
+        briefcase(66,32)
+        line(77,15,77,5,88,3,88,13,col=dark);dot(74,16,3,dark);dot(85,14,3,dark)
+    elif i==1:
+        box(46,15,41,46,mid,dark);box(51,19,31,42,paper,dark)
+        dot(66.5,8,5,paper,sage);line(66,8,69,5,col=dark)
+        person(67,28,[(-7,14,-7,23),(7,14,7,23)],[(-4,44),(4,44)],0,.67)
+        person(28,22,[(9,13,16,10),(-10,11,-14,18)],[(-9,35,-16,43),(3,33,11,44)],-4,.84)
+        briefcase(7,39);dot(42,30,2.5,rust)
+        line(4,62,95,62,col=sage)
+    elif i==2:
+        line(39,61,68,8,col=sage,t=2.6)
+        box(66,18,25,12,mid,dark,2)
+        line(68,18,72,10,85,10,89,18,col=dark,fill=soft)
+        dot(71,30,3,dark);dot(86,30,3,dark)
+        line(74,37,73,42,col=sage);line(82,37,81,42,col=sage)
+        person(30,15,[(-9,15,-10,26),(11,5,21,-9)],[(-4,45),(7,43)],1)
+        briefcase(11,43)
+        line(15,14,10,13,col=rust);line(19,8,16,4,col=rust)
+    elif i in (3,4,5):
+        box(45,10,30,50,soft,dark,0)
+        if i==3:
+            line(75,10,91,3,91,65,75,60,col=dark,fill=mid)
+            dot(86,36,2,dark)
+            person(62,21,[(-8,17,-19,19),(8,15,9,23)],[(-5,44),(5,44)],0,.85,dark)
+            person(28,22,[(9,15,20,20),(-12,14,-15,23)],[(-6,33,-13,43),(6,33,12,44)],-4,.86)
+        else:
+            box(45,10,30,50,mid,dark,0);dot(51,37,2.5,dark)
+            if i==4:
+                person(32,20,[(10,10,14,3),(-7,14,-7,23)],[(-12,34,-16,46),(1,36,6,46)],-5,.87)
+                line(48,18,52,14,col=rust);line(50,22,56,21,col=rust)
+            else:
+                person(21,21,[(-6,14,-12,21),(9,14,15,18)],[(-4,34,-12,43),(9,34,15,43)],3,.9)
+                line(31,16,36,14,col=sage);line(30,11,32,7,col=sage)
+    elif i==6:
+        fire(50,54,.84)
+        line(37,59,62,55,col=dark,t=3);line(37,55,62,59,col=dark,t=3)
+        for a in [1,-1]:
+            c.saveState()
+            if a==-1:c.translate(100,0);c.scale(-1,1)
+            box(6,47,15,10,mid,sage)
+            person(15,23,[(8,14,15,10)],[ (13,25,17,42)],0,.83)
+            line(26,34,42,20,col=dark);dot(42,20,3,paper,dark)
+            c.restoreState()
+    elif i==7:
+        fire(78,56,.72);fire(62,56,.38)
+        line(40,34,70,43,col=sage);line(40,35,64,51,col=sage)
+        person(25,17,[(8,17,15,17),(5,20,13,18)],[(-7,33,-13,43),(5,34,9,43)],-3)
+        line(4,58,12,58,18,48,15,33,21,30,38,34,col=dark,t=3)
+        box(37,31,7,5,dark,dark);line(19,14,32,14,col=dark,t=3)
+        dot(84,18,5,mid);dot(78,10,7,mid)
+    elif i==8:
+        fire(64,58,1.05);fire(83,58,.76);fire(46,58,.58)
+        dot(81,13,7,mid);dot(87,21,6,mid);dot(48,24,5,mid)
+        person(18,19,[(-9,15,-12,7),(13,9,19,18)],[(1,32,-10,42),(16,35,27,30)],8,.9)
+        line(4,59,96,59,col=sage)
+    elif i==9:
+        p=c.beginPath();p.moveTo(18,61);p.curveTo(20,36,87,33,56,5);p.curveTo(105,31,49,39,56,61)
+        c.drawPath(p,**b.style(soft,sage,2))
+        for xx,yy in [(39,55),(46,47),(57,41),(66,34),(70,26),(68,18),(63,12)]:
+            dot(xx,yy,1.7,sage)
+        person(30,15,[(11,19,12,22),(-7,14,-12,21)],[(-6,35,-5,46),(11,32,11,41)],2,.89)
+    elif i==10:
+        line(75,6,75,59,col=sage,t=3);sign(75,8,1);sign(75,19,-1)
+        box(6,31,12,18,mid,dark,4)
+        person(21,21,[(9,17,18,14)],[(-5,44),(6,44)],0,.85)
+        line(31,30,40,28,42,36,33,38,col=sage,fill=paper)
+        person(52,20,[(9,9,20,3),(-9,12,-9,22)],[(-4,45),(5,45)],0,.86)
+    elif i==11:
+        line(66,3,66,61,col=sage,t=3)
+        for j in range(4):sign(66,7+j*11,(-1)**j)
+        person(27,20,[(-9,3,-4,-4),(8,15,7,24)],[(-5,45),(5,45)],0,.87)
+        c.saveState();c.scale(1,-1);c.setFillColor(HexColor(rustink));c.setFont('B',14);c.drawString(33,-15,'?');c.restoreState()
+    elif i in (12,13):
+        wall(65);climb(56,9);climb(42,28)
+        if i==12:
+            person(19,30,[(10,8,23,1),(10,12,20,7)],[(-7,41),(11,41)],2,.77)
+        else:
+            person(15,20,[(-7,14,0,21),(11,11,15,4)],[(-5,46),(5,46)],0,.86)
+            dot(29,13,8,rust)
+            line(26,10,32,16,col=paper);line(26,16,32,10,col=paper)
+    elif i==14:
+        line(77,61,94,61,col=dark,t=3);line(86,61,86,13,81,7,71,7,col=dark,t=3)
+        box(63,5,13,5,mid,dark)
+        # One teammate clings to the post while another tugs at their leg.
+        dot(73,32,5)
+        line(48,37,64,35,t=8)
+        line(64,35,78,26,86,26,t=4)
+        line(64,35,75,40,86,38,t=4)
+        line(48,37,30,38,21,39,t=5)
+        line(48,37,55,47,49,58,t=5)
+        person(12,25,[(2,16,12,16),(10,10,16,11)],[(-4,40),(14,40)],4,.86)
+    elif i==15:
+        box(35,7,56,39,soft,sage)
+        for xx,yy in [(47,17),(62,17),(78,17),(47,34),(62,34),(78,34)]:
+            dot(xx-3,yy-2,3,sage);dot(xx+3,yy-2,3,sage)
+            dot(xx-2.5,yy+3,2,sage);dot(xx+2.5,yy+3,2,sage)
+            line(xx,yy-3,xx,yy+4,col=dark,t=1.3)
+        person(24,19,[(-7,13,-8,26),(15,10,29,5)],[(-5,45),(4,45)],0,.9)
+    elif i==16:
+        person(49,17,[(-12,16,-24,10),(12,15,22,12)],[(-5,45),(5,45)],0,.95)
+        line(18,13,18,19,12,29,28,29,22,19,22,13,col=dark,fill=soft)
+        line(16,25,24,25,col=sage,t=3);dot(18,8,1.6,rust);dot(23,4,2,sage)
+        line(65,25,73,21,81,24,89,21,89,34,81,38,73,35,65,39,col=dark,fill=mid)
+        line(77,24,77,35,col=sage)
+        dot(46,17,2.2,paper);dot(52,17,2.2,paper)
+    elif i==17:
+        for j in range(3):
+            yy=11+j*12
+            line(29,yy,78,yy,col=sage)
+            box([65,51,71][j]-2,yy-4,4,8,dark,dark)
+            dot(87,yy,4,soft,dark)
+        line(50,55,62,48,72,51,87,43,col=sage)
+        for xx,yy in [(50,55),(62,48),(72,51),(87,43)]:dot(xx,yy,2.6,dark)
+        person(26,21,[(12,11,29,3),(-8,16,-9,22)],[(-4,32,-10,45),(12,32,15,45)],4,.87)
+    c.restoreState()
+
+areas=[
+    ('Backlog to Done','How does work move from a request to completion?','Where does work slow down? What do we still have to figure out after we start?'),
+    ('Team Interfaces','What happens when we rely on another team?','When we need help from another team, how early do we ask?'),
+    ('Sprint Pace','How steady or rushed does the work feel?','Who has to rush at the end of the sprint? When does their work come in?'),
+    ('Problem Focus','Do we know what problem we’re trying to solve?','Who needs the work we’re doing? How will it help them?'),
+    ('Team Dynamics','How do we work together within our team?','What happens when someone asks for help or questions a decision?'),
+    ('Sprint Learning','How do we use what we learn from past sprints?','What do we do differently now? How can we tell if it helps?')
+]
+
+def draw(b,name,q):
+    b.intro(name,q)
+    end=b.box(48,233,340,'How it works','Think back over the past few sprints. Use the pictures to spot a pattern and pick one change to try together.')
+    y=end+37
+    for n,(title,body) in enumerate([
+        ('Vote on one shared board','Look across all six boxes. Pick three pictures that remind you of what keeps happening. Put a dot under each one.'),
+        ('Talk about the votes','Count the dots in each box. Pick the one or two boxes with the most votes. Ask why people chose those pictures.'),
+        ('Choose one change','Agree on one pattern to work on. Use the four questions below the pictures to record what you’ll try. Save the board.')
+    ],1):
+        y=b.step(95,y,n,title,body,295)+29
+    assert y-29<=871,y
+    x0=422
+    b.cap(x0,48,'Sprints reviewed')
+    b.line(x0+179,64,820,64,sage)
+    b.text(1240,48,'Three votes per person across the whole board',15,'B',dark,'right')
+    for i,(title,subtitle,_) in enumerate(areas):
+        x=x0+416*(i%2); y=86+201*(i//2)
+        b.rect(x,y,402,187,paper,12,border,1.3)
+        b.rect(x,y+16,5,20,sage,2)
+        b.text(x+17,y+15,title,19,'B',dark)
+        assert length(subtitle,14.5)<374
+        b.text(x+17,y+42,subtitle,14.5,'R',muted)
+        for j in range(3):
+            cx=x+69+132*j
+            scene(b,3*i+j,cx,y+69)
+            b.rect(cx-56,y+143,112,32,'#F3F6F3',7)
+            if j<2:b.line(cx+66,y+74,cx+66,y+173,faint,1)
+    b.cap(x0,706,'Our team’s plan')
+    b.line(x0+184,714,1240,714,faint)
+    for i,title in enumerate(['What keeps happening?','What do we think causes it?','What will we try next sprint?','Who will follow up?']):
+        x=x0+(i%2)*416;y=738+68*(i//2)
+        b.text(x,y,title,16,'B',dark)
+        b.line(x,y+49,x+402,y+49,border,1)
+    x=1277
+    b.reading_key(x)
+    end=b.para(x,87,'In Sprint Pace, a campfire might mean steady work. A wildfire might mean a rush to finish. Ask what the pictures meant to the people who chose them.',335,17,24)
+    b.cap(x,206,'Questions to ask')
+    y=239
+    for title,_,body in areas:
+        b.line(x,y+9,x+15,y+9,sage,3)
+        b.text(x+26,y,title,17.5,'B')
+        y=b.para(x+26,y+26,body,309,16,21)+15
+    print('Right column ends at',y)
+    assert y<=738,y
+    b.rect(x,738,335,125,peach,13)
+    b.cap(x+20,755,'After the next sprint',rustink)
+    b.para(x+20,783,'Did the change you chose on this board help your team?',295,16,21)
+    for dx,label in zip((27,108,186),('Yes','No','Partly')):
+        b.dot(x+dx,840,7,paper,rustink,1.6)
+        b.text(x+dx+15,832,label,16,'B',ink)

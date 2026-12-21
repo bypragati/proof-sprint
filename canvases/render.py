@@ -12,6 +12,7 @@ def master(slug):
     data=subprocess.check_output(['git','show',SOURCE+':tools/'+slug+'/canvas.pdf'],cwd=ROOT)
     return fitz.open(stream=data,filetype='pdf')
 def boards(slug):
+    if slug=='sprint-mirror':return [('canvas','Blank')]
     if slug in ['ai-pilot-canvas','scope-check']:return [('canvas','Lean'),('detailed','Detailed')]
     if slug=='ai-safety-card':return [('canvas','Card')]
     if slug=='invisible-work-canvas':return [('canvas','Blank · 1 of 2'),('canvas-part-2','Blank · 2 of 2'),('example-1','Worked example · 1 of 2'),('example-2','Worked example · 2 of 2')]
@@ -115,7 +116,12 @@ def render(slug):
     folder=ROOT/'tools'/slug
     lines=(folder/'README.md').read_text().splitlines()
     name,q=lines[0][2:],lines[2].strip('*')
-    if slug in ('behavior-lens','scope-check'):
+    if slug=='sprint-mirror':
+        from sprint_mirror import draw
+        b=Board(folder/'canvas.pdf',1660,940,name)
+        draw(b,name,q)
+        b.finish(name,'Blank')
+    elif slug in ('behavior-lens','scope-check'):
         with TemporaryDirectory() as tmp:
             import design,behavior_lens,scope_check
             save=design.HERE

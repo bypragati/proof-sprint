@@ -182,20 +182,20 @@ areas=[
 ]
 
 def draw(b,name,q):
-    b.intro(name,q)
-    end=b.box(48,233,340,'How it works','Think back over the past few sprints. Use the pictures to spot a pattern and pick one change to try together.')
+    b.intro(name,q.replace(" to each of us?", "\nto each of us?"))
+    end=b.box(48,233,340,'How it works','Use the pictures to reflect on how each of you experienced the sprint.')
     y=end+37
     for n,(title,body) in enumerate([
-        ('Vote on one shared board','Look across all six boxes. Pick three pictures that remind you of what keeps happening. Put a dot under each one.'),
-        ('Talk about the votes','Count the dots in each box. Pick the one or two boxes with the most votes. Ask why people chose those pictures.'),
-        ('Choose one change','Agree on one pattern to work on. Use the four questions below the pictures to record what you’ll try. Save the board.')
+        ('Reflect','Choose the picture in each area that best represents your experience. Put a dot under it, or skip the area.'),
+        ('Discuss','Look for patterns, agreement, and differences. Ask why people chose their pictures. Pick areas worth exploring.'),
+        ('Decide','Record what you learned. If a change is worth trying and within the team’s control, agree on it. Not every insight needs an action.')
     ],1):
         y=b.step(95,y,n,title,body,295)+29
     assert y-29<=871,y
     x0=422
     b.cap(x0,48,'Sprints reviewed')
     b.line(x0+179,64,820,64,sage)
-    b.text(1240,48,'Three votes per person across the whole board',15,'B',dark,'right')
+    b.text(1240,48,'Each person: one picture per area, or skip',15,'B',dark,'right')
     for i,(title,subtitle,_) in enumerate(areas):
         x=x0+416*(i%2); y=86+201*(i//2)
         b.rect(x,y,402,187,paper,12,border,1.3)
@@ -208,9 +208,9 @@ def draw(b,name,q):
             scene(b,3*i+j,cx,y+69)
             b.rect(cx-56,y+143,112,32,'#F3F6F3',7)
             if j<2:b.line(cx+66,y+74,cx+66,y+173,faint,1)
-    b.cap(x0,706,'Our team’s plan')
+    b.cap(x0,706,'What we learned')
     b.line(x0+184,714,1240,714,faint)
-    for i,title in enumerate(['What keeps happening?','What do we think causes it?','What will we try next sprint?','Who will follow up?']):
+    for i,title in enumerate(['What did we notice?','What might explain it?','What might we try, if anything?','Who will follow up, if needed?']):
         x=x0+(i%2)*416;y=738+68*(i//2)
         b.text(x,y,title,16,'B',dark)
         b.line(x,y+49,x+402,y+49,border,1)
@@ -227,7 +227,7 @@ def draw(b,name,q):
     assert y<=738,y
     b.rect(x,738,335,125,peach,13)
     b.cap(x+20,755,'After the next sprint',rustink)
-    b.para(x+20,783,'Did the change you chose on this board help your team?',295,16,21)
+    b.para(x+20,783,'If you tried a change, did it help?',295,16,21)
     for dx,label in zip((27,108,186),('Yes','No','Partly')):
         b.dot(x+dx,840,7,paper,rustink,1.6)
         b.text(x+dx+15,832,label,16,'B',ink)

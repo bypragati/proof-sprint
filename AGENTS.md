@@ -4,7 +4,12 @@ A public library of practical frameworks for making complex things easier to thi
 
 ## Writing
 - Write as an experienced colleague talking with a reader. Warm, curious, reflective, precise, conversational; occasional dry humor. No em dashes, marketing language, consultant-speak or metaphor soup.
-- Grade 8 Flesch-Kincaid ceiling for public prose; aim for 7–8. Check each major section as well as the full text. Simplify the language, not the thinking. Preserve nuance, memorable wording, examples and the author's voice.
+- Write for a capable colleague who is new to the tool, not new to work. Assume professional competence. Define only terms the tool invents or uses in its own way.
+- Plain words, full thoughts. Preserve connections between ideas (including because and so), professional vocabulary, nuance, memorable wording, concrete examples, and the author's voice. Readability scores are optional diagnostics, never a ceiling or target.
+- Say what the tool does: what is on the page, how it is arranged, and what the reader can take away. Favor specifics and professional judgment over generic summaries, cliches, and soft claims that could describe any tool.
+- Explain the canvas rather than reciting it. Explain why a distinction or action matters and what the reader might notice; retain mechanics needed for first-time use and genuine safeguards.
+- Avoid formulaic example openers and repeated disclaimers. Use contrast when it expresses a real insight. A worked example may use present tense, but never present sample outcomes as observed evidence.
+- Read the prose aloud to a respected peer. If their reaction would be “yes, obviously,” cut it; if it would be “like what?”, show the concrete example. These are judgment calls, not sentence quotas or prohibited-word lists.
 - Earn every claim through reasoning, experience, evidence or an example. Distinguish lived experience, research, illustrative examples and untested ideas. Never invent results or experience.
 - Preserve approved source text and diagrams. Do not rewrite old material for consistency alone.
 - Prefer familiar words such as "project" over "initiative." Use a more specific term only if the distinction matters.
@@ -41,7 +46,7 @@ A public library of practical frameworks for making complex things easier to thi
 Source: the existing December 2026 Field Notes & Tools for Thinking editorial and design guide, adapted to a standalone public library. The original archive remains private; Medium-specific and publishing operations are retired.
 
 ## Discovery and presentation
-- Use the slightly tipsy test. Can a busy reader recognize their problem, see the idea, and get the tool with little effort? Let them choose how deeply to apply it.
+- Use the slightly tipsy test for navigation and first-use clarity. Assume a busy, capable reader, not a beginner to their profession. Can they recognize their problem, see the idea, find a starting point, and get the tool with little effort? Let them choose how deeply to apply it.
 - Use the Oxford comma for every list of three or more, including wrapped text in PDF guides, step headers, examples, and legends. Check the rendered files. Keep the first person where natural. One central takeaway can include a specific example. Preserve relevant independent references and remove superseded article links from the public page.
 - Use “Worked example” for every example. Omit labels such as “Fictional” or “Illustrative”. Drop general date and version fields. Keep meaningful dates such as a handover deadline. Keep clearly separate the role of examples and claims supported by evidence.
 - Unify type, spacing, and footers. Protect the purpose of the geometry. Process Gate colors preserve traceability. Solution Field Map tags show one chosen lens. Keep the dark sage dividers on the 24 × 18 inch Process Audit Canvas. Gate colors and traffic-light colors are functional exceptions to the core palette. Keep labels readable without relying on color.

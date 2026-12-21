@@ -26,7 +26,7 @@ The images set the context. You can feel the difference between a campfire and a
 
 ## How to use it
 
-**Reflect.** Print the board or put the PNG on a shared whiteboard. Add the sprint number or dates. Think back over the sprint and choose an image in each area that best represents your experience.
+**Reflect.** Print the board or put the PNG on a shared whiteboard. Add the sprint number or dates. Think back over the sprint and vote on each of the four areas. Choose the image that best represents your experience.
 
 **Discuss.** Look for patterns, agreements, and differences. Ask why people chose what they did. In Sprint Pace, a developer might choose the campfire while the tester chooses the wildfire. How could the same sprint feel relaxed to one person and out of control to another?
 

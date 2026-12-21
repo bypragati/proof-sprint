@@ -220,7 +220,7 @@ def draw(b,name,q):
     end=b.box(48,233,340,'How it works','Choose the image that best represents your experience. Then talk about it as a team.')
     y=end+37
     for n,(title,body) in enumerate([
-        ('Reflect','Choose an image in each area that best represents your experience.'),
+        ('Reflect','Vote on each of the four areas. Choose the image that best represents your experience.'),
         ('Discuss','Look for patterns, agreements, and differences. Ask why people chose what they did. Pick areas worth exploring.'),
         ('Decide','Record what you learned. If a change is worth trying and within the team’s control, agree on it. Not every insight needs an action item. Sometimes it helps just to understand why.')
     ],1):

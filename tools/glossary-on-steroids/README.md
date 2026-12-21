@@ -19,11 +19,13 @@ Each row captures a term, what it means in your business, the rules that apply, 
 
 - **Term and business meaning:** What does it mean here? Include aliases, acronyms, or different meanings across teams.
 
-**Connect the rules.** Record the rules that give the term meaning in practice, and connect it to related terms.
+**Connect the rules.** Record the rules that give the term meaning in practice, and link it to related terms.
+
 - **Business rules:** What must be true? What rules shape the meaning or use of this term?
 - **Exceptions and edge cases:** When does the usual rule not apply? What happens instead? What unusual cases are known?
 - **Related terms:** Link to other rows and build a shared vocabulary.
-**Check the gaps.** Check the entries against their sources and flag questions that remain open.
+
+**Check the gaps.** Compare the entries with their sources and flag questions that remain open.
 
 - **Sources:** Link to the exact documents or sections that support the rules.
 - **Still to clarify:** Capture gaps, conflicting rules, and questions that remain open.

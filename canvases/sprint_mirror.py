@@ -206,30 +206,30 @@ def scene(b,i,x,y,scale=1):
 
 areas=[
     ('Backlog to Done','How smoothly work moved from backlog to completion',
-     'Were tasks ready and requirements clear? What caused delays or rework?', (0,1,2)),
+     'Was the work clear and ready before we started? Could we finish it without delays or rework?', (0,1,2)),
     ('External Dependencies','How well we got what we needed from outside the team',
-     'What decisions, input, or handoffs did we need from others? Did we get them in time?', (3,4,5)),
+     'Did other teams know what we needed and when? Did their input or decisions arrive in time?', (3,4,5)),
     ('Sprint Pace','How manageable the pace of work felt throughout the sprint',
-     'Was work steady or did it come in bursts? When did people feel under pressure?', (6,7,8)),
+     'Did work arrive steadily? Was there room to handle surprises and still do the work well?', (6,7,8)),
     ('Team Dynamics','How we worked together within the team',
-     'Did we help each other when needed? How did we handle disagreements and feedback?', (12,13,14))
+     'Could we ask for help and get it? Could we disagree or give feedback openly?', (12,13,14))
 ]
 
 def draw(b,name,q):
-    b.intro(name,q.replace(" to each of us?", "\nto each of us?"))
-    end=b.box(48,233,340,'How it works','Use visual metaphors to reflect on how the sprint felt to each of you.')
+    b.intro(name,q)
+    end=b.box(48,233,340,'How it works','Each person picks the pictures that match how the sprint felt. Then the team talks about why.')
     y=end+37
     for n,(title,body) in enumerate([
-        ('Reflect','Vote for the image in each area that best represents your experience, or skip the area.'),
-        ('Discuss','Ask why people voted as they did. Look for patterns and differences. Pick areas worth exploring based on what the team needs.'),
-        ('Decide','Record what you learned. Agree on a change or follow-up if useful. Not every insight needs an action.')
+        ('Reflect','Before you discuss, choose the picture in each area that best matches your own experience. Skip any area you like.'),
+        ('Discuss','Ask people what their pictures meant to them. Where do you agree? Where do you differ? Explore what matters most right now.'),
+        ('Decide','Record what you learned. If there’s a change within your control, try it. Not every insight needs an action.')
     ],1):
         y=b.step(95,y,n,title,body,295)+29
     assert y-29<=871,y
     x0=422
     b.cap(x0,48,'Sprints reviewed')
     b.line(x0+179,64,820,64,sage)
-    b.text(1240,48,'Each person: one vote per area, or skip',15,'B',dark,'right')
+    b.text(1240,48,'Each person: one picture per area, or skip',15,'B',dark,'right')
     for i,(title,subtitle,_,images) in enumerate(areas):
         x=x0+416*(i%2); y=86+281*(i//2)
         b.rect(x,y,402,265,paper,12,border,1.3)
@@ -250,17 +250,18 @@ def draw(b,name,q):
         b.line(x,y+69,x+402,y+69,border,1)
     x=1277
     b.reading_key(x)
-    end=b.para(x,87,'These images are visual metaphors, not ratings. You can feel the difference between a campfire and a wildfire. Ask what the image meant to each person.',335,17,24)
-    b.cap(x,206,'Questions to ask')
+    end=b.para(x,87,'The same sprint can feel different to each person on the team. Pictures let people show that before they have to explain it. You can feel the difference between a campfire and a wildfire. The pictures aren’t ratings. Whoever chose one says what it means.',335,17,24)
+    top=end+18
+    b.cap(x,top,'Questions to ask')
     for i,(title,_,body,_) in enumerate(areas):
-        y=239+118*i
+        y=top+32+101*i
         b.line(x,y+9,x+15,y+9,sage,3)
         b.text(x+26,y,title,17.5,'B')
         end=b.para(x+26,y+26,body,309,16,21)
-        assert end<=y+110 and end<=738,(title,end)
+        assert end<=y+92 and end<=728,(title,end)
     b.rect(x,738,335,125,peach,13)
     b.cap(x+20,755,'After the next sprint',rustink)
-    b.para(x+20,783,'If you tried a change, did it help?',295,16,21)
+    b.para(x+20,783,'Bring this board back and compare. If you tried a change, did it help?',295,16,21)
     for dx,label in zip((27,108,186),('Yes','No','Partly')):
         b.dot(x+dx,840,7,paper,rustink,1.6)
         b.text(x+dx+15,832,label,16,'B',ink)

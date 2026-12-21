@@ -3,11 +3,11 @@ from design import ink, paper, dark, sage, soft, mid, border, faint, muted, rust
 from reportlab.lib.colors import HexColor
 
 
-def scene(b,i,x,y):
+def scene(b,i,x,y,scale=1):
     c=b.c
     c.saveState()
-    c.translate(x-50,b.h-y)
-    c.scale(1,-1)
+    c.translate(x-50*scale,b.h-y)
+    c.scale(scale,-scale)
     def line(*pts,col=ink,t=2,fill=None):
         p=c.beginPath()
         p.moveTo(*pts[:2])
@@ -51,7 +51,34 @@ def scene(b,i,x,y):
             for xx in ([7,19] if j%2 else [12]):line(x+xx,y,x+xx,y+9.6,col=sage,t=1.1)
     def climb(x,y):
         person(x,y,[(8,9,15,-3),(3,14,11,10)],[(7,25,9,34),(-4,35,-10,42)],-4,.76)
-    if i==0:
+    if i in (18,19,20):
+        # One traveler on the same journey: forward progress, waiting, and returning.
+        line(5,61,95,61,col=sage,t=2.5)
+        if i==18:
+            person(31,16,[(-11,17,-7,25),(9,19,16,19)],[(-6,37,-13,46),(7,32,14,45)],-2,.94)
+            briefcase(45,34)
+            line(62,25,89,25,col=sage,t=3)
+            line(82,18,89,25,82,32,col=sage,t=3)
+        elif i==19:
+            person(18,24,[(-6,14,-6,23),(8,15,15,17)],[(-5,37,-10,44),(4,35,8,44)],0,.78)
+            briefcase(28,37)
+            person(54,24,[(-7,14,-7,23),(7,14,7,23)],[(-5,44),(5,44)],0,.78, dark)
+            box(76,39,15,22,mid,dark,2)
+            line(77,40,90,40,col=dark,t=2)
+            dot(57,10,9,paper,sage)
+            line(57,4,57,10,62,14,col=dark,t=1.7)
+            line(68,51,75,51,col=rust,t=2.5)
+        else:
+            # A barrier forces the traveler to return along the same path.
+            person(48,21,[(-9,18,-15,18),(9,14,9,22)],[(-7,34,-14,43),(5,33,11,44)],-3,.84)
+            briefcase(18,37)
+            line(71,43,94,43,col=dark,t=3)
+            line(74,43,74,60,col=dark,t=2.5);line(91,43,91,60,col=dark,t=2.5)
+            line(73,44,80,36,87,44,94,36,col=rust,t=2.6)
+            p=c.beginPath();p.moveTo(84,28);p.curveTo(84,8,60,4,38,9);p.lineTo(19,9)
+            c.drawPath(p,**b.style(None,rust,3))
+            line(25,2,18,9,25,16,col=rust,t=3)
+    elif i==0:
         box(5,39,32,5,mid)
         for xx in [8,34]:line(xx,44,xx,60,col=dark,t=3)
         dot(22,20,10,paper,sage);line(22,13,22,20,28,20,col=dark)
@@ -173,12 +200,14 @@ def scene(b,i,x,y):
     c.restoreState()
 
 areas=[
-    ('Backlog to Done','How does work move from a request to completion?','Where does work slow down? What do we still have to figure out after we start?'),
-    ('Working with other teams','What happens when we rely on another team?','When we need help from another team, how early do we ask?'),
-    ('Sprint Pace','How steady or rushed does the work feel?','Who has to rush at the end of the sprint? When does their work come in?'),
-    ('Problem Focus','Do we know what problem we’re trying to solve?','Who needs the work we’re doing? How will it help them?'),
-    ('Team Dynamics','How do we work together within our team?','What happens when someone asks for help or questions a decision?'),
-    ('Sprint Learning','How do we use what we learn from past sprints?','What do we do differently now? How can we tell if it helps?')
+    ('Backlog to Done','How smoothly work moved from backlog to completion',
+     'Was the work ready when we started? Did we understand what was needed and why? Where did work slow down or get stuck? Did unclear requirements or late discoveries cause rework?', (18,19,20)),
+    ('Team Interfaces','How well we could get what we needed from outside the team',
+     'What did we need from outside the team? Did we get the decisions, input, or handoffs when we needed them?', (3,4,5)),
+    ('Sprint Pace','How manageable the pace of work felt throughout the sprint',
+     'Was the work spread out, or did it pile up at the end? Who felt under pressure, and when?', (6,7,8)),
+    ('Team Dynamics','How we supported each other and worked through disagreements',
+     'What happened when someone needed help, offered feedback, or questioned a decision?', (12,13,14))
 ]
 
 def draw(b,name,q):
@@ -196,33 +225,33 @@ def draw(b,name,q):
     b.cap(x0,48,'Sprints reviewed')
     b.line(x0+179,64,820,64,sage)
     b.text(1240,48,'Each person: one picture per area, or skip',15,'B',dark,'right')
-    for i,(title,subtitle,_) in enumerate(areas):
-        x=x0+416*(i%2); y=86+201*(i//2)
-        b.rect(x,y,402,187,paper,12,border,1.3)
+    for i,(title,subtitle,_,pictures) in enumerate(areas):
+        x=x0+416*(i%2); y=86+281*(i//2)
+        b.rect(x,y,402,265,paper,12,border,1.3)
         b.rect(x,y+16,5,20,sage,2)
-        b.text(x+17,y+15,title,19,'B',dark)
-        assert length(subtitle,14.5)<374
-        b.text(x+17,y+42,subtitle,14.5,'R',muted)
-        for j in range(3):
+        b.text(x+17,y+15,title,20,'B',dark)
+        end=b.para(x+17,y+45,subtitle,367,15.5,20,'R',muted)
+        assert end<=y+86,(title,end)
+        for j,scene_id in enumerate(pictures):
             cx=x+69+132*j
-            scene(b,3*i+j,cx,y+69)
-            b.rect(cx-56,y+143,112,32,'#F3F6F3',7)
-            if j<2:b.line(cx+66,y+74,cx+66,y+173,faint,1)
-    b.cap(x0,706,'What we learned')
-    b.line(x0+184,714,1240,714,faint)
+            scene(b,scene_id,cx,y+100,1.16)
+            b.rect(cx-56,y+190,112,60,'#F3F6F3',7)
+            if j<2:b.line(cx+66,y+96,cx+66,y+250,faint,1)
+    b.cap(x0,652,'What we learned')
+    b.line(x0+184,660,1240,660,faint)
     for i,title in enumerate(['What did we notice?','What might explain it?','What might we try, if anything?','Who will follow up, if needed?']):
-        x=x0+(i%2)*416;y=738+68*(i//2)
+        x=x0+(i%2)*416;y=684+90*(i//2)
         b.text(x,y,title,16,'B',dark)
-        b.line(x,y+49,x+402,y+49,border,1)
+        b.line(x,y+69,x+402,y+69,border,1)
     x=1277
     b.reading_key(x)
     end=b.para(x,87,'In Sprint Pace, a campfire might mean steady work. A wildfire might mean a rush to finish. Ask what the pictures meant to the people who chose them.',335,17,24)
     b.cap(x,206,'Questions to ask')
     y=239
-    for title,_,body in areas:
+    for title,_,body,_ in areas:
         b.line(x,y+9,x+15,y+9,sage,3)
         b.text(x+26,y,title,17.5,'B')
-        y=b.para(x+26,y+26,body,309,16,21)+15
+        y=b.para(x+26,y+26,body,309,16,21)+17
     print('Right column ends at',y)
     assert y<=738,y
     b.rect(x,738,335,125,peach,13)

@@ -11,32 +11,36 @@ It’s Friday, the last day of a sprint, and five tasks land on the tester’s d
 
 I’ve sat through a lot of sprint retrospectives. The same problems kept coming back.
 
-Sprint Mirror gives a team four areas to look back on. Each person votes in all four, choosing the image that best represents their experience. Then the team talks about what it sees.
+Sprint Mirror gives a team four areas to look back on. Each person votes in all four, choosing the image that best represents their experience. Then the team talks about it.
+
+The four areas give us a more specific way to reflect on a sprint than whether it went well or poorly:
 
 - **Backlog to Done:** How smoothly tasks moved from to-do to done. Were tasks ready and requirements clear? What caused delays or rework?
 - **External Dependencies:** How well we got what we needed from outside the team. What decisions, input, or handoffs did we need from others? Did we get them in time?
 - **Sprint Pace:** How manageable the pace of work felt throughout the sprint. Was work steady or did it come in bursts? When did people feel under pressure?
 - **Team Dynamics:** How we worked together within the team. Did we help each other when needed? How did we handle disagreements and feedback?
 
-The questions start with what helps each area work well: clear requirements, timely input, a steady pace, and people who help each other. They give the team something more specific to talk about than whether the sprint went well or poorly.
+The questions come from what makes each area work well: clear requirements, timely input, a steady pace, and people who help each other.
 
-The areas can tell different stories. A team could deliver everything it planned and still have an exhausting sprint. People could support each other well even when an outside dependency held up their work.
+These areas can overlap. A team could deliver everything successfully and still have an exhausting sprint. People could support each other well even when an outside dependency held up their work. The four areas help us talk about those differences.
 
-The images set the context. You can feel the difference between a campfire and a wildfire before you find the words for it.
+The images set the context. You feel the difference between a campfire and a wildfire before you have to find the words for it. Two people can show how differently they experienced the same sprint before either has to defend a position.
 
 ## How to use it
 
 **Reflect.** Print the board or put the PNG on a shared whiteboard. Add the sprint number or dates. Think back over the sprint and vote on each of the four areas. Choose the image that best represents your experience.
 
-**Discuss.** Look for patterns, agreements, and differences. Ask why people chose what they did. In Sprint Pace, a developer might choose the campfire while the tester chooses the wildfire. How could the same sprint feel relaxed to one person and out of control to another?
+**Discuss.** Look for patterns, agreements, and differences. Ask why people chose what they did, rather than interpreting the votes for them. A developer might vote for the campfire in Sprint Pace while the tester votes for the wildfire. How could the same sprint feel relaxed to one person and out of control to another?
 
-Pick the areas worth exploring. There’s no mathematical rule for this. Three votes for one image don’t make it the most important topic. Whoever is facilitating should consider the team’s culture, context, and what it needs right now.
+Pick areas worth exploring. There’s no mathematical rule for choosing discussion topics. The Scrum Master, or whoever is facilitating, should consider the team’s culture, context, and what it needs right now.
 
-**Decide.** Record what you learned. If a change is worth trying and within the team’s control, agree on it. In our example, developers finish tasks throughout the week but send them all for testing on Friday. They could try sending each task as soon as it’s ready. The tester could track when the work comes in.
+**Decide.** Record what you learned in the space below the images: the patterns you noticed, what might explain them, what you might try, and who will follow up.
 
-Not every insight needs an action item. Sometimes the cause sits outside the team, and an action item only gives someone a task they can’t finish. Sometimes the team needs to watch for a pattern before it changes anything. And sometimes it’s enough to understand why a sprint was hard on someone. That understanding can change how people work together, even if nobody writes down a task.
+If a change is worth trying and within the team’s control, agree on it. In our example, developers finish tasks throughout the week but send them all for testing on Friday. They could try sending each task as soon as it’s ready. The tester could track when the work comes in.
 
-Save the board and bring it back next time. If you tried a change, did it help? After a few sprints, put the boards side by side. What kept working well? Which problems kept coming back?
+Not every insight needs an action item. Sometimes the cause lies outside the team’s control, and an action item only gives someone a task they can’t finish. Some insights are worth acknowledging, monitoring, or raising outside the team. Understanding why people feel a certain way is a valuable outcome in itself.
+
+Save the board and bring it back next time. If you tried a change, did it help? After a few meetings, put the boards side by side. What kept working well? Which problems kept coming back?
 
 ## Worth remembering
 

@@ -86,21 +86,31 @@ def scene(b,i,x,y,scale=1):
         briefcase(66,32)
         line(77,15,77,5,88,3,88,13,col=dark);dot(74,16,3,dark);dot(85,14,3,dark)
     elif i==1:
-        box(46,15,41,46,mid,dark);box(51,19,31,42,paper,dark)
-        dot(66.5,8,5,paper,sage);line(66,8,69,5,col=dark)
-        person(67,28,[(-7,14,-7,23),(7,14,7,23)],[(-4,44),(4,44)],0,.67)
-        person(28,22,[(9,13,16,10),(-10,11,-14,18)],[(-9,35,-16,43),(3,33,11,44)],-4,.84)
-        briefcase(7,39);dot(42,30,2.5,rust)
-        line(4,62,95,62,col=sage)
+        # The elevator is already closing: a brief wait for the next one.
+        box(46,12,44,50,mid,dark);box(51,17,34,45,paper,dark)
+        dot(68,6,5,paper,sage);line(68,6,71,3,col=dark)
+        person(68,25,[(-7,14,-7,23),(7,14,7,23)],[(-4,44),(4,44)],0,.73)
+        box(51,17,8,45,mid,dark,0);box(77,17,8,45,mid,dark,0)
+        line(55,37,58,37,col=dark,t=1.3);line(81,37,78,37,col=dark,t=1.3)
+        person(26,22,[(9,13,16,10),(-10,11,-14,18)],[(-9,35,-16,43),(3,33,11,44)],-4,.84)
+        briefcase(5,39);dot(43,30,2.5,rust)
+        line(4,63,95,63,col=sage)
+        line(7,17,16,17,col=sage,t=1.6);line(9,12,15,12,col=sage,t=1.6)
     elif i==2:
-        line(39,61,68,8,col=sage,t=2.6)
-        box(66,18,25,12,mid,dark,2)
-        line(68,18,72,10,85,10,89,18,col=dark,fill=soft)
-        dot(71,30,3,dark);dot(86,30,3,dark)
-        line(74,37,73,42,col=sage);line(82,37,81,42,col=sage)
-        person(30,15,[(-9,15,-10,26),(11,5,21,-9)],[(-4,45),(7,43)],1)
-        briefcase(11,43)
-        line(15,14,10,13,col=rust);line(19,8,16,4,col=rust)
+        # A departing taxi: the traveler is left far from the destination.
+        line(47,63,65,8,col=sage,t=2);line(96,63,94,8,col=sage,t=2)
+        # Rear of taxi, with roof sign, window, and tail lights.
+        box(72,3,13,5,mid,dark,1)
+        line(64,19,69,8,88,8,93,19,col=dark,fill=soft)
+        box(62,18,33,16,mid,dark,3)
+        box(70,11,17,8,paper,dark,1)
+        box(65,22,6,4,rust,rust,1);box(86,22,6,4,rust,rust,1)
+        box(76,27,6,3,paper,dark,1)
+        box(66,33,6,5,dark,dark,1);box(86,33,6,5,dark,dark,1)
+        line(71,41,68,48,col=sage,t=2);line(86,41,89,48,col=sage,t=2)
+        person(29,19,[(-9,15,-10,26),(11,5,21,-11)],[(-4,43),(7,43)],1,.94)
+        briefcase(10,43)
+        line(15,15,10,12,col=rust);line(20,9,17,5,col=rust)
     elif i in (3,4,5):
         box(45,10,30,50,soft,dark,0)
         if i==3:
@@ -155,25 +165,20 @@ def scene(b,i,x,y,scale=1):
         for j in range(4):sign(66,7+j*11,(-1)**j)
         person(27,20,[(-9,3,-4,-4),(8,15,7,24)],[(-5,45),(5,45)],0,.87)
         c.saveState();c.scale(1,-1);c.setFillColor(HexColor(rustink));c.setFont('B',14);c.drawString(33,-15,'?');c.restoreState()
-    elif i in (12,13):
-        wall(65);climb(56,9);climb(42,28)
+    elif i in (12,13,14):
+        wall(65)
         if i==12:
+            # Teammates boost and reach for one another at the same wall.
+            climb(56,9);climb(42,28)
             person(19,30,[(10,8,23,1),(10,12,20,7)],[(-7,41),(11,41)],2,.77)
+        elif i==13:
+            # One person climbs alone while another stands apart.
+            climb(56,17)
+            person(18,25,[(-7,15,4,21),(8,15,-4,21)],[(-6,43),(6,43)],0,.86)
         else:
-            person(15,20,[(-7,14,0,21),(11,11,15,4)],[(-5,46),(5,46)],0,.86)
-            dot(29,13,8,rust)
-            line(26,10,32,16,col=paper);line(26,16,32,10,col=paper)
-    elif i==14:
-        line(77,61,94,61,col=dark,t=3);line(86,61,86,13,81,7,71,7,col=dark,t=3)
-        box(63,5,13,5,mid,dark)
-        # One teammate clings to the post while another tugs at their leg.
-        dot(73,32,5)
-        line(48,37,64,35,t=8)
-        line(64,35,78,26,86,26,t=4)
-        line(64,35,75,40,86,38,t=4)
-        line(48,37,30,38,21,39,t=5)
-        line(48,37,55,47,49,58,t=5)
-        person(12,25,[(2,16,12,16),(10,10,16,11)],[(-4,40),(14,40)],4,.86)
+            # One teammate climbs while another pulls in the opposite direction.
+            person(55,11,[(10,8,13,1),(10,15,13,12)],[(-8,32,-18,36),(8,32,11,42)],-3,.92)
+            person(17,31,[(14,12,25,13),(12,14,25,15)],[(-9,35,-13,37),(12,35,19,37)],6,.83)
     elif i==15:
         box(35,7,56,39,soft,sage)
         for xx,yy in [(47,17),(62,17),(78,17),(47,34),(62,34),(78,34)]:
@@ -201,38 +206,38 @@ def scene(b,i,x,y,scale=1):
 
 areas=[
     ('Backlog to Done','How smoothly work moved from backlog to completion',
-     'Was the work ready when we started? Did we understand what was needed and why? Where did work slow down or get stuck? Did unclear requirements or late discoveries cause rework?', (18,19,20)),
-    ('Team Interfaces','How well we could get what we needed from outside the team',
-     'What did we need from outside the team? Did we get the decisions, input, or handoffs when we needed them?', (3,4,5)),
+     'Were tasks ready and requirements clear? What caused delays or rework?', (0,1,2)),
+    ('External Dependencies','How well we got what we needed from outside the team',
+     'What decisions, input, or handoffs did we need from others? Did we get them in time?', (3,4,5)),
     ('Sprint Pace','How manageable the pace of work felt throughout the sprint',
-     'Was the work spread out, or did it pile up at the end? Who felt under pressure, and when?', (6,7,8)),
-    ('Team Dynamics','How we supported each other and worked through disagreements',
-     'What happened when someone needed help, offered feedback, or questioned a decision?', (12,13,14))
+     'Was work steady or did it come in bursts? When did people feel under pressure?', (6,7,8)),
+    ('Team Dynamics','How we worked together within the team',
+     'Did we help each other when needed? How did we handle disagreements and feedback?', (12,13,14))
 ]
 
 def draw(b,name,q):
     b.intro(name,q.replace(" to each of us?", "\nto each of us?"))
-    end=b.box(48,233,340,'How it works','Use the pictures to reflect on how each of you experienced the sprint.')
+    end=b.box(48,233,340,'How it works','Use visual metaphors to reflect on how the sprint felt to each of you.')
     y=end+37
     for n,(title,body) in enumerate([
-        ('Reflect','Choose the picture in each area that best represents your experience. Put a dot under it, or skip the area.'),
-        ('Discuss','Look for patterns, agreement, and differences. Ask why people chose their pictures. Pick areas worth exploring.'),
-        ('Decide','Record what you learned. If a change is worth trying and within the team’s control, agree on it. Not every insight needs an action.')
+        ('Reflect','Vote for the image in each area that best represents your experience, or skip the area.'),
+        ('Discuss','Ask why people voted as they did. Look for patterns and differences. Pick areas worth exploring based on what the team needs.'),
+        ('Decide','Record what you learned. Agree on a change or follow-up if useful. Not every insight needs an action.')
     ],1):
         y=b.step(95,y,n,title,body,295)+29
     assert y-29<=871,y
     x0=422
     b.cap(x0,48,'Sprints reviewed')
     b.line(x0+179,64,820,64,sage)
-    b.text(1240,48,'Each person: one picture per area, or skip',15,'B',dark,'right')
-    for i,(title,subtitle,_,pictures) in enumerate(areas):
+    b.text(1240,48,'Each person: one vote per area, or skip',15,'B',dark,'right')
+    for i,(title,subtitle,_,images) in enumerate(areas):
         x=x0+416*(i%2); y=86+281*(i//2)
         b.rect(x,y,402,265,paper,12,border,1.3)
         b.rect(x,y+16,5,20,sage,2)
         b.text(x+17,y+15,title,20,'B',dark)
         end=b.para(x+17,y+45,subtitle,367,15.5,20,'R',muted)
         assert end<=y+86,(title,end)
-        for j,scene_id in enumerate(pictures):
+        for j,scene_id in enumerate(images):
             cx=x+69+132*j
             scene(b,scene_id,cx,y+100,1.16)
             b.rect(cx-56,y+190,112,60,'#F3F6F3',7)
@@ -245,15 +250,14 @@ def draw(b,name,q):
         b.line(x,y+69,x+402,y+69,border,1)
     x=1277
     b.reading_key(x)
-    end=b.para(x,87,'In Sprint Pace, a campfire might mean steady work. A wildfire might mean a rush to finish. Ask what the pictures meant to the people who chose them.',335,17,24)
+    end=b.para(x,87,'These images are visual metaphors, not ratings. You can feel the difference between a campfire and a wildfire. Ask what the image meant to each person.',335,17,24)
     b.cap(x,206,'Questions to ask')
-    y=239
-    for title,_,body,_ in areas:
+    for i,(title,_,body,_) in enumerate(areas):
+        y=239+118*i
         b.line(x,y+9,x+15,y+9,sage,3)
         b.text(x+26,y,title,17.5,'B')
-        y=b.para(x+26,y+26,body,309,16,21)+17
-    print('Right column ends at',y)
-    assert y<=738,y
+        end=b.para(x+26,y+26,body,309,16,21)
+        assert end<=y+110 and end<=738,(title,end)
     b.rect(x,738,335,125,peach,13)
     b.cap(x+20,755,'After the next sprint',rustink)
     b.para(x+20,783,'If you tried a change, did it help?',295,16,21)

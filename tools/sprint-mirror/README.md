@@ -11,26 +11,30 @@ It’s Friday, the last day of a sprint, and five tasks land on the tester’s d
 
 I’ve sat through a lot of sprint retrospectives. The same problems kept coming back.
 
-Sprint Mirror is a board of pictures, from a campfire to a wildfire to a locked door. Each picture offers a way to describe how it felt to work through a sprint. Pictures let two people show how differently they experienced the same sprint before either has to defend a position.
+Sprint Mirror uses images as visual metaphors for how we experienced a sprint. A campfire and a wildfire evoke very different feelings. You feel the difference before you have to find the words for it.
+
+That's the point of using images rather than numbers or written labels. They start a conversation. Two people can show how differently they experienced the same sprint before either has to defend a position.
 
 The four areas give us a more specific way to reflect on a sprint than whether it went well or poorly:
 
-- **Backlog to Done:** How smoothly work moved from backlog to completion. Was the work ready when we started? Did we understand what was needed and why? Where did work slow down or get stuck? Did unclear requirements or late discoveries cause rework?
-- **Team Interfaces:** How well we could get what we needed from outside the team. Think about decisions, input, or handoffs we depended on. Did we get what we needed when we needed it?
-- **Sprint Pace:** How manageable the pace of work felt throughout the sprint. Was the work spread out, or did it pile up at the end? Who felt under pressure, and when?
-- **Team Dynamics:** How we supported each other and worked through disagreements. What happened when someone needed help, offered feedback, or questioned a decision?
+- **Backlog to Done:** How smoothly work moved from backlog to completion. Were tasks ready and requirements clear? What caused delays or rework?
+- **External Dependencies:** How well we got what we needed from outside the team. What decisions, input, or handoffs did we need from others? Did we get them in time?
+- **Sprint Pace:** How manageable the pace of work felt throughout the sprint. Was work steady or did it come in bursts? When did people feel under pressure?
+- **Team Dynamics:** How we worked together within the team. Did we help each other when needed? How did we handle disagreements and feedback?
 
-Backlog to Done looks at how the work moved. Sprint Pace looks at the pressure on the people doing it. Team Interfaces looks at how the team worked with others. Team Dynamics looks at how people within the team worked together.
+Backlog to Done looks at how the work moved. Sprint Pace looks at how it felt to do the work. External Dependencies looks outside the team. Team Dynamics looks within it.
 
 These areas can overlap. A team could deliver everything successfully and still have an exhausting sprint. People could support each other well even when an outside dependency held up their work. The four areas help us talk about those differences.
 
 ## How to use it
 
-**Reflect.** Print the board or put the PNG on a shared whiteboard. Think back over the sprint, or a few recent sprints. Look at each of the four areas. Choose the picture that best represents how you experienced the sprint and put a dot under it. Skip an area if you have nothing to share.
+**Reflect.** Print the board or put the PNG on a shared whiteboard. Think back over the sprint, or a few recent sprints. Look at each of the four areas and vote for the image that best represents how you experienced it. Skip an area if you have nothing to share.
 
-The pictures aren’t ratings. A developer might choose the campfire in Sprint Pace while the tester chooses the wildfire. How can the same sprint feel calm to one person and frantic to another?
+The images aren't ratings. Think of leaving the office on time, missing the elevator, or watching your ride pull away. In Backlog to Done, those might reflect smooth progress, a small delay, or a much bigger setback.
 
-**Discuss.** Look for patterns, points of agreement, and differences in experience. Ask people why they chose their pictures rather than interpreting their choices for them.
+A developer might vote for the campfire in Sprint Pace while the tester votes for the wildfire. Someone else might vote for the image of a person putting out a fire because there were problems, but they felt manageable. How could the same sprint feel relaxed to one person and out of control to another?
+
+**Discuss.** Look for patterns, points of agreement, and differences in experience. Ask people what their chosen images meant to them rather than interpreting the votes for them.
 
 Pick two or three areas worth exploring, or spend the time on one if that’s what the team needs. There’s no mathematical rule for choosing discussion topics. The Scrum Master, or whoever is facilitating, should consider the team’s culture, context, and what it needs right now.
 
@@ -38,7 +42,7 @@ Pick two or three areas worth exploring, or spend the time on one if that’s wh
 
 Sometimes the cause lies outside the team’s control. Understanding why people feel a certain way is a valuable outcome in itself. Some insights are worth acknowledging, monitoring, or raising outside the team. Not every observation needs to become an action, at least not right away.
 
-Use the space below the pictures to record what you learned and any change or follow-up you agreed on. Save the board.
+Use the space below the images to record what you learned and any change or follow-up you agreed on. Save the board.
 
 If you tried a change, bring the board back next time. Did the change help? After a few meetings, put the boards side by side. What kept working well? Which problems kept coming back?
 
@@ -50,4 +54,4 @@ Limit the discussion, not the reflection.
 
 [Download the printable PDF](canvas.pdf)
 
-![Sprint Mirror reflection board. Each person may choose one picture in each of four areas covering work flow, external dependencies, sprint pace, and teamwork. The team records what it learns and any change or follow-up it agrees on.](canvas.png)
+![Sprint Mirror reflection board. Each person may vote for one image in each of four areas: Backlog to Done, External Dependencies, Sprint Pace, and Team Dynamics. The team records what it learns and any change or follow-up it agrees on.](canvas.png)

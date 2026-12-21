@@ -1,4 +1,4 @@
-# AI Use Case Brief
+# AI Use Case
 
 *Where could AI help with a specific task?*
 
@@ -11,7 +11,7 @@ Context: When you have an AI idea worth exploring
 
 A use case describes a specific situation: what starts it, who does what, and how AI might help.
 
-The AI Use Case Brief puts the current and proposed workflows side by side, along with the people, data, expected benefit, and measures. Ten short answers give someone else enough to picture the change and question what’s missing.
+The AI Use Case puts the current and proposed workflows side by side, along with the people, data, expected benefit, and measures. Ten short answers give someone else enough to picture the change and question what’s missing.
 
 ## How to use it
 

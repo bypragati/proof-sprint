@@ -1,4 +1,4 @@
-# Pivot Radar
+# Change Radar
 
 *How far will this change stretch our team right now?*
 
@@ -9,7 +9,7 @@ Context: Before taking on a new project or major change
 
 Your team has just rolled out a new system and adapted to a new way of working. Now another major project is on the table. Even a good idea can ask too much of a team at the wrong time.
 
-The Pivot Radar plots a proposed change against six kinds of strain, from workflow disruption to external dependencies. Score each in light of what the team is already carrying, then look at the shape to see where support might be needed.
+The Change Radar plots a proposed change against six kinds of strain, from workflow disruption to external dependencies. Score each in light of what the team is already carrying, then look at the shape to see where support might be needed.
 
 ## How to use it
 
@@ -38,7 +38,7 @@ A large shape tells you something about the demands of a change, not its value. 
 
 [Download the printable PDF](canvas.pdf)
 
-![Printable Pivot Radar with space for one proposed change or options for the same goal, the six change dimensions, score columns, and a blank six-axis radar chart.](canvas.png)
+![Printable Change Radar with space for one proposed change or options for the same goal, the six change dimensions, score columns, and a blank six-axis radar chart.](canvas.png)
 
 ## Worked example
 

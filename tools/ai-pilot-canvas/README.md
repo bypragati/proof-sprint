@@ -1,4 +1,4 @@
-# AI Pilot Canvas
+# AI Pilot
 
 *Is this AI pilot worth a bigger investment?*
 
@@ -15,7 +15,7 @@ What have we actually established?
 
 We don't yet know whether the agents save time once they check and correct each draft, or how well the tool handles unusual requests. Even a clear improvement leaves questions about who catches mistakes, how agents are trained, and what ongoing support costs.
 
-The AI Pilot Canvas puts those questions in the order a pilot raises them: is AI worth testing, what does the test need to prove, and what would it take to scale?
+The AI Pilot puts those questions in the order a pilot raises them: is AI worth testing, what does the test need to prove, and what would it take to scale?
 
 ## How to use it
 
@@ -47,8 +47,8 @@ A pilot that reveals a weak idea before you scale it has done its job. It saves 
 
 [Download the printable PDF](canvas.pdf)
 
-![ AI Pilot Canvas with baseline, readiness, pilot, implementation, and learning loop, including success signals and failure points. ](canvas.png)
+![ AI Pilot with baseline, readiness, pilot, implementation, and learning loop, including success signals and failure points. ](canvas.png)
 
 ## Detailed canvas
 
-![ Detailed AI Pilot Canvas with 43 questions across baseline, readiness, pilot, implementation, and learning loop. ](detailed.png)
+![ Detailed AI Pilot with 43 questions across baseline, readiness, pilot, implementation, and learning loop. ](detailed.png)

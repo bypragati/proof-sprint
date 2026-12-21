@@ -1,4 +1,4 @@
-# Solution Field Map
+# Solution Map
 
 *What other ways could we solve this problem?*
 
@@ -11,7 +11,7 @@ Sometimes a team gets the solution along with the problem. “Leads sit for hour
 
 The real gap may be that nobody owns a lead when it comes in. You could put one rep in charge each day. You could set a rule that reps have 30 minutes to accept a lead before it goes to someone else. Or you could have the CRM assign leads to reps who are free.
 
-The Solution Field Map lays out answers to the same problem along two axes: what you'd change (people, process, or technology) and how far you'd go.
+The Solution Map lays out answers to the same problem along two axes: what you'd change (people, process, or technology) and how far you'd go.
 
 ## How to use it
 
@@ -41,4 +41,4 @@ Look at the empty spaces. If every idea sits in the technology row, what might y
 
 ## Worked example
 
-![Worked Solution Field Map with lead response ideas assessed through feasibility, including multiple notes in one cell and an empty cell.](example.png)
+![Worked Solution Map with lead response ideas assessed through feasibility, including multiple notes in one cell and an empty cell.](example.png)

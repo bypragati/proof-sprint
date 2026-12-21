@@ -1,4 +1,4 @@
-# Invisible Work Canvas
+# Invisible Work
 
 *What extra work will this change create, and for whom?*
 
@@ -9,7 +9,7 @@ Context: Before committing to a proposed change
 
 A coffee shop is losing regular customers. The owner plans to launch a loyalty app to win them back. What the plan doesn't account for is the time staff will spend explaining the app, fixing lost points, and handling complaints.
 
-The Invisible Work Canvas compares work before and after a proposed change, then follows the added tasks, their owners, and the hours they will take. It makes visible the work of monitoring, fixing, coordinating, and explaining that a project plan can miss.
+Invisible Work compares work before and after a proposed change, then follows the added tasks, their owners, and the hours they will take. It makes visible the work of monitoring, fixing, coordinating, and explaining that a project plan can miss.
 
 ## How to use it
 
@@ -41,9 +41,9 @@ New work can be worth taking on. In this case, the owner needs to weigh those ad
 
 [Download the printable PDF](canvas.pdf)
 
-![Invisible Work Canvas, part 1: the proposed change, before and after, and three possible outcomes.](canvas.png)
+![Invisible Work, part 1: the proposed change, before and after, and three possible outcomes.](canvas.png)
 
-![Invisible Work Canvas, part 2: the six-column hidden-work table, pattern check, workload summary, and decision.](canvas-part-2.png)
+![Invisible Work, part 2: the six-column hidden-work table, pattern check, workload summary, and decision.](canvas-part-2.png)
 
 ## Worked example
 

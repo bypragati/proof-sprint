@@ -1,1 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 112 78"><g fill="#f6f7f5" stroke="#718577" stroke-width="2"><path d="M13 23h86v35H13"/><path d="M22 52l-9 6 9 6" fill="none"/><circle cx="13" cy="23" r="10" fill="white"/><circle cx="41" cy="23" r="10" fill="white"/><circle cx="70" cy="23" r="10" fill="white"/><circle cx="99" cy="23" r="10" fill="#d6e3d8"/></g><g fill="#303432" font-family="sans-serif" font-weight="bold" font-size="13" text-anchor="middle"><text x="13" y="28">1</text><text x="41" y="28">2</text><text x="70" y="28">4</text><text x="99" y="28">7</text></g><path d="M77 58H32" stroke="#B76A46" stroke-width="5" stroke-dasharray="11 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 90" fill="none">
+  <g stroke="#718577" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 25H105V65H14"/>
+    <path d="M22 58l-8 7 8 7"/>
+    <circle cx="12" cy="25" r="7.5" fill="#fff"/>
+    <circle cx="39" cy="25" r="7.5" fill="#fff"/>
+    <circle cx="66" cy="25" r="7.5" fill="#fff"/>
+    <circle cx="78" cy="65" r="6" fill="#E9EDE9"/>
+    <circle cx="49" cy="65" r="6" fill="#E9EDE9"/>
+  </g>
+  <path d="M105 12l13 13-13 13-13-13z" fill="#FCF0E9" stroke="#B76A46" stroke-width="2.6"/>
+</svg>

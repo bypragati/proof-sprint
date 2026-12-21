@@ -29,7 +29,7 @@ Pause here. Given what you’ve learned so far, are the benefits worth the effor
 
 You can share the canvas before a conversation, work through it together, or use it as a desk reference. The lean canvas leaves room to think. The detailed version has 51 questions to draw on. For a small change, a few questions might be enough.
 
-If the project looks worthwhile but the team is stretched, [Pivot Radar](../pivot-radar/index.html) can help you see where the extra demands would fall.
+If the project looks worthwhile but the team is stretched, [Change Radar](../change-radar/index.html) can help you see where the extra demands would fall.
 
 ## Worth remembering
 

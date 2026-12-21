@@ -1,4 +1,4 @@
-# Bye Canvas
+# Handover Notes
 
 *What should I pass on before I leave?*
 
@@ -9,7 +9,7 @@ Context: Before leaving a team, role, or project
 
 When you leave a team or project, you take years of small discoveries with you. A conventional handover covers the tasks, files, and names someone will need. But it may leave them wondering why a step was added or who knows how to fix a tricky problem.
 
-The Bye Canvas is for you, the person leaving. Use it to share the things that a standard handover misses: why decisions were made, who knows what, which routines work, and which workarounds exist because something is broken. Give the next person a head start, rather than leaving them to learn it all again.
+Handover Notes are for you, the person leaving. Use them to share the things that a standard handover misses: why decisions were made, who knows what, which routines work, and which workarounds exist because something is broken. Give the next person a head start, rather than leaving them to learn it all again.
 
 For example, a departing onboarding lead explains why billing checks special contract terms before sales promises a start date. They record who handles exceptions and what work remains open.
 
@@ -21,7 +21,7 @@ For example, a departing onboarding lead explains why billing checks special con
 
 **Review it together.** Share what you wish you had known and what knowledge is hardest to replace. Walk through the notes with someone who will use them before leaving. If no successor is named, agree with your manager who will look after the handover.
 
-The [Hi Canvas](../hi-canvas/index.html) shows the same handoff from the new team member’s side.
+[Joining Notes](../joining-notes/index.html) show the same handoff from the new team member’s side.
 
 ## Worth remembering
 
@@ -33,8 +33,8 @@ Stick to work, not gossip or private details. Link to records rather than copyin
 
 [Download the printable PDF](canvas.pdf)
 
-![Bye Canvas with six aligned areas to capture active work, undocumented context, relationships, useful practices, friction, and advice, with a final reflection.](canvas.png)
+![Handover Notes with six aligned areas to capture active work, undocumented context, relationships, useful practices, friction, and advice, with a final reflection.](canvas.png)
 
 ## Worked example
 
-![Bye Canvas for a departing customer onboarding lead, including handover owners, key decisions, workarounds, and advice.](example.png)
+![Handover Notes for a departing customer onboarding lead, including handover owners, key decisions, workarounds, and advice.](example.png)

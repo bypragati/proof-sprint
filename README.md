@@ -23,3 +23,23 @@ GitHub Pages hosts the static website from the public repository. Set Settings >
 Review the generated website and every PDF and PNG together. Keep the live articles and worked examples in sync. The complete site is in dist/ after the build. Open its index.html to review the local copy.
 
 No content reuse license has been selected. Do not change the repository visibility until the author has reviewed the public-facing files.
+
+## Tool name history
+
+The tool mechanics and reader questions were retained in the December 21, 2026 naming pass. The source folders remain stable, and the website build preserves former public article and download URLs. The original generators and historic source versions are retained as part of the design record. The active renderer takes names and questions from the current tool READMEs.
+
+| Former name | Current name |
+| --- | --- |
+| AI Pilot Canvas | AI Pilot |
+| AI Safety Card | AI Feedback |
+| AI Use Case Brief | AI Use Case |
+| Behind the Bottleneck | Bottleneck Analysis |
+| Bye Canvas | Handover Notes |
+| Hi Canvas | Joining Notes |
+| Invisible Work Canvas | Invisible Work |
+| Pivot Radar | Change Radar |
+| Process Audit Canvas | Process Audit |
+| Process Design Explorer | Condition Map |
+| Solution Field Map | Solution Map |
+| 10-Line Use Case | AI Use Case |
+| Glossary on Steroids | Context Glossary |

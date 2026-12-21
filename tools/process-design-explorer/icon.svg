@@ -1,13 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="120" height="90" viewBox="0 0 120 90" fill="none">
- <g stroke="#718577" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-  <rect x="5" y="34" width="22" height="22" fill="#E9EDE9"/>
-  <path d="M27 45H34V20H42M34 45V70H42M61 20H68V45H77M61 70H68V45"/>
-  <rect x="42" y="12" width="19" height="16" fill="#fff"/>
-  <rect x="42" y="62" width="19" height="16" fill="#fff"/>
-  <rect x="77" y="37" width="20" height="16" fill="#E9EDE9"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 90" fill="none">
+ <g stroke="#718577" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M28 45h10V21h10M38 45v24h10M70 21h10v24h12M70 69h10V45"/>
+  <rect x="48" y="11" width="22" height="20" rx="2" fill="#fff"/>
+  <rect x="48" y="59" width="22" height="20" rx="2" fill="#fff"/>
+  <rect x="92" y="35" width="23" height="20" rx="2" fill="#D6E3D8"/>
  </g>
- <g stroke="#B76A46" stroke-width="1.5" stroke-linecap="round">
-  <path d="M97 45H103V24H109M103 45H109M103 45V66H109"/>
-  <path d="M108 24H115M108 45H115M108 66H115"/>
- </g>
+ <rect x="5" y="33" width="23" height="24" rx="2" fill="#FCF0E9" stroke="#B76A46" stroke-width="2.6"/>
+ <circle cx="80" cy="45" r="2.6" fill="#718577"/>
 </svg>

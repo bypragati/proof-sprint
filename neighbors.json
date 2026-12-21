@@ -1,84 +1,84 @@
 {
-  "ai-use-case-brief": [
+  "ai-use-case": [
     "requirements-compass",
-    "ai-pilot-canvas",
-    "solution-field-map"
+    "ai-pilot",
+    "solution-map"
   ],
-  "ai-pilot-canvas": [
-    "ai-use-case-brief",
-    "invisible-work-canvas",
-    "ai-safety-card"
+  "ai-pilot": [
+    "ai-use-case",
+    "invisible-work",
+    "ai-feedback"
   ],
-  "ai-safety-card": [
-    "ai-pilot-canvas",
+  "ai-feedback": [
+    "ai-pilot",
     "context-glossary"
   ],
   "behavior-lens": [
     "requirements-compass",
-    "solution-field-map",
-    "behind-the-bottleneck"
+    "solution-map",
+    "bottleneck-analysis"
   ],
-  "behind-the-bottleneck": [
+  "bottleneck-analysis": [
     "process-gate",
-    "process-audit-canvas",
+    "process-audit",
     "behavior-lens"
   ],
-  "bye-canvas": [
-    "hi-canvas",
+  "handover-notes": [
+    "joining-notes",
     "context-glossary"
   ],
   "context-glossary": [
-    "hi-canvas",
-    "bye-canvas",
-    "ai-use-case-brief"
+    "joining-notes",
+    "handover-notes",
+    "ai-use-case"
   ],
-  "hi-canvas": [
-    "bye-canvas",
+  "joining-notes": [
+    "handover-notes",
     "context-glossary"
   ],
-  "invisible-work-canvas": [
-    "pivot-radar",
+  "invisible-work": [
+    "change-radar",
     "scope-check",
-    "ai-pilot-canvas"
+    "ai-pilot"
   ],
-  "pivot-radar": [
-    "invisible-work-canvas",
+  "change-radar": [
+    "invisible-work",
     "scope-check",
-    "solution-field-map"
+    "solution-map"
   ],
-  "process-audit-canvas": [
+  "process-audit": [
     "process-gate",
-    "behind-the-bottleneck",
+    "bottleneck-analysis",
     "behavior-lens"
   ],
-  "process-design-explorer": [
+  "condition-map": [
     "process-gate",
-    "process-audit-canvas",
-    "solution-field-map"
+    "process-audit",
+    "solution-map"
   ],
   "process-gate": [
-    "process-design-explorer",
-    "process-audit-canvas",
-    "behind-the-bottleneck"
+    "condition-map",
+    "process-audit",
+    "bottleneck-analysis"
   ],
   "requirements-compass": [
     "behavior-lens",
-    "solution-field-map",
+    "solution-map",
     "scope-check"
   ],
   "scope-check": [
     "requirements-compass",
-    "pivot-radar",
-    "invisible-work-canvas"
+    "change-radar",
+    "invisible-work"
   ],
-  "solution-field-map": [
+  "solution-map": [
     "requirements-compass",
     "behavior-lens",
-    "pivot-radar"
+    "change-radar"
   ],
   "sprint-mirror": [
-    "behind-the-bottleneck",
+    "bottleneck-analysis",
     "process-gate",
-    "invisible-work-canvas"
+    "invisible-work"
   ]
 }

@@ -19,14 +19,124 @@ const titleLine="Free, downloadable canvases and guides for deciding what to bui
 // have different jobs, so their guidance describes the actual way to use them.
 const defaultUseNote="Use it as a thinking surface, not a checklist.";
 const useNotes={
-  "ai-safety-card":"Share what you know and flag what you don’t.",
+  "ai-feedback":"Share what you know and flag what you don’t.",
   "context-glossary":"Adapt the table to your business."
 };
 const entries=(await fs.readdir(path.join(root,"tools"),{withFileTypes:true})).filter(e=>e.isDirectory()).sort((a,b)=>a.name.localeCompare(b.name));
 // Keep the source folders and old public links stable when a tool is renamed.
 const renamedTools={
-  "10-line-use-case":{slug:"ai-use-case-brief",legacyDownload:"10-Line Use Case Guide and Tool.pdf"},
-  "glossary-on-steroids":{slug:"context-glossary",legacyDownload:"Glossary on Steroids Guide and Tool.pdf"}
+  "ai-pilot-canvas": {
+    "slug": "ai-pilot",
+    "legacy": [
+      {
+        "slug": "ai-pilot-canvas",
+        "download": "AI Pilot Canvas Guide and Tool.pdf"
+      }
+    ]
+  },
+  "ai-safety-card": {
+    "slug": "ai-feedback",
+    "legacy": [
+      {
+        "slug": "ai-safety-card",
+        "download": "AI Safety Card Guide and Tool.pdf"
+      }
+    ]
+  },
+  "10-line-use-case": {
+    "slug": "ai-use-case",
+    "legacy": [
+      {
+        "slug": "ai-use-case-brief",
+        "download": "AI Use Case Brief Guide and Tool.pdf"
+      },
+      {
+        "slug": "10-line-use-case",
+        "download": "10-Line Use Case Guide and Tool.pdf"
+      }
+    ]
+  },
+  "behind-the-bottleneck": {
+    "slug": "bottleneck-analysis",
+    "legacy": [
+      {
+        "slug": "behind-the-bottleneck",
+        "download": "Behind the Bottleneck Guide and Tool.pdf"
+      }
+    ]
+  },
+  "bye-canvas": {
+    "slug": "handover-notes",
+    "legacy": [
+      {
+        "slug": "bye-canvas",
+        "download": "Bye Canvas Guide and Tool.pdf"
+      }
+    ]
+  },
+  "hi-canvas": {
+    "slug": "joining-notes",
+    "legacy": [
+      {
+        "slug": "hi-canvas",
+        "download": "Hi Canvas Guide and Tool.pdf"
+      }
+    ]
+  },
+  "invisible-work-canvas": {
+    "slug": "invisible-work",
+    "legacy": [
+      {
+        "slug": "invisible-work-canvas",
+        "download": "Invisible Work Canvas Guide and Tool.pdf"
+      }
+    ]
+  },
+  "pivot-radar": {
+    "slug": "change-radar",
+    "legacy": [
+      {
+        "slug": "pivot-radar",
+        "download": "Pivot Radar Guide and Tool.pdf"
+      }
+    ]
+  },
+  "process-audit-canvas": {
+    "slug": "process-audit",
+    "legacy": [
+      {
+        "slug": "process-audit-canvas",
+        "download": "Process Audit Canvas Guide and Tool.pdf"
+      }
+    ]
+  },
+  "process-design-explorer": {
+    "slug": "condition-map",
+    "legacy": [
+      {
+        "slug": "process-design-explorer",
+        "download": "Process Design Explorer Guide and Tool.pdf"
+      }
+    ]
+  },
+  "solution-field-map": {
+    "slug": "solution-map",
+    "legacy": [
+      {
+        "slug": "solution-field-map",
+        "download": "Solution Field Map Guide and Tool.pdf"
+      }
+    ]
+  },
+  "glossary-on-steroids": {
+    "slug": "context-glossary",
+    "legacy": [
+      {
+        "slug": "glossary-on-steroids",
+        "download": "Glossary on Steroids Guide and Tool.pdf"
+      }
+    ]
+  }
 };
 const neighbors=JSON.parse(await fs.readFile('neighbors.json','utf8'));
 const items=[];
@@ -85,7 +195,7 @@ for(const e of entries){
     const sheet=file.replace(".png","-sheet.pdf");
     await fs.copyFile(path.join(folder,sheet),path.join(dest,sheet));
   }
-  items.push({slug,legacySlug:rename?e.name:null,legacyDownload:rename?.legacyDownload,title,subtitle,goals,context,icon,coverAlt,detailAlt,detailed,extraCanvas,examples,reference,referenceAlt,promptCount,leanCaption,downloadName,body,canvasWidth,canvasHeight});
+  items.push({slug,legacy:rename?.legacy??[],title,subtitle,goals,context,icon,coverAlt,detailAlt,detailed,extraCanvas,examples,reference,referenceAlt,promptCount,leanCaption,downloadName,body,canvasWidth,canvasHeight});
 }
 function layout(title,desc,main,base){
   return '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="'+esc(desc)+'"><title>'+esc(title)+'</title><link rel="stylesheet" href="'+base+'style.css?v='+styleVersion+'"></head><body><div class="wrap"><header class="topbar"><a class="brand" href="'+base+'index.html"><span class="brandmark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Proof Sprint</a><nav aria-label="Main navigation"><a href="'+base+'index.html#tools">Tools</a><a href="'+base+'index.html#about">About</a></nav></header><main>'+main+'</main><footer class="footer"><a href="'+base+'index.html">Proof Sprint</a>'+(base==='./'?'':'<span>Created by Pragati Sinha</span>')+'</footer></div></body></html>';
@@ -99,7 +209,7 @@ const about='<section class="about" id="about"><img class="about-portrait" src="
 const home='<section class="intro"><h1>Tools for Thinking</h1><p>'+esc(titleLine)+'</p><p class="byline">By <a href="'+linkedin+'">Pragati Sinha</a></p></section><section id="tools" aria-label="Browse tools"><div class="filters" role="group" aria-label="Choose what you want to do">'+filters+'</div><div class="gallery">'+gallery+'</div></section>'+about+filterScript;
 await fs.writeFile(path.join(out,"index.html"),layout("Proof Sprint | Tools for Thinking",titleLine,home,"./"));
 for(const t of items){
-  const primary=t.detailed?"Lean canvas":t.extraCanvas.length?"Canvas, part 1":t.slug==="ai-safety-card"?"Report card":"Blank canvas";
+  const primary=t.detailed?"Lean canvas":t.extraCanvas.length?"Canvas, part 1":t.slug==="ai-feedback"?"Report card":"Blank canvas";
   const boards=[{file:"canvas.png",alt:t.coverAlt,label:primary},
     ...t.extraCanvas.map((e,i)=>({...e,label:"Canvas, part "+(i+2)})),
     ...(t.detailed?[{file:"detailed.png",alt:t.detailAlt,label:"Detailed canvas"+(t.promptCount?" ("+t.promptCount+" questions)":"")}]:[]),
@@ -109,7 +219,7 @@ for(const t of items){
   const pdfName=esc(t.title)+".pdf";
   const pngName=board=>esc(t.title+" - "+board.label+".png");
   const download='<div class="download-row"><a class="download" href="'+encodeURIComponent(t.downloadName)+'" download="'+pdfName+'">Download full PDF</a><a class="download png" href="canvas.png" download="'+pngName(boards[0])+'">Download PNG</a></div>'+
-    '<p class="pack-note">PDF · '+count+(count===1?' page':' pages')+' · Non-fillable'+(t.slug==="process-audit-canvas"?' · Large format':'')+'<span>PNG · For online whiteboards</span></p>';
+    '<p class="pack-note">PDF · '+count+(count===1?' page':' pages')+' · Non-fillable'+(t.slug==="process-audit"?' · Large format':'')+'<span>PNG · For online whiteboards</span></p>';
   const hasSymbol=t.icon==="icon.svg";
   const head='<header class="toolhead'+(hasSymbol?' has-symbol':'')+'"><a class="back" href="../../index.html#tools">← All tools</a><div class="tool-title-copy"><h1>'+esc(t.title)+'</h1><p>'+esc(t.subtitle)+'</p></div>'+(hasSymbol?'<div class="tool-symbol"><img src="'+t.icon+'" alt=""></div>':'')+'<div class="scope-meta">By Pragati Sinha</div><p class="make-own"><strong>Make it your own.</strong> '+esc(useNotes[t.slug]||defaultUseNote)+'</p></header>';
   const previews='<section class="pack-preview" aria-label="Canvas previews">'+boards.map((board,i)=>{
@@ -130,10 +240,10 @@ for(const t of items){
   const publishedFolder=path.join(out,"tools",t.slug);
   await fs.writeFile(path.join(publishedFolder,"index.html"),layout(t.title+" | Proof Sprint",t.subtitle,body,"../../"));
   // Old article URLs redirect to the new name. Old image and PDF URLs remain usable.
-  if(t.legacySlug){
-    const legacyFolder=path.join(out,"tools",t.legacySlug);
+  for(const former of t.legacy){
+    const legacyFolder=path.join(out,"tools",former.slug);
     await fs.cp(publishedFolder,legacyFolder,{recursive:true});
-    await fs.copyFile(path.join(publishedFolder,t.downloadName),path.join(legacyFolder,t.legacyDownload));
+    for(const alias of t.legacy) await fs.copyFile(path.join(publishedFolder,t.downloadName),path.join(legacyFolder,alias.download));
     const target="../"+t.slug+"/index.html",canonical="https://proofsprint.com/tools/"+t.slug+"/";
     await fs.writeFile(path.join(legacyFolder,"index.html"),'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="canonical" href="'+canonical+'"><meta http-equiv="refresh" content="0; url='+target+'"><title>'+esc(t.title)+' | Proof Sprint</title></head><body><p><a href="'+target+'">'+esc(t.title)+'</a></p></body></html>');
   }

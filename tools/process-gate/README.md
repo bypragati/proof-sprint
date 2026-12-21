@@ -53,7 +53,7 @@ Move notes worth rethinking into the three areas below the map.
 
 Keep the original note colors so you can trace each proposed change back to the gate it would affect. Before removing a check, consider what it protects.
 
-If you want to work back from the outcome before drawing any steps, try [Process Design Explorer](../process-design-explorer/index.html).
+If you want to work back from the outcome before drawing any steps, try [Condition Map](../condition-map/index.html).
 
 ## Worth remembering
 

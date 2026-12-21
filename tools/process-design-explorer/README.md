@@ -1,4 +1,4 @@
-# Process Design Explorer
+# Condition Map
 
 *What must be true to achieve the outcome we want?*
 
@@ -8,7 +8,7 @@ Categories: Plan | Improve
 
 When we design a process, it's tempting to start with the steps. We draw a flow, add a check here, an approval there, and soon we have a process. But have we worked out what it actually needs to achieve?
 
-The Process Design Explorer maps what must be true for an outcome before you draw the process. Working backwards makes it easier to see shared conditions and find ways of meeting them with less work.
+The Condition Map shows what must be true for an outcome before you draw the process. Working backwards makes it easier to see shared conditions and find ways of meeting them with less work.
 
 Take a refund. The goal: an eligible customer receives the correct refund promptly. The customer must be eligible, the amount must be correct, the money must reach them, and it must arrive on time. These are conditions, not steps. Checking a receipt is one way to meet a condition. The purchase record can support both eligibility and the refund amount, so look it up once and reuse it.
 

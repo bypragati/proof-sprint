@@ -1,4 +1,4 @@
-# Process Audit Canvas
+# Process Audit
 
 *Which parts of this process should we keep, cut, or fix?*
 
@@ -11,7 +11,7 @@ A customer reports a service issue. It takes 24 hours for the ticket to reach th
 
 Along the way, each team follows its own process. The customer waits, repeats information, and chases updates. Every team may be able to defend its own step. But who owns those 24 hours?
 
-The Process Audit Canvas sets what each step requires beside what customers or other users go through and what it costs the business. You can then decide, step by step, what to keep, cut, or fix.
+The Process Audit sets what each step requires beside what customers or other users go through and what it costs the business. You can then decide, step by step, what to keep, cut, or fix.
 
 ## How to use it
 

@@ -1,4 +1,4 @@
-# Behind the Bottleneck
+# Bottleneck Analysis
 
 *Why does work keep getting stuck here?*
 
@@ -11,7 +11,7 @@ Here, a bottleneck includes any point where work slows down, piles up, or keeps 
 
 You may know where the hold-up occurs without knowing why. For example, sales quotes may sit for days waiting for review. Is the team short of people? Are quotes being returned for missing data? Does every quote need the same level of review?
 
-Behind the Bottleneck starts where work stalls and traces what must happen to reach or pass that point. The rest of the process can wait.
+Bottleneck Analysis starts where work stalls and traces what must happen to reach or pass that point. The rest of the process can wait.
 
 ## How to use it
 
@@ -51,7 +51,7 @@ Test whether a change reduces the wait or build-up without moving the problem el
 
 [Download the printable PDF](canvas.pdf)
 
-![Behind the Bottleneck canvas with fields for the known bottleneck and evidence, three columns to trace demands, their effect, and possible changes, and eleven cause prompts in a reference strip below the table.](canvas.png)
+![Bottleneck Analysis canvas with fields for the known bottleneck and evidence, three columns to trace demands, their effect, and possible changes, and eleven cause prompts in a reference strip below the table.](canvas.png)
 
 ## Worked example
 

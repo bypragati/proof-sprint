@@ -1,4 +1,4 @@
-# AI Safety Card
+# AI Feedback
 
 *How do I report a problem with AI at work?*
 
@@ -13,7 +13,7 @@ From your perspective, the problem is resolved.
 
 But the people responsible for the AI may never know what happened, what it took to correct it, or whether others face the same problem.
 
-I designed the AI Safety Card to capture these observations in a consistent format, so the team behind an AI tool can compare reports and spot patterns.
+I designed AI Feedback to capture these observations in a consistent format, so the team behind an AI tool can compare reports and spot patterns.
 
 ## How to use it
 
@@ -35,4 +35,4 @@ I'd like to test this card in practice. If you try it, I'd love to hear what you
 
 [Download the printable PDF](canvas.pdf)
 
-![ AI Safety Card with urgent escalation instructions, context, observed and expected behavior, frequency, consequence, reach, and optional observations. ](canvas.png)
+![ AI Feedback with urgent escalation instructions, context, observed and expected behavior, frequency, consequence, reach, and optional observations. ](canvas.png)

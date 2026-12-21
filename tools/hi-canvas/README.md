@@ -1,4 +1,4 @@
-# Hi Canvas
+# Joining Notes
 
 *How does my new team really work?*
 
@@ -9,7 +9,7 @@ Context: When joining a team or taking on a new role
 
 When you join a new team or project, formal onboarding gives you access, documents, meetings, and a list of names. It rarely tells you how the work really gets done.
 
-The Hi Canvas is for you, the person joining. Use it to guide your own conversations and capture what you learn about the unwritten rules, who makes decisions, which relationships matter, and where newcomers tend to slip. These are things you might otherwise learn by getting them wrong.
+Joining Notes are for you, the person joining. Use them to guide your own conversations and capture what you learn about the unwritten rules, who makes decisions, which relationships matter, and where newcomers tend to slip. These are things you might otherwise learn by getting them wrong.
 
 For example, a new customer onboarding lead learns that billing must check special contract terms before sales can promise a start date. That shapes who they meet and what they focus on in their first month.
 
@@ -21,7 +21,7 @@ For example, a new customer onboarding lead learns that billing must check speci
 
 **Choose a starting point.** Use what you learn to decide what you can accomplish in your first month, what you still need to learn, and what can’t wait. Pick a few concrete actions. Update the canvas as you learn.
 
-Taking over from someone? The [Bye Canvas](../bye-canvas/index.html) shows the same handoff from their side.
+Taking over from someone? [Handover Notes](../handover-notes/index.html) show the same handoff from their side.
 
 ## Worth remembering
 
@@ -31,8 +31,8 @@ Understanding how things work is not the same as agreeing that they should work 
 
 [Download the printable PDF](canvas.pdf)
 
-![Hi Canvas with five discovery areas, a first 30 days plan, and space for notes.](canvas.png)
+![Joining Notes with five discovery areas, a first 30 days plan, and space for notes.](canvas.png)
 
 ## Worked example
 
-![Hi Canvas for a new customer onboarding lead, including a manual exception check, key relationships, and first-month actions.](example.png)
+![Joining Notes for a new customer onboarding lead, including a manual exception check, key relationships, and first-month actions.](example.png)

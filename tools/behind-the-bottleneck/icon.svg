@@ -1,13 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 120" role="img" aria-label="Several items gather before a narrowed point in a process, with one item passing through">
-  <g fill="none" stroke="#718577" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M14 27 H66 Q87 27 97 47 H161 M14 93 H66 Q87 93 97 73 H161"/>
-    <path d="M120 60 H158 m-8 -7 8 7 -8 7"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 90" fill="none">
+  <g stroke="#718577" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M5 17H51Q69 17 76 34H115M5 73H51Q69 73 76 56H115"/>
+    <path d="M100 45h13m-6-5 6 5-6 5"/>
   </g>
-  <g fill="#D4DED4" stroke="#718577" stroke-width="1.4">
-    <rect x="22" y="38" width="16" height="16" rx="2"/><rect x="22" y="65" width="16" height="16" rx="2"/>
-    <rect x="46" y="38" width="16" height="16" rx="2"/><rect x="46" y="65" width="16" height="16" rx="2"/>
-    <rect x="70" y="51" width="16" height="16" rx="2"/>
-    <rect x="100" y="52" width="16" height="16" rx="2"/>
+  <g fill="#D6E3D8" stroke="#718577" stroke-width="1.8">
+    <rect x="10" y="23" width="15" height="15" rx="2"/>
+    <rect x="10" y="50" width="15" height="15" rx="2"/>
+    <rect x="35" y="50" width="15" height="15" rx="2"/>
+    <rect x="76" y="38" width="14" height="14" rx="2"/>
   </g>
-  <path d="M91 45 V75" fill="none" stroke="#B76A46" stroke-width="2.8" stroke-dasharray="3 4" stroke-linecap="round"/>
+  <rect x="35" y="23" width="15" height="15" rx="2" fill="#FCF0E9" stroke="#B76A46" stroke-width="2.7"/>
+  <path d="M50 30Q64 30 70 45" stroke="#B76A46" stroke-width="2.3" stroke-dasharray="4 3" stroke-linecap="round"/>
+  <path d="M70 34v22" stroke="#718577" stroke-width="2.5" stroke-linecap="round"/>
 </svg>

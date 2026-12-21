@@ -224,8 +224,8 @@ def draw(b,name,q):
         ('Discuss','Look for patterns, agreements, and differences. Ask why people chose what they did. Pick areas worth exploring.'),
         ('Decide','Record what you learned. If a change is worth trying and within the team’s control, agree on it. Not every insight needs an action item. Sometimes it helps just to understand why.')
     ],1):
-        y=b.step(95,y,n,title,body,295)+29
-    assert y-29<=871,y
+        y=b.step(95,y,n,title,body,295)+24
+    assert y-24<=871,y
     x0=422
     b.cap(x0,48,'Sprint number or dates')
     b.line(x0+235,64,820,64,sage)

@@ -92,8 +92,13 @@
     "ai-pilot"
   ],
   "adoption-heat-map": [
+    "adoption-funnel",
     "behavior-lens",
-    "invisible-work",
-    "solution-map"
+    "invisible-work"
+  ],
+  "adoption-funnel": [
+    "adoption-heat-map",
+    "behavior-lens",
+    "change-radar"
   ]
 }

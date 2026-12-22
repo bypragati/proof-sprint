@@ -80,5 +80,10 @@
     "bottleneck-analysis",
     "process-gate",
     "invisible-work"
+  ],
+  "evidence-box": [
+    "scope-check",
+    "solution-map",
+    "requirements-compass"
   ]
 }

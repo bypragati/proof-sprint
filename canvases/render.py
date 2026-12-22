@@ -125,12 +125,13 @@ def render(slug):
         b=Board(folder/'canvas.pdf',1660,940,name)
         draw(b,name,q)
         b.finish(name,'Blank')
-    elif slug in ('behavior-lens','scope-check'):
+    elif slug in ('behavior-lens','scope-check','evidence-box'):
         with TemporaryDirectory() as tmp:
-            import design,behavior_lens,scope_check
+            import design,behavior_lens,scope_check,evidence_box
             save=design.HERE
             design.HERE=Path(tmp)/'source'
             if slug=='behavior-lens':design.export(name,['Blank','Worked Example'],behavior_lens.draw,1660,940)
+            elif slug=='evidence-box':design.export(name,['Blank','Worked example'],lambda b,i:evidence_box.draw(b,i,name,q),evidence_box.W,evidence_box.H)
             else:design.export(name,['Lean','Detailed'],scope_check.draw,2280,1240)
             design.HERE=save
             shutil.copyfile(Path(tmp)/name.replace(' ','-')/(name.replace(' ','-')+'.pdf'),folder/'canvas.pdf')

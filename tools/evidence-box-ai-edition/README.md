@@ -1,4 +1,4 @@
-# Evidence Box: AI Edition
+# AI Fit
 
 *Is AI the right fix, or just the first fix that got attention?*
 
@@ -13,7 +13,7 @@ A competitor announces an AI assistant. Someone senior sees a demo. Two weeks la
 
 It could still be a good idea. A demo shows you what the AI can do. You still have to find out whether anyone needs it done.
 
-The AI Edition is the [Evidence Box](../evidence-box/index.html) with its questions rewritten for AI. The structure is the same. You look at the change from three angles:
+AI Fit is based on the [Evidence Box](../evidence-box/index.html), with questions written for AI. You look at the change from the same three angles:
 
 - **Problem Evidence:** What people believe is happening.
 - **User Behavior:** What users and teams actually do.
@@ -50,8 +50,8 @@ A no counts. So does finding a simpler fix that doesn't need AI.
 
 [Download the printable PDF](canvas.pdf)
 
-![Evidence Box: AI Edition with a hypothesis at the top and one key question in each of twelve areas, in three columns: Problem Evidence, User Behavior, and Solution Tests. Four rows move from Start with to Verify with, Pressure test, and Decide using. An evidence summary at the bottom ends with four next moves.](canvas.png)
+![AI Fit with a hypothesis at the top and one key question in each of twelve areas, in three columns: Problem Evidence, User Behavior, and Solution Tests. Four rows move from Start with to Verify with, Pressure test, and Decide using. An evidence summary at the bottom ends with four next moves.](canvas.png)
 
 ## Detailed canvas
 
-![Detailed Evidence Box: AI Edition with 48 questions, one key question and three more in each of the twelve areas.](detailed.png)
+![Detailed AI Fit with 48 questions, one key question and three more in each of the twelve areas.](detailed.png)

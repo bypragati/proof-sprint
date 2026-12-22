@@ -128,6 +128,15 @@ const renamedTools={
       }
     ]
   },
+  "evidence-box-ai-edition": {
+    "slug": "ai-fit",
+    "legacy": [
+      {
+        "slug": "evidence-box-ai-edition",
+        "download": "Evidence Box AI Edition Guide and Tool.pdf"
+      }
+    ]
+  },
   "glossary-on-steroids": {
     "slug": "context-glossary",
     "legacy": [

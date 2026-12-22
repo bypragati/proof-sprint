@@ -1,6 +1,6 @@
 {
   "ai-use-case": [
-    "evidence-box-ai-edition",
+    "ai-fit",
     "ai-pilot",
     "solution-map"
   ],
@@ -86,7 +86,7 @@
     "solution-map",
     "requirements-compass"
   ],
-  "evidence-box-ai-edition": [
+  "ai-fit": [
     "evidence-box",
     "ai-use-case",
     "ai-pilot"

@@ -35,6 +35,7 @@ The tool mechanics and reader questions were retained in the December 21, 2026 n
 | AI Use Case Brief | AI Use Case |
 | Behind the Bottleneck | Bottleneck Analysis |
 | Bye Canvas | Handover Notes |
+| Evidence Box: AI Edition | AI Fit |
 | Hi Canvas | Joining Notes |
 | Invisible Work Canvas | Invisible Work |
 | Pivot Radar | Change Radar |

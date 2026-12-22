@@ -1,4 +1,4 @@
-"""Evidence Box: AI Edition. Cell names and all 48 questions come from the August 2026 version."""
+"""AI Fit, formerly Evidence Box: AI Edition. Cell names and all 48 questions come from the August 2026 version."""
 from design import *
 from evidence_box import rows,summary
 W,H=2280,1640

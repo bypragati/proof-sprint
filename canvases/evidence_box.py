@@ -19,22 +19,22 @@ columns=[
   ('Guardrails & Rules','Security won’t let that data leave our tenant.',['Compliance, legal, or regulatory constraints','Non-negotiables that bound the solution space','Risk thresholds and approval gates']),
   ('Metrics to Watch','If this works, support never has to touch license renewals again.',['Leading indicators that signal improvement','Outcome metrics tied to solution hypothesis','Guardrail metrics that flag regression'])])]
 example=[
- [['Leadership believes there are too many simple tickets for three agents.','A vendor demo claimed the bot would cut tickets by 70%.','The bot is expected to run itself.'],
-  ['68% of 500 sampled tickets could be answered from the FAQ.','Simple tickets take 4 to 6 hours. The target is 2.','Satisfaction fell from 4.2 to 3.6 in six months.','Questions surge after each release, when docs lag behind.'],
-  ['Budget covers a bot pilot, not new staff.','Priority routing exists in the help desk. Nobody has set it up.','Product docs take 4 to 6 weeks to update.'],
-  ['Replacing one agent costs more than $30K.','40% user growth is projected for next year.','If Sarah leaves, much of what the team knows leaves with her.']],
- [['Agents sort every ticket by hand.','They copy an answer from the wiki, find it’s outdated, and write a new one from memory.','Customers ask first. They say it’s faster than searching the docs.'],
-  ['Tickets are answered in the order they arrive, so password resets hold up critical issues.','Nobody covers weekends. A Friday 4 pm ticket is seen on Monday.','Mark and Elena go to Sarah instead of the docs.'],
-  ['Every escalation goes to Sarah informally.','No agreed turnaround for doc updates.','Customers mark tickets urgent to jump the queue. 35% of those aren’t.'],
-  ['Sarah keeps a cheat sheet of 40+ answers. Simple questions get answered, so they can wait.','Overwhelmed agents pick easy tickets first. The numbers look better. The hard tickets wait.']],
- [['Add an AI chatbot.','Hire two or more agents.','Set up priority routing.','Have Sarah record walkthroughs for the top 10 questions.','Rotate a two-hour Saturday shift.'],
-  ['Routing: tested. Response time on complex tickets fell 40%.','Videos: two-week trial. “Ask Sarah” interruptions fell 60%.','Saturday shift: discussed, not tested. $150 a weekend.','Bot: 72% of simple questions right in the demo.'],
-  ['The bot needs about 25 hours of upkeep a week. Most of it would fall to Sarah.','A bot with no human review was ruled out.','Hiring was declined.','Routing needs 2 to 3 days from IT.'],
-  ['Simple tickets answered in under 2 hours, complex ones in under 4.','Friday backlog cleared by Monday 9 am.','Satisfaction back to 4.0 or higher.','Watch Sarah’s queue so the work doesn’t just move to her.']]]
-summary=[('Root cause','Based on evidence, not the original proposal','How the work is set up, not ticket volume: one queue for everything, no weekend coverage, and one person who holds the answers.'),
- ('What shifted','What the evidence confirmed, challenged, or reframed','The team already owns priority routing. Three small fixes could do much of what the bot promised, without the upkeep.'),
- ('Still unresolved','What needs answering before committing','Can Sarah keep the videos current? Will IT find the time? Will this hold if users grow by 40%?'),
- ('Next move','','Pause the bot. Try the three fixes. Look again if satisfaction isn’t above 4.0 in 90 days.')]
+ [['Leadership believes ticket volume is the problem: too many simple questions, not enough agents.','A vendor demo showed 70% ticket deflection, so the ROI looks obvious.','The bot will run itself once it’s in.'],
+  ['68% of 500 sampled tickets could be solved with the FAQ.','Tier 1 takes 4 to 6 hours. The SLA is 2.','Satisfaction dropped from 4.2 to 3.6 in six months.','The same questions flood in after every release, when docs lag behind.'],
+  ['Budget covers a bot pilot, not new staff.','Zendesk has priority routing. It’s never been configured.','Doc updates need product team approval, which takes 4 to 6 weeks.','What Sarah knows is tribal and mostly undocumented.'],
+  ['Replacing one agent costs $30K+.','40% user growth is projected for next year.','Sarah is a single point of failure. If she leaves, the team loses its institutional memory overnight.']],
+ [['Agents triage every ticket by hand.','They copy from the wiki, realize it’s outdated, write an answer from memory, and never update the wiki.','Customers submit a ticket first. It’s “faster to ask than to search your docs.”'],
+  ['First in, first out. Password resets delay critical API issues.','Friday 4 pm ticket, seen Monday 9 am. No weekend coverage.','Mark and Elena route around the docs to ask Sarah. Her queue is 40% longer than theirs.'],
+  ['Every escalation routes to Sarah informally.','No SLA exists for doc updates.','Customers mark tickets “urgent” to jump the queue. 35% of those aren’t.','Critical tickets get buried under fake-urgent ones.'],
+  ['Sarah keeps a cheat sheet of 40+ answers, so simple questions get answered. That problem can wait. Depending on Sarah can’t.','Overwhelmed agents cherry-pick easy tickets. The metrics look better. The problem doesn’t get solved.']],
+ [['AI chatbot (the vendor’s proposal).','Hire two or more agents.','Configure Zendesk priority routing.','Sarah records walkthroughs for the top 10 questions.','Saturday two-hour rotation.','Make customers check the help center first.'],
+  ['Priority routing [TESTED, WORKED]: response time on complex tickets dropped 40%.','Sarah’s videos [TESTED, PROMISING]: “ask Sarah” interruptions dropped 60%.','Weekend rotation [DISCUSSION, FEASIBLE]: $150 a weekend.','AI chatbot [DEMO, WORKS BUT…]: 72% of Tier 1 right. Customers prefer it to a 4-hour wait.'],
+  ['The bot needs about 25 hours of maintenance a week, mostly from Sarah. That isn’t optional.','A fully autonomous bot was rejected. Trust lost to bot errors is harder to recover from than a slow reply.','Hiring was declined.','Routing needs 2 to 3 days from IT.'],
+  ['Leading: Tier 1 in under 2 hours. Complex tickets in under 4. Friday backlog cleared by Monday 9 am.','Outcome: satisfaction back to 4.0 or higher.','Guardrail: Sarah’s queue. More than 30% longer than her teammates’ is a red flag.']]]
+summary=[('Root cause','Based on evidence, not the original proposal','Workflow design, not ticket volume: a first in, first out queue, no weekend coverage, and Sarah as a single point of failure. The bot was treating a symptom.'),
+ ('What shifted','What the evidence confirmed, challenged, or reframed','The routing they need is already in Zendesk. The vendor’s “100 hours saved” is 75 once maintenance is counted. Three small changes could match it.'),
+ ('Still unresolved','What needs answering before committing','Can Sarah keep up the videos on top of her queue? Will IT prioritize the routing? Will this hold if users grow 40%?'),
+ ('Next move','','Pause on the bot. Proceed with the three low-cost fixes. Revisit it if satisfaction isn’t above 4.0 within 90 days.')]
 def draw(b,i,title,question):
     b.cap(48,48,'Proof Sprint')
     if i:b.line(202,48,202,61,border,1.3);b.cap(217,48,'Worked example',muted,size=12.6)
@@ -44,21 +44,21 @@ def draw(b,i,title,question):
         y=b.box(48,y+32,345,'AI chatbot for support','Three agents, Sarah, Mark, and Elena, handle 150 to 200 tickets a day. Replies take 4 to 6 hours. Leadership wants a chatbot.')
         steps=[('State the hypothesis','The chatbot goes in as proposed. Nobody argues with it yet.'),
                ('Gather the evidence','The data confirms slow replies. Watching the team shows why: the queue, the weekends, and how much depends on Sarah.'),
-               ('Decide what’s next','Three smaller fixes come first. The bot isn’t ruled out. It has to earn its 25 hours a week.')]
+               ('Decide what’s next','Three smaller fixes come first. The bot isn’t ruled out. It has to earn its 25 hours of maintenance a week.')]
     else:
-        y=b.box(48,y+32,345,'What it is','One page for everything you learn about a proposed change: the problem, how people work today, and the fixes on the table.')
+        y=b.box(48,y+32,345,'What it is','One page to gather and organize proof before you pour time and budget into an idea. Use it when you’re time-strapped, on the back foot, or at risk of a knee-jerk solution.')
         steps=[('State the hypothesis','Write the change you’ve been asked for and the problem it should solve. Treat it as a hypothesis until the evidence backs it up.'),
-               ('Gather the evidence','Record the top row as you hear it. Then work down: verify it, test it against your limits, and weigh what’s at stake.'),
-               ('Decide what’s next','Read the whole board, then complete the summary. What does the evidence say the cause is?')]
+               ('Gather the evidence','Record the top row as is: what people claim, do, and suggest. Then work down: verify it, test it against your limits, and weigh what’s at stake.'),
+               ('Decide what’s next','Read the whole board. What does the evidence say the cause is? What did it change your mind about?')]
     for n,(t,body) in enumerate(steps,1):y=b.step(95,y+46,n,t,body,298)
     if not i:
         b.line(48,y+42,393,y+42,faint);b.cap(48,y+72,'Using this board')
-        y=b.para(48,y+104,'The quotes show the kind of thing you might hear. The prompts under them suggest where to look. You don’t need an answer in every box. If you can’t find evidence, write that down too.',343,17,25)
+        y=b.para(48,y+104,'The quotes show the kind of thing you might hear. The prompts under them suggest where to look. Add evidence as it comes in. Not every box needs an answer, but a gap you can’t fill is worth noting.',343,17,25)
     assert y<H-90,y
     # Working surface
     L,R=434,W-434;x0=558;gap=14;w=(R-x0-2*gap)/3;top=242;h=256;vg=12
     b.rect(L,44,R-L,106,paper,13,sage,1.6);b.cap(L+22,62,'Problem hypothesis')
-    if i:b.para(L+22,91,'We believe an AI chatbot will solve our 4 to 6 hour response times by handling 70% of simple tickets, resulting in replies within 2 hours.',R-L-44,18.5,25,'B')
+    if i:b.para(L+22,91,'We believe an AI chatbot will solve our 4 to 6 hour response times by handling 70% of Tier 1 tickets, resulting in Tier 1 replies within 2 hours.',R-L-44,18.5,25,'B')
     else:b.text(L+22,94,'We believe [change] will solve [specific problem] by [mechanism], resulting in [measurable outcome].',17.5,'R',muted)
     for c,(name,sub,cells) in enumerate(columns):
         x=x0+c*(w+gap)
@@ -100,18 +100,18 @@ def draw(b,i,title,question):
     assert ys+182<H-62,ys
     # Reading guide
     x=W-393;b.reading_key(x,'What to look for');y=100
-    guide=[('Read down','Each row asks more of what you’ve heard. The top row is what you’ve been told. The bottom row helps you decide whether to act.'),
+    guide=[('Read down','The top row is raw: what’s claimed, observed, and proposed. Each row tests it further. The bottom row helps you decide whether to act.'),
      ('Read across','Do the claims, the behavior, and the fixes describe the same problem? If they don’t, look again before you build.'),
-     ('Full on the right, thin on the left','Plenty of fixes and little evidence of a problem? You may have a solution looking for a problem.'),
+     ('Where is the board heavy?','On the right can mean a solution in search of a problem. At the top, a feature factory that ignores its limits. At the bottom, analysis paralysis.'),
      ('A workaround that holds','If people cope well enough today, the problem may be able to wait. If there’s no way around it, it probably can’t.'),
      ('Already live and not working?','Start on the right with the fix you have. Work back to the behavior and the problem it missed.')]
-    if i:guide=[('Read down','The claim was too many tickets. The data backs up slow replies. It doesn’t show that volume is the cause.'),
+    if i:guide=[('Read down','The claim was ticket volume. The data confirms slow replies, but it doesn’t show that volume is the cause.'),
      ('Read across','Leadership describes a volume problem. Behavior points to the queue, the weekends, and Sarah. The two tested fixes address the queue and Sarah.'),
-     ('What the demo left out','72% of simple questions right looks convincing. The 25 hours of weekly upkeep turned up only when the team looked at its limits.'),
+     ('What a demo can’t tell you','72% right is a strong result, and customers liked it. It says nothing about 25 hours of maintenance a week, or who would do it.'),
      ('A workaround that holds','The cheat sheet handles simple questions well enough for now. Relying on one person to keep it going is the bigger risk.'),
-     ('Tested or discussed?','Routing and videos were tried. The Saturday shift has only been talked through, so the note says so.')]
+     ('How far did each fix get?','The labels under Vetted Fixes keep a tested fix, a demo, and a conversation from looking like the same kind of proof.')]
     for t,body in guide:
         b.line(x,y+9,x+15,y+9,sage,3);y0=b.para(x+27,y,t,316,18,23,'B')
         y=b.para(x+27,y0+6,body,316,16.5,23)+40
-    end=b.box(x,y+6,345,'A pause, not a no' if i else 'A no counts','Sometimes the most useful thing the evidence can tell you is not to build it.' if not i else 'The team didn’t reject AI. It found out what the bot would cost and what to try first.',True)
+    end=b.box(x,y+6,345,'A pause, not a no' if i else 'Evidence, not enthusiasm','A no counts. Sometimes the most useful thing the evidence can tell you is not to build it.' if not i else 'The team didn’t reject AI. It found out what the bot would cost and what to try first.',True)
     assert end<H-80,end

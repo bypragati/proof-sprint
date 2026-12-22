@@ -11,25 +11,25 @@ Customers wait four to six hours for a reply from support. Leadership has seen a
 
 It might be the right call. What do we have to go on besides the demo?
 
-By the time a problem reaches us, it often comes with a solution attached. I've stopped fighting that. Write the solution down, but treat it as a hypothesis until the evidence backs it up.
+Everybody talks about the solution. Nobody talks about the problem. I've given up fighting that. So write the solution down, but treat it as a hypothesis until the evidence backs it up.
 
-The Evidence Box keeps everything you learn about a proposed change on one page. I think of it as the board detectives use in crime dramas, with every lead in one place so you can see what connects. And you don't follow just one lead. You follow three:
+The Evidence Box is for when you're time-strapped, on the back foot, or at risk of a knee-jerk solution. It keeps everything you learn about a proposed change on one page. I think of it as the board detectives use in dramas like SVU, with every lead in one place so you can see what connects. You don't just follow one lead. You follow three:
 
 - **Problem Evidence:** What people believe is happening.
 - **User Behavior:** What users and teams actually do.
 - **Solution Tests:** What fixes are worth exploring.
 
-Four rows run across all three. You start with what you've been told, verify it, pressure test it against the limits you have to work within, and decide using what's at stake.
+Four rows run across all three. You start with what's claimed, observed, and proposed, verify it, pressure test it against the limits you have to work within, and decide using what's at stake.
 
-You don't need to be a business analyst to use it. The change could be a new system, a new process, or a different way of organizing a team.
+Business analysis is a skill, not a job title. If you've been asked to make a change happen, or to figure out why one isn't working, you can use this. The solution could be technology, a new process, or people doing something differently.
 
 ## How to use it
 
 **State the hypothesis.** Complete the sentence at the top: "We believe [change] will solve [specific problem] by [mechanism], resulting in [measurable outcome]." It's a hypothesis, not a problem statement, because nobody has proven it yet.
 
-**Gather the evidence.** Begin with the top row and work down as you learn more.
+**Gather the evidence.** Start as soon as you hear about the problem and let the evidence build up. You can keep the board to yourself while you work out what to ask, or put it in front of everyone so you're not having ten different conversations in ten different rooms.
 
-- **Start with** the claims, the way people work today, and the fixes already suggested. Record them as you hear them.
+- **Start with** the claims, the way people work today, and the fixes already suggested. Record them as is.
 - **Verify with** data, the places where work breaks down, and fixes someone has actually tried.
 - **Pressure test** against the limits you've inherited, the handoffs you depend on, and the rules any fix has to follow.
 - **Decide using** the cost of doing nothing, how people cope today, and how you'd know a fix worked.
@@ -38,11 +38,11 @@ The quotes on the board show the kind of thing you might hear. The prompts sugge
 
 Look closely at how people cope. If a workaround holds up, the problem may be able to wait. If there's no way around it, it probably can't.
 
-**Decide what's next.** Read the whole board before you write the summary. A board with plenty of fixes and very little about the problem may be a solution looking for a problem.
+**Decide what's next.** Read the whole board before you write the summary. Where is it heavy? A board that's full on the right and empty on the left is a solution in search of a problem. All the notes at the top can mean a feature factory: lots of ideas, and nobody has checked the limits. All at the bottom can mean analysis paralysis.
 
-In the worked example, the data confirms that replies are slow. But the cause isn't the number of tickets. Every ticket waits in the same queue, nobody covers weekends, and most of the answers live in one person's head. The team already owns software that can sort tickets by priority. Nobody has set it up.
+In the worked example, the data confirms that replies are slow. But the cause is workflow design, not ticket volume. Tickets are answered first in, first out, nobody covers weekends, and one agent, Sarah, is a single point of failure. The software they already own can route tickets by priority. It's never been configured.
 
-The chatbot would also need about 25 hours of upkeep a week, and most of that would fall to the same person. So the team pauses the bot and tries three smaller fixes first.
+The chatbot did well in the demo, and customers preferred it to a four-hour wait. It would also need about 25 hours of maintenance a week, mostly from Sarah. So the team pauses the bot and tries three low-cost fixes first.
 
 You can also use the box when something is already live and isn't working. Start on the right with the fix you have, then work back to the behavior and the problem it missed.
 

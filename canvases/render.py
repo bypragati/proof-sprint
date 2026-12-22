@@ -14,7 +14,7 @@ def master(slug):
     return fitz.open(stream=data,filetype='pdf')
 def boards(slug):
     if slug=='sprint-mirror':return [('canvas','Blank')]
-    if slug in ['ai-pilot-canvas','scope-check']:return [('canvas','Lean'),('detailed','Detailed')]
+    if slug in ['ai-pilot-canvas','scope-check','evidence-box-ai-edition']:return [('canvas','Lean'),('detailed','Detailed')]
     if slug=='ai-safety-card':return [('canvas','Card')]
     if slug=='invisible-work-canvas':return [('canvas','Blank · 1 of 2'),('canvas-part-2','Blank · 2 of 2'),('example-1','Worked example · 1 of 2'),('example-2','Worked example · 2 of 2')]
     if slug=='glossary-on-steroids':return [('canvas','Blank'),('example-1','Worked example · 1 of 2'),('example-2','Worked example · 2 of 2')]
@@ -125,13 +125,14 @@ def render(slug):
         b=Board(folder/'canvas.pdf',1660,940,name)
         draw(b,name,q)
         b.finish(name,'Blank')
-    elif slug in ('behavior-lens','scope-check','evidence-box'):
+    elif slug in ('behavior-lens','scope-check','evidence-box','evidence-box-ai-edition'):
         with TemporaryDirectory() as tmp:
-            import design,behavior_lens,scope_check,evidence_box
+            import design,behavior_lens,scope_check,evidence_box,evidence_box_ai
             save=design.HERE
             design.HERE=Path(tmp)/'source'
             if slug=='behavior-lens':design.export(name,['Blank','Worked Example'],behavior_lens.draw,1660,940)
             elif slug=='evidence-box':design.export(name,['Blank','Worked example'],lambda b,i:evidence_box.draw(b,i,name,q),evidence_box.W,evidence_box.H)
+            elif slug=='evidence-box-ai-edition':design.export(name,['Lean','Detailed'],lambda b,i:evidence_box_ai.draw(b,i,name,q),evidence_box_ai.W,evidence_box_ai.H)
             else:design.export(name,['Lean','Detailed'],scope_check.draw,2280,1240)
             design.HERE=save
             shutil.copyfile(Path(tmp)/name.replace(' ','-')/(name.replace(' ','-')+'.pdf'),folder/'canvas.pdf')

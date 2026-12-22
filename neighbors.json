@@ -90,5 +90,10 @@
     "evidence-box",
     "ai-use-case",
     "ai-pilot"
+  ],
+  "adoption-check": [
+    "behavior-lens",
+    "invisible-work",
+    "solution-map"
   ]
 }

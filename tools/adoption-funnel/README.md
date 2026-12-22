@@ -19,7 +19,7 @@ The Adoption Funnel follows people through five stages:
 - **Used:** They use it weekly.
 - **Sustained:** It outlasts the rollout.
 
-Between each pair of stages, some people leave. The funnel shows you where. If you want to work out why, use the [Adoption Heat Map](../adoption-heat-map/index.html).
+Between each pair of stages, some people leave. The funnel shows you where. If you want to work out why, use the [Adoption Heatmap](../adoption-heatmap/index.html).
 
 ## How to use it
 

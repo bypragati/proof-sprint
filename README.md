@@ -30,7 +30,8 @@ The tool mechanics and reader questions were retained in the December 21, 2026 n
 
 | Former name | Current name |
 | --- | --- |
-| Adoption Check | Adoption Heat Map |
+| Adoption Check | Adoption Heatmap |
+| Adoption Heat Map | Adoption Heatmap |
 | AI Pilot Canvas | AI Pilot |
 | AI Safety Card | AI Feedback |
 | AI Use Case Brief | AI Use Case |

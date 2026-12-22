@@ -25,12 +25,16 @@ const useNotes={
 const entries=(await fs.readdir(path.join(root,"tools"),{withFileTypes:true})).filter(e=>e.isDirectory()).sort((a,b)=>a.name.localeCompare(b.name));
 // Keep the source folders and old public links stable when a tool is renamed.
 const renamedTools={
-  "adoption-heat-map": {
-    "slug": "adoption-heat-map",
+  "adoption-heatmap": {
+    "slug": "adoption-heatmap",
     "legacy": [
       {
         "slug": "adoption-check",
         "download": "Adoption Check Guide and Tool.pdf"
+      },
+      {
+        "slug": "adoption-heat-map",
+        "download": "Adoption Heat Map Guide and Tool.pdf"
       }
     ]
   },

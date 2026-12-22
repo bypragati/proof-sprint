@@ -91,13 +91,13 @@
     "ai-use-case",
     "ai-pilot"
   ],
-  "adoption-heat-map": [
+  "adoption-heatmap": [
     "adoption-funnel",
     "behavior-lens",
     "invisible-work"
   ],
   "adoption-funnel": [
-    "adoption-heat-map",
+    "adoption-heatmap",
     "behavior-lens",
     "change-radar"
   ]

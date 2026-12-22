@@ -1,4 +1,4 @@
-"""Adoption Heat Map. Gaps, lenses, evidence levels, and signs come from the 04 Adoption Gaps Tool source."""
+"""Adoption Heatmap. Gaps, lenses, evidence levels, and signs come from the 04 Adoption Gaps Tool source."""
 from design import *
 W,H=2116,1240
 lenses=[('Usage Reality','What the data shows'),('Resistance Patterns','Where people resist'),('Environment Factors','What the org is doing to help or hurt')]

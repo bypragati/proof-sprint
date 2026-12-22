@@ -21,7 +21,7 @@ The Evidence Box is for when you're time-strapped, on the back foot, or at risk 
 
 Four rows run across all three. You start with what's claimed, observed, and proposed, verify it, pressure test it against the limits you have to work within, and decide using what's at stake.
 
-Business analysis is a skill, not a job title. If you've been asked to make a change happen, or to figure out why one isn't working, you can use this. The solution could be technology, a new process, or people doing something differently.
+If you've been asked to make a change happen, or to figure out why one isn't working, you can use this. The solution could be technology, a new process, or people doing something differently.
 
 ## How to use it
 

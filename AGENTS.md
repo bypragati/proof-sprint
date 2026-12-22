@@ -5,6 +5,7 @@ A public library of practical frameworks for making complex things easier to thi
 ## Writing
 - Write as an experienced colleague talking with a reader. Warm, curious, reflective, precise, conversational; occasional dry humor. No em dashes, marketing language, consultant-speak or metaphor soup.
 - Write for a capable colleague who is new to the tool, not new to work. Assume professional competence. Define only terms the tool invents or uses in its own way.
+- Write for professionals, whatever their job title. Do not address the reader as a business analyst, product manager, project manager, or program manager, and do not present a tool as belonging to one role or to business analysis. Describe the situation the reader is in instead. People in worked examples can still have roles.
 - Plain words, full thoughts. Preserve connections between ideas (including because and so), professional vocabulary, nuance, memorable wording, concrete examples, and the author's voice. Readability scores are optional diagnostics, never a ceiling or target.
 - Say what the tool does: what is on the page, how it is arranged, and what the reader can take away. Favor specifics and professional judgment over generic summaries, cliches, and soft claims that could describe any tool.
 - Explain the canvas rather than reciting it. Explain why a distinction or action matters and what the reader might notice; retain mechanics needed for first-time use and genuine safeguards.
@@ -45,6 +46,21 @@ A public library of practical frameworks for making complex things easier to thi
 - Build with npm run build and check the gallery, tool page, links and mobile view. Generated dist is not a source. Do not edit generated HTML directly. Once the repository is in GitHub, the repository is authoritative for current tool content and assets; external copies are reference snapshots rather than independent working versions. Preserve the paper trail. Within each tool's group, archive superseded pre-Git drafts, guides, assets and evidence in a clearly named Old Versions folder only after verifying the current GitHub source. Do not delete historical material or mistake an archived draft for the current approved version. Git history preserves future revisions.
 
 Source: the existing December 2026 Field Notes & Tools for Thinking editorial and design guide, adapted to a standalone public library. The original archive remains private; Medium-specific and publishing operations are retired.
+
+## Audit principles
+1. **Understand before evaluating.** Identify the purpose and design intention before recommending changes.
+2. **Protect the mechanics.** Do not alter original questions, classifications, scores or thinking models under the guise of editorial improvement.
+3. **Evaluate the whole.** Consider how sections work together and how the tool relates to other tools.
+4. **Simplify without diluting.** Reduce reading effort without sacrificing precision, reasoning or intellectual depth.
+5. **Prefer consistency over uniformity.** Standardize where it helps the reader, not for its own sake.
+6. **Preserve professional judgment.** Avoid unnecessary rules, scoring systems and mandatory outcomes.
+7. **Respect freedom of application.** Do not turn flexible thinking tools into prescribed workshops.
+8. **Make every tool stand alone.** The reader should not need the article, author or facilitator to understand the board.
+9. **Preserve the author's voice.** Retain meaningful observations, personality and dry humor.
+10. **Require a reason for every addition.** More guidance, fields or steps must solve an identifiable problem.
+11. **Classify before correcting.** Distinguish a genuine defect from a design preference, intentional decision or proposed enhancement.
+
+Ask of every recommendation: does it make it easier for someone to think, or does it merely make the tool look more like a conventional template?
 
 ## Discovery and presentation
 - Use the slightly tipsy test for navigation and first-use clarity. Assume a busy, capable reader, not a beginner to their profession. Can they recognize their problem, see the idea, find a starting point, and get the tool with little effort? Let them choose how deeply to apply it. The test reduces friction in discovery and understanding, not freedom of application. A reader can save or print a tool, use it individually or with a team, keep it as a desk reference, or read it for the idea without completing a canvas. Do not impose a workshop, sticky-note method, prescribed print size, or compulsory sequence. Explain professional vocabulary only when it is necessary to understand the thinking; do not add glosses for their own sake.

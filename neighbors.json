@@ -64,16 +64,16 @@
   "requirements-compass": [
     "behavior-lens",
     "solution-map",
-    "scope-check"
+    "evidence-box"
   ],
   "scope-check": [
-    "requirements-compass",
+    "evidence-box",
     "change-radar",
     "invisible-work"
   ],
   "solution-map": [
     "requirements-compass",
-    "behavior-lens",
+    "evidence-box",
     "change-radar"
   ],
   "sprint-mirror": [

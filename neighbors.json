@@ -62,9 +62,9 @@
     "bottleneck-analysis"
   ],
   "requirements-compass": [
+    "capability-compass",
     "behavior-lens",
-    "solution-map",
-    "evidence-box"
+    "solution-map"
   ],
   "scope-check": [
     "evidence-box",
@@ -100,5 +100,30 @@
     "adoption-heatmap",
     "behavior-lens",
     "change-radar"
+  ],
+  "proof-bar": [
+    "evidence-box",
+    "mvp-funnel",
+    "capability-compass"
+  ],
+  "mvp-funnel": [
+    "scope-check",
+    "requirements-compass",
+    "proof-bar"
+  ],
+  "stakeholder-personas": [
+    "behavior-lens",
+    "requirements-compass",
+    "invisible-work"
+  ],
+  "capability-compass": [
+    "requirements-compass",
+    "mvp-funnel",
+    "stakeholder-personas"
+  ],
+  "recovery-check": [
+    "scope-check",
+    "bottleneck-analysis",
+    "invisible-work"
   ]
 }

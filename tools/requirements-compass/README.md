@@ -11,6 +11,8 @@ Requirements often arrive as a mixed bag of problems, solutions, constraints, an
 
 A team wants to rebuild its lead scoring model, which helps sales prioritize leads. The data shows that leads are waiting hours for a first response. A new scoring model won’t shorten that wait unless scoring is the cause. First find out why the leads are waiting.
 
+Not sure yet what the work is for, or the asks are all over the place? Start with the [Capability Compass](../capability-compass/index.html).
+
 ## How to use it
 
 Write your current understanding of the problem in the problem hypothesis field, then be prepared to revise it as the map takes shape.

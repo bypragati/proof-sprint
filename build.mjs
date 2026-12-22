@@ -23,136 +23,27 @@ const useNotes={
   "context-glossary":"Adapt the table to your business."
 };
 const entries=(await fs.readdir(path.join(root,"tools"),{withFileTypes:true})).filter(e=>e.isDirectory()).sort((a,b)=>a.name.localeCompare(b.name));
-// Keep the source folders and old public links stable when a tool is renamed.
-const renamedTools={
-  "ai-pilot-canvas": {
-    "slug": "ai-pilot",
-    "legacy": [
-      {
-        "slug": "ai-pilot-canvas",
-        "download": "AI Pilot Canvas Guide and Tool.pdf"
-      }
-    ]
-  },
-  "ai-safety-card": {
-    "slug": "ai-feedback",
-    "legacy": [
-      {
-        "slug": "ai-safety-card",
-        "download": "AI Safety Card Guide and Tool.pdf"
-      }
-    ]
-  },
-  "10-line-use-case": {
-    "slug": "ai-use-case",
-    "legacy": [
-      {
-        "slug": "ai-use-case-brief",
-        "download": "AI Use Case Brief Guide and Tool.pdf"
-      },
-      {
-        "slug": "10-line-use-case",
-        "download": "10-Line Use Case Guide and Tool.pdf"
-      }
-    ]
-  },
-  "behind-the-bottleneck": {
-    "slug": "bottleneck-analysis",
-    "legacy": [
-      {
-        "slug": "behind-the-bottleneck",
-        "download": "Behind the Bottleneck Guide and Tool.pdf"
-      }
-    ]
-  },
-  "bye-canvas": {
-    "slug": "handover-notes",
-    "legacy": [
-      {
-        "slug": "bye-canvas",
-        "download": "Bye Canvas Guide and Tool.pdf"
-      }
-    ]
-  },
-  "hi-canvas": {
-    "slug": "joining-notes",
-    "legacy": [
-      {
-        "slug": "hi-canvas",
-        "download": "Hi Canvas Guide and Tool.pdf"
-      }
-    ]
-  },
-  "invisible-work-canvas": {
-    "slug": "invisible-work",
-    "legacy": [
-      {
-        "slug": "invisible-work-canvas",
-        "download": "Invisible Work Canvas Guide and Tool.pdf"
-      }
-    ]
-  },
-  "pivot-radar": {
-    "slug": "change-radar",
-    "legacy": [
-      {
-        "slug": "pivot-radar",
-        "download": "Pivot Radar Guide and Tool.pdf"
-      }
-    ]
-  },
-  "process-audit-canvas": {
-    "slug": "process-audit",
-    "legacy": [
-      {
-        "slug": "process-audit-canvas",
-        "download": "Process Audit Canvas Guide and Tool.pdf"
-      }
-    ]
-  },
-  "process-design-explorer": {
-    "slug": "condition-map",
-    "legacy": [
-      {
-        "slug": "process-design-explorer",
-        "download": "Process Design Explorer Guide and Tool.pdf"
-      }
-    ]
-  },
-  "solution-field-map": {
-    "slug": "solution-map",
-    "legacy": [
-      {
-        "slug": "solution-field-map",
-        "download": "Solution Field Map Guide and Tool.pdf"
-      }
-    ]
-  },
-  "evidence-box-ai-edition": {
-    "slug": "ai-fit",
-    "legacy": [
-      {
-        "slug": "evidence-box-ai-edition",
-        "download": "Evidence Box AI Edition Guide and Tool.pdf"
-      }
-    ]
-  },
-  "glossary-on-steroids": {
-    "slug": "context-glossary",
-    "legacy": [
-      {
-        "slug": "glossary-on-steroids",
-        "download": "Glossary on Steroids Guide and Tool.pdf"
-      }
-    ]
-  }
+// Source folders keep their original names. This maps each one to its public address.
+const publicSlugs={
+  "ai-pilot-canvas": "ai-pilot",
+  "ai-safety-card": "ai-feedback",
+  "10-line-use-case": "ai-use-case",
+  "behind-the-bottleneck": "bottleneck-analysis",
+  "bye-canvas": "handover-notes",
+  "hi-canvas": "joining-notes",
+  "invisible-work-canvas": "invisible-work",
+  "pivot-radar": "change-radar",
+  "process-audit-canvas": "process-audit",
+  "process-design-explorer": "condition-map",
+  "solution-field-map": "solution-map",
+  "evidence-box-ai-edition": "ai-fit",
+  "glossary-on-steroids": "context-glossary"
 };
 const neighbors=JSON.parse(await fs.readFile('neighbors.json','utf8'));
 const items=[];
 for(const e of entries){
   if(!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(e.name))throw Error("Invalid folder name: "+e.name);
-  const rename=renamedTools[e.name];
-  const slug=rename?.slug||e.name;
+  const slug=publicSlugs[e.name]||e.name;
   const folder=path.join(root,"tools",e.name), dest=path.join(out,"tools",slug);
   const source=(await fs.readFile(path.join(folder,"README.md"),"utf8")).replace(/\r\n/g,"\n");
   const first=source.match(/^# ([^\n]+)\n+\*([^\n]+)\*\s*\n/);
@@ -204,7 +95,7 @@ for(const e of entries){
     const sheet=file.replace(".png","-sheet.pdf");
     await fs.copyFile(path.join(folder,sheet),path.join(dest,sheet));
   }
-  items.push({slug,legacy:rename?.legacy??[],title,subtitle,goals,context,icon,coverAlt,detailAlt,detailed,extraCanvas,examples,reference,referenceAlt,promptCount,leanCaption,downloadName,body,canvasWidth,canvasHeight});
+  items.push({slug,title,subtitle,goals,context,icon,coverAlt,detailAlt,detailed,extraCanvas,examples,reference,referenceAlt,promptCount,leanCaption,downloadName,body,canvasWidth,canvasHeight});
 }
 function layout(title,desc,main,base){
   return '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="'+esc(desc)+'"><title>'+esc(title)+'</title><link rel="stylesheet" href="'+base+'style.css?v='+styleVersion+'"></head><body><div class="wrap"><header class="topbar"><a class="brand" href="'+base+'index.html"><span class="brandmark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Proof Sprint</a><nav aria-label="Main navigation"><a href="'+base+'index.html#tools">Tools</a><a href="'+base+'index.html#about">About</a></nav></header><main>'+main+'</main><footer class="footer"><a href="'+base+'index.html">Proof Sprint</a>'+(base==='./'?'':'<span>Created by Pragati Sinha</span>')+'</footer></div></body></html>';
@@ -248,13 +139,5 @@ for(const t of items){
   const body=head+download+previews+'<article>'+marked.parse(t.body)+more+'</article>';
   const publishedFolder=path.join(out,"tools",t.slug);
   await fs.writeFile(path.join(publishedFolder,"index.html"),layout(t.title+" | Proof Sprint",t.subtitle,body,"../../"));
-  // Old article URLs redirect to the new name. Old image and PDF URLs remain usable.
-  for(const former of t.legacy){
-    const legacyFolder=path.join(out,"tools",former.slug);
-    await fs.cp(publishedFolder,legacyFolder,{recursive:true});
-    for(const alias of t.legacy) await fs.copyFile(path.join(publishedFolder,t.downloadName),path.join(legacyFolder,alias.download));
-    const target="../"+t.slug+"/index.html",canonical="https://proofsprint.com/tools/"+t.slug+"/";
-    await fs.writeFile(path.join(legacyFolder,"index.html"),'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="canonical" href="'+canonical+'"><meta http-equiv="refresh" content="0; url='+target+'"><title>'+esc(t.title)+' | Proof Sprint</title></head><body><p><a href="'+target+'">'+esc(t.title)+'</a></p></body></html>');
-  }
 }
 console.log("Generated "+items.length+" tools. Active filters: "+categories.join(", "));

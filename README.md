@@ -6,7 +6,7 @@ A collection of tools for thinking through complex business and technology probl
 
 Add a folder under `tools/` named for the tool (with a URL-friendly slug). Its `README.md` starts with `# Tool name`, followed by an italic one-line question the reader brings. End the question with a question mark. After the question, add a line such as `Categories: Plan`. If the tool serves more than one goal, separate the goals with a vertical bar. Include a short Context: line for appropriate usage where it adds value. For a tool with a detailed canvas, optionally add Detailed prompts: and Lean caption: lines after Context: to customize its preview. The article starts with What is it? and How to use it, followed by an optional Worth remembering and relevant source links. Choose related tools in neighbors.json by the next question someone might ask. Put the tool assets in that same folder, and reference them with relative Markdown links.
 
-The gallery and article headers reuse icon.svg. Each tool folder contains canvas.pdf and the matching 2× PNG files. The first PNG is canvas.png. Additional boards use detailed.png, example.png, example-*.png, canvas-part-2.png, or reference.png. Multi-page tools also include a PDF for each board, named after the PNG with a -sheet.pdf suffix. The build keeps the old PDF URLs. Older guide.png URLs now show the board with the guide on it.
+The gallery and article headers reuse icon.svg. Each tool folder contains canvas.pdf and the matching 2× PNG files. The first PNG is canvas.png. Additional boards use detailed.png, example.png, example-*.png, canvas-part-2.png, or reference.png. Multi-page tools also include a PDF for each board, named after the PNG with a -sheet.pdf suffix. Older guide.png URLs now show the board with the guide on it.
 
 ## Regenerate downloads
 
@@ -26,7 +26,7 @@ No content reuse license has been selected. Do not change the repository visibil
 
 ## Tool name history
 
-The tool mechanics and reader questions were retained in the December 21, 2026 naming pass. The source folders remain stable, and the website build preserves former public article and download URLs. The original generators and historic source versions are retained as part of the design record. The active renderer takes names and questions from the current tool READMEs.
+The tool mechanics and reader questions were retained in the December 21, 2026 naming pass. The source folders keep their original names. Former public addresses are not kept, because the site has not been shared yet. The original generators and historic source versions are retained as part of the design record. The active renderer takes names and questions from the current tool READMEs.
 
 | Former name | Current name |
 | --- | --- |

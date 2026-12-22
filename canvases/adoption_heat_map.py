@@ -1,4 +1,4 @@
-"""Adoption Check. Gaps, lenses, evidence levels, and signs come from the 04 Adoption Gaps Tool source."""
+"""Adoption Heat Map. Gaps, lenses, evidence levels, and signs come from the 04 Adoption Gaps Tool source."""
 from design import *
 W,H=2116,1240
 lenses=[('Usage Reality','What the data shows'),('Resistance Patterns','Where people resist'),('Environment Factors','What the org is doing to help or hurt')]
@@ -27,8 +27,8 @@ def mark(b,x,y,level,r=11,invert=False):
 def draw(b,i,title,question):
     b.cap(48,48,'Proof Sprint')
     if i:b.line(202,48,202,61,border,1.3);b.cap(217,48,'Worked example',muted,size=12.6)
-    b.text(46,86,title,44,'B')
-    y=b.para(48,151,question.replace('people using','people\nusing'),345,21,29)
+    y=b.para(46,86,title.replace(' ','\n',1),366,44,49,'B')
+    y=b.para(48,y+15,question.replace('people using','people\nusing'),345,21,29)
     if i:
         y=b.box(48,y+32,345,'A project tracker','It’s been live for a year. Teams were supposed to run their projects in it. Most don’t, and there’s a plan to train everyone again.')
         steps=[('Say what you think','More training is the going theory, so that’s what goes at the top.'),

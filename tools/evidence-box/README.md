@@ -38,7 +38,7 @@ The quotes on the board show the kind of thing you might hear. The prompts sugge
 
 Look closely at how people cope. If a workaround holds up, the problem may be able to wait. If there's no way around it, it probably can't.
 
-**Decide what's next.** Read the whole board before you write the summary. Where is it heavy? A board that's full on the right and empty on the left is a solution in search of a problem. All the notes at the top can mean a feature factory: lots of ideas, and nobody has checked the limits. All at the bottom can mean analysis paralysis.
+**Decide what's next.** Read the whole board before you write the summary. Where is it heavy? A right-heavy board is dense with information about solutions and carries less weight in behavior and the problem. That can be a solution in search of a problem. All the notes at the top can mean a feature factory: lots of ideas, and nobody has checked the limits. All at the bottom can mean analysis paralysis.
 
 In the worked example, the data confirms that replies are slow. But the cause is workflow design, not ticket volume. Tickets are answered first in, first out, nobody covers weekends, and one agent, Sarah, is a single point of failure. The software they already own can route tickets by priority. It's never been configured.
 

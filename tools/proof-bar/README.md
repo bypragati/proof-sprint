@@ -40,8 +40,6 @@ You can keep the board and return to it each quarter. If something has been urge
 
 ## Worth remembering
 
-**Proof before priority. That's the bar.**
-
 This tool isn't about proving you're right. It's about admitting what you don't know, and making smarter decisions because of it.
 
 ## The tool

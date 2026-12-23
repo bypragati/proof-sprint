@@ -53,4 +53,4 @@ def draw(b,i,title,question):
     y=232
     for n,t in items:
         b.line(x,y+9,x+18,y+9,sage,3);b.text(x+31,y,n,19,'B');y=b.para(x+31,y+32,t,314,17,24)+34
-    end=b.box(x,y+4,345,*(('A choice, not a score','The bar doesn’t say what to build. It shows the team which conversation to have first.') if i else ('Proof before priority','That’s the bar. The roadmap comes after.')),True);assert end<H-68,end
+    end=b.box(x,y+4,345,*(('A choice, not a score','The bar doesn’t say what to build. It shows the team which conversation to have first.') if i else ('Not a roadmap','The bar comes first. It shows you what’s worth putting on a roadmap in the first place.')),True);assert end<H-68,end

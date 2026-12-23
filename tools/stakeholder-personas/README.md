@@ -32,7 +32,7 @@ They aren't job titles. One person can be two of them, and the same person might
 
 In the worked example, the most useful name on the board is a field engineer with no say in the policy. The Steward box is empty, because the policy's last owner left in the spring. That could explain why nobody can say which rules still apply.
 
-You don't need a workshop for this. It takes a few minutes before you send the meeting invite.
+You don't need a workshop for this.
 
 ## Worth remembering
 

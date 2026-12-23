@@ -17,6 +17,7 @@ A public library of practical frameworks for making complex things easier to thi
 - Radical clarity matters as much as radical simplicity. Assume the reader has never seen the tool. Anchor references to a sequence, area or flow in the actual visible canvas.
 - A tool and its optional accompanying notes should stand alone. No minimum word count or cadence. A page can be short or long as the topic warrants.
 - Do not create content for the sake of filling a page. No marketing, mailing list, analytics dashboard, promotion or separate disclosure workflow.
+- Write like someone who has done the work, not someone selling it or teaching it. If a line would work in an ad, cut it. Not every article needs a memorable last line.
 
 ## Functional tools
 - First principle: these tools are highway signs, not GPS. They guide attention and thinking without prescribing a route or replacing professional judgment. The reader's context determines which prompts, depth and order are useful. Prompts invite thought; a thinking surface is not a form. Retain essential tool mechanics and genuine safeguards where they serve the tool's purpose.

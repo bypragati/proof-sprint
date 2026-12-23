@@ -25,7 +25,7 @@ You look at each gap in three ways: what the data shows, where people resist, an
 
 **Say what you think.** Write down why you believe people aren't using the tool. It's easier to change your mind when you can see what you started with.
 
-**Look in three places.** Start with any gap. The line in each box is one sign to look for, and yours may look different. Fill in the circle to show how strong the evidence is:
+**Look in three places.** Start with any gap. The line in each box is one sign to look for, and yours may look different. Fill in the circle to show how strong the evidence is, and whether the gap is blocking adoption:
 
 - **None:** No evidence either way. That's an absence of signal, not an absence of the problem.
 - **Suspected:** One source, unconfirmed. Flag it, but don't act on it yet.

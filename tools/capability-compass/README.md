@@ -39,7 +39,7 @@ Already know where you're headed and need to separate what's proven from what's 
 
 ## Worth remembering
 
-Only one North Star. If you have three, you have a list.
+Only one North Star. If you're stuck between two, ask which one would make more of the other requests go away.
 
 ## The tool
 

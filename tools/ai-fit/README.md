@@ -42,8 +42,6 @@ Your next move could be to proceed, pause, reframe, or say not yet. The worked e
 
 ## Worth remembering
 
-**Build got cheap. Knowing what to build got priceless.**
-
 A no counts. So does finding a simpler fix that doesn't need AI.
 
 ## The tool

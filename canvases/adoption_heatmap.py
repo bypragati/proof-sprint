@@ -37,7 +37,7 @@ def draw(b,i,title,question):
     else:
         y=b.box(48,y+32,345,'What it is','One page for working out why people aren’t using a tool you already have, before anyone books more training.')
         steps=[('Say what you think','Write down why you believe people aren’t using it. The rest of the board tests that.'),
-               ('Look in three places','Start with any gap. Check what the data shows, where people resist, and what the org is doing. Fill in the circle to show how strong the evidence is.'),
+               ('Look in three places','Start with any gap. Check what the data shows, where people resist, and what the org is doing. Fill in the circle to show how strong the evidence is, and whether the gap is blocking adoption.'),
                ('Find the pattern','One or two gaps usually stand out. Which one could be causing the others?')]
     for n,(t,body) in enumerate(steps,1):y=b.step(95,y+46,n,t,body,298)
     if not i:

@@ -28,7 +28,7 @@ Answer yes or no, and write a short note on why. A yes for Consequence means wai
 
 There are no weights and nothing to add up. If you're struggling to choose between yes and no, that's worth talking about.
 
-**Decide.** Choose one or two front-runners. Then write down the objective for the first phase and why you picked it. Six months from now, somebody will ask.
+**Decide.** Choose one or two front-runners. Then write down the objective for the first phase and why you picked it.
 
 In the worked example, a home repair company has two strong candidates. Both are urgent, both would hurt to delay, and both can start small. Faster quotes goes first because it answers a question the company can't answer today: will customers trust a price based on photos? Everyone already knows that reminders work.
 

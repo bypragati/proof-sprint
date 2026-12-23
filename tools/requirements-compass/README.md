@@ -21,7 +21,7 @@ Write your current understanding of the problem in the problem hypothesis field,
 
 **Map what you gathered.** Place each note in the quadrant that fits it best:
 
-- **Real problems:** Issues you can see or have evidence for.
+- **Real problems:** Issues people see or report, not fixes for them.
 - **Assumed solutions:** Proposed fixes you haven't yet shown will solve the problem.
 - **Perceived constraints:** Limits you believe you must work within. Check whether they are real.
 - **Wants and wishes:** Preferences, hopes, or needs that are not quite clear yet.

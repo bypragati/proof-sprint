@@ -13,9 +13,9 @@ Recovery Check began taking shape while I was working on a project that was alre
 
 When something delivers too little, the conversation can quite easily swing in the other direction. Frustration with what we have turns into an ambitious list of everything we'd like to have. Before we know it, the work to recover from one project has become a rather substantial project of its own.
 
-Recovery Check is for when you're in recovery mode. You're trying to get out of a mess, whether the project has launched or not. Think brownfield. Decisions have been made, money has been spent, and people have found ways to cope. Look at all of that before you put more money in.
+Recovery Check is for a project that's stuck, or something live that's struggling. You're in recovery mode, trying to get out of a mess. Think brownfield. Decisions have been made, money has been spent, and people have found ways to cope. Look at all of that before you put more money in.
 
-If you're starting something new and your options are still open, use [Scope Check](../scope-check/index.html).
+If it's a new project and your options are still open, use [Scope Check](../scope-check/index.html).
 
 ## How to use it
 

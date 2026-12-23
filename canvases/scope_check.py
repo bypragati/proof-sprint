@@ -91,7 +91,7 @@ col=(R-L-4*gap)/5
 end=H-83
 def sides(b,detail):
     b.intro('Scope Check','Is this project worth pursuing?','Detailed canvas' if detail else 'Lean canvas')
-    y=b.box(48,214,345,'Vision statement','Write what you hope this project will achieve. A rough first draft is fine.')
+    y=b.box(48,214,345,'What it is','A closer look at a new project, while your options are still open, before you commit to it.')
     y=b.step(95,y+46,1,'Explore & diverge','Start with Problem Check. Follow the arrows through the first seven areas. Let each conversation guide the next.',298)
     y=b.step(95,y+42,2,'Pause & reassess','Stop at Value Check. Given what you’ve learned, are the benefits worth the effort?',298)
     y=b.step(95,y+42,3,'Distill & converge','If the project still makes sense, start at New Normal and move left. Describe the change, how you’ll measure it, and whether you’re ready.',298)
@@ -143,6 +143,7 @@ def area(b,n,x,y,w,h,detail):
 def draw(b,i):
     sides(b,i)
     b.field(L,44,R-L,'Vision statement')
+    b.text(L+214,60,'Write what you hope this project will achieve. A rough first draft is fine.',16,color=muted)
     b.cap(L,168,'Explore & diverge')
     b.line(L+197,175,R,175,faint)
     top=200;high=326;low=top+high+gap;last=low+high

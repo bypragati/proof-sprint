@@ -43,6 +43,7 @@ def draw(b,i,title,question):
     b.line(48,y+32,393,y+32,faint);b.cap(48,y+60,'Using this canvas')
     y=b.para(48,y+91,'Pick the questions that matter here. You can skip the rest. Use the lean canvas to capture answers.' if i else 'Write one idea per note. If you get stuck, try a question from the detailed canvas.',343,17,25);assert y<H-66,y
     b.field(L,44,R-L,'Mission statement')
+    b.text(L+224,60,'Write what this was supposed to do.',16,color=muted)
     b.cap(L,168,'From problem to ideas');b.line(L+236,175,R,175,faint)
     top=200;high=326;low=top+high+gap;last=low+high
     for k,n in enumerate([1,2,4,5,7]):

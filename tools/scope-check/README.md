@@ -11,7 +11,7 @@ Lean caption: The numbered boxes and arrows show the order of inquiry.
 
 Scope Check brings forward conversations that often happen too late: what problem we're solving, what resources we have, whether we can absorb the change, and whether the benefits justify the effort. Use it before committing to a project, or return to it when new information changes an earlier decision.
 
-It works best on a new project, when your options are still open. Think greenfield. If you're already in a mess and trying to get out of it, start with [Recovery Check](../recovery-check/index.html).
+It's for a new project, when your options are still open. Think greenfield. If a project is stuck, or something live is struggling, use [Recovery Check](../recovery-check/index.html).
 
 Scope Check was the first thinking tool I created. It started with about fifty questions across ten areas. When I shared it with colleagues, a few couldn't imagine sitting down with their stakeholders and asking every one of them.
 

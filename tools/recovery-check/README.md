@@ -3,7 +3,7 @@
 *What is broken, and what is worth fixing first?*
 
 Categories: Improve | Understand
-Context: When something already live isn't working and people want to replace it
+Context: When a project is in trouble, launched or not
 Detailed prompts: 50
 Lean caption: The numbered boxes and arrows show the order of inquiry.
 
@@ -13,7 +13,9 @@ Recovery Check began taking shape while I was working on a project that was alre
 
 When something delivers too little, the conversation can quite easily swing in the other direction. Frustration with what we have turns into an ambitious list of everything we'd like to have. Before we know it, the work to recover from one project has become a rather substantial project of its own.
 
-Unlike a new project, something that's already live has a history. You can see what isn't working and what people do about it. Recovery Check helps you look at that before you put more money in.
+Recovery Check is for when you're in recovery mode. You're trying to get out of a mess, whether the project has launched or not. Think brownfield. Decisions have been made, money has been spent, and people have found ways to cope. Look at all of that before you put more money in.
+
+If you're starting something new and your options are still open, use [Scope Check](../scope-check/index.html).
 
 ## How to use it
 
@@ -27,7 +29,7 @@ At the top, write a short statement of what this was supposed to do. The ten box
 
 You might come away with a clear path and write a recovery plan. A mixed picture might point to a few quick wins. If it's too broken, consider replacing it. The aim isn't to fix everything. It's to establish where it makes sense to begin.
 
-The lean canvas leaves room to think. The detailed version has 50 questions to draw on. If what you find turns into a project of its own, take it to [Scope Check](../scope-check/index.html). A straightforward repair may not need that.
+The lean canvas leaves room to think. The detailed version has 50 questions to draw on. If what you find turns into a project of its own, take it to Scope Check. A straightforward repair may not need that.
 
 ## Worth remembering
 

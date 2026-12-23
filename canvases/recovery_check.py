@@ -36,7 +36,7 @@ def area(b,n,x,y,w,h,detail):
 def draw(b,i,title,question):
     b.cap(48,48,'Proof Sprint');b.line(202,48,202,61,border,1.3);b.cap(217,48,'Detailed canvas' if i else 'Lean canvas',muted,size=12.6)
     b.text(46,86,title,44,'B');y=b.para(48,151,question,345,21,29)
-    y=b.box(48,y+24,345,'What it is','A closer look at something that’s already live and struggling, before you put more money into it.')
+    y=b.box(48,y+24,345,'What it is','A way to get out of a mess, whether the project has launched or not, before you put more money into it.')
     for n,(t,body) in enumerate([('Understand the damage','Start with Lost Opportunity. Follow what’s going wrong into other people’s work, and what it costs.'),
       ('See how people cope','What are they doing to keep things running? When does that stop working, and how much change could they take?'),
       ('Size the fix','Look for a repair that fits the problem and the people. Then picture the work afterward.')],1):y=b.step(95,y+38,n,t,body,298)

@@ -67,8 +67,8 @@
     "solution-map"
   ],
   "scope-check": [
+    "recovery-check",
     "evidence-box",
-    "change-radar",
     "invisible-work"
   ],
   "solution-map": [

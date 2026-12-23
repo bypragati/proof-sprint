@@ -36,7 +36,6 @@ const publicSlugs={
   "process-audit-canvas": "process-audit",
   "process-design-explorer": "condition-map",
   "solution-field-map": "solution-map",
-  "evidence-box-ai-edition": "ai-fit",
   "glossary-on-steroids": "context-glossary"
 };
 const neighbors=JSON.parse(await fs.readFile('neighbors.json','utf8'));

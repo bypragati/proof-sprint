@@ -66,7 +66,7 @@ DATA={
 'notes':['What users actually do that’s clunky, manual, or slower than expected?','Where things break, stall, or block users from completing a task?','Where do handoffs or escalations break down between people, teams or systems?','How users bend the rules, hack the system, or create their own fixes?'],
 'rings':[('Occasional Issues','Issues that pop up sometimes; consider their impact'),('Daily Grinds','Repeated friction that can add up over time'),('Root Causes','Systemic issues: Fix these, and multiple things improve')]
 },
-'solution-field-map':{
+'solution-map':{
 'title':'Solution Field Map','subtitle':'Explore different ways to solve a problem before choosing what to build or change.',
 'left':[('What it helps you do','Explore the type of change and how far it could go. Look beyond the obvious fix across people, process and technology.'),('When to use it','When you have evidence for the problem and want to explore what could solve it. This can include choosing ways to support a change.'),('Example','If sales leads go unanswered, put a rep in charge of unassigned leads, set a 30-minute acceptance rule or configure the CRM to assign leads automatically. Explore small and more ambitious changes.')],
 'steps':[('Set the problem','Write the problem you have evidence for in the Validated Problem Statement field. The aim is to find ways to address that problem, not to justify an agreed solution.'),('Explore the nine spaces','Explore people, process and technology, from a small change (Safe Bet) to a substantial change (Stretch Goal) or a more ambitious vision (North Star). One idea per note; each box can hold multiple notes. Some boxes may be empty.'),('Choose one lens','Choose one lens based on what matters most to the project: feasibility (can we do it?), appetite (are people willing?) or confidence (will it solve the problem?). Use the traffic-light tags for that lens on every idea. Discuss what would need to change for a red idea.')],
@@ -284,7 +284,7 @@ for slug in sys.argv[1:] or DATA:
     c=canvas.Canvas(str(out),pagesize=(W,H),pageCompression=1)
     c.setTitle(d['title']+' Guide and Tool');c.setAuthor('Pragati Sinha')
     draw_guide(c,d)
-    if slug=='solution-field-map':
+    if slug=='solution-map':
         draw_map_canvas(c,d)
         draw_map_example(c,d)
     else:

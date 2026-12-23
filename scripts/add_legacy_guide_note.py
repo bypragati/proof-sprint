@@ -22,7 +22,7 @@ for name,file in [('Inter','Inter_400Regular.ttf'),('InterBold','Inter_700Bold.t
 NOTES = {
     'behavior-lens': 'Use the map to guide the discussion. Let the context shape how far you investigate.',
     'requirements-compass': 'Use the map to challenge your thinking, not to fill every quadrant.',
-    'solution-field-map': 'Use the map to widen your options, not to fill every box.',
+    'solution-map': 'Use the map to widen your options, not to fill every box.',
 }
 for slug, note in NOTES.items():
     path = ROOT / 'tools' / slug / 'canvas.pdf'

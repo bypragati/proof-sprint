@@ -24,25 +24,11 @@ const useNotes={
 };
 const entries=(await fs.readdir(path.join(root,"tools"),{withFileTypes:true})).filter(e=>e.isDirectory()).sort((a,b)=>a.name.localeCompare(b.name));
 // Source folders keep their original names. This maps each one to its public address.
-const publicSlugs={
-  "ai-pilot-canvas": "ai-pilot",
-  "ai-safety-card": "ai-feedback",
-  "10-line-use-case": "ai-use-case",
-  "behind-the-bottleneck": "bottleneck-analysis",
-  "bye-canvas": "handover-notes",
-  "hi-canvas": "joining-notes",
-  "invisible-work-canvas": "invisible-work",
-  "pivot-radar": "change-radar",
-  "process-audit-canvas": "process-audit",
-  "process-design-explorer": "condition-map",
-  "solution-field-map": "solution-map",
-  "glossary-on-steroids": "context-glossary"
-};
 const neighbors=JSON.parse(await fs.readFile('neighbors.json','utf8'));
 const items=[];
 for(const e of entries){
   if(!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(e.name))throw Error("Invalid folder name: "+e.name);
-  const slug=publicSlugs[e.name]||e.name;
+  const slug=e.name;
   const folder=path.join(root,"tools",e.name), dest=path.join(out,"tools",slug);
   const source=(await fs.readFile(path.join(folder,"README.md"),"utf8")).replace(/\r\n/g,"\n");
   const first=source.match(/^# ([^\n]+)\n+\*([^\n]+)\*\s*\n/);

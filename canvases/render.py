@@ -9,19 +9,22 @@ ROOT=HERE.parent
 PAIRS=('proof-bar','mvp-funnel','stakeholder-personas','capability-compass')
 # The fixed revision keeps the original fill-in fields, labels, and diagrams editable as PDF vectors.
 SOURCE='a6b5590e484f54a37916c328195b694fd06395b4'
+# The masters come from a revision that predates the current folder names.
+FORMER={'ai-use-case':'10-line-use-case','ai-pilot':'ai-pilot-canvas','ai-feedback':'ai-safety-card','bottleneck-analysis':'behind-the-bottleneck','handover-notes':'bye-canvas','context-glossary':'glossary-on-steroids','joining-notes':'hi-canvas','invisible-work':'invisible-work-canvas','change-radar':'pivot-radar','process-audit':'process-audit-canvas','condition-map':'process-design-explorer','solution-map':'solution-field-map'}
 def master(slug):
+    slug=FORMER.get(slug,slug)
     if os.getenv('CANVAS_BASE'):
         return fitz.open(Path(os.environ['CANVAS_BASE'])/(slug+'.pdf'))
     data=subprocess.check_output(['git','show',SOURCE+':tools/'+slug+'/canvas.pdf'],cwd=ROOT)
     return fitz.open(stream=data,filetype='pdf')
 def boards(slug):
     if slug=='sprint-mirror':return [('canvas','Blank')]
-    if slug in ['ai-pilot-canvas','scope-check','ai-fit','recovery-check']:return [('canvas','Lean'),('detailed','Detailed')]
-    if slug=='ai-safety-card':return [('canvas','Card')]
-    if slug=='invisible-work-canvas':return [('canvas','Blank · 1 of 2'),('canvas-part-2','Blank · 2 of 2'),('example-1','Worked example · 1 of 2'),('example-2','Worked example · 2 of 2')]
-    if slug=='glossary-on-steroids':return [('canvas','Blank'),('example-1','Worked example · 1 of 2'),('example-2','Worked example · 2 of 2')]
+    if slug in ['ai-pilot','scope-check','ai-fit','recovery-check']:return [('canvas','Lean'),('detailed','Detailed')]
+    if slug=='ai-feedback':return [('canvas','Card')]
+    if slug=='invisible-work':return [('canvas','Blank · 1 of 2'),('canvas-part-2','Blank · 2 of 2'),('example-1','Worked example · 1 of 2'),('example-2','Worked example · 2 of 2')]
+    if slug=='context-glossary':return [('canvas','Blank'),('example-1','Worked example · 1 of 2'),('example-2','Worked example · 2 of 2')]
     if slug=='process-gate':return [('canvas','Blank'),('example-map','Worked example · Map'),('example-rethink','Worked example · Rethink')]
-    return [('canvas','Blank'),('example','Worked example')]+([('reference','Visual reference')] if slug=='behind-the-bottleneck' else [])
+    return [('canvas','Blank'),('example','Worked example')]+([('reference','Visual reference')] if slug=='bottleneck-analysis' else [])
 def intro(b,name,question,kind):
     label=kind.split(' · ')[0] if kind!='Blank' else ''
     b.cap(48,48,'Proof Sprint')
@@ -32,7 +35,7 @@ def intro(b,name,question,kind):
 def sides(b,slug,file,kind,title,question):
     definition,steps,key,close,cases=panels[slug]
     offset=1
-    if slug=='invisible-work-canvas' and file in ('canvas-part-2','example-2'):
+    if slug=='invisible-work' and file in ('canvas-part-2','example-2'):
         offset=4
         definition=('The hidden load','Bring the tasks from part 1 here. Ask who will do them and what will give way.')
         steps=[('List the extra work','For each step, compare who does the work now with who would do it next. Include any new tasks.'),('Estimate the hours','Add up the extra hours per week. Which steps go away? Check who has room for what remains.'),('Weigh the change','Do people have time? Have they agreed to do the work? Would it solve the problem?')]
@@ -47,7 +50,7 @@ def sides(b,slug,file,kind,title,question):
         key=[('How much?','Look for tasks that pile up or serve the same purpose.'),('When and for whom?','A demand may come too soon or apply to too many cases.'),('Who bears the cost?','Does the team pass work to someone else?'),('What changed?','Does the reason for the original rule still hold?')]
         close=('Back to the canvas','Use the middle column to record what you learn. Check for other causes, too.')
     y=intro(b,title,question,kind)
-    y=b.box(48,y+32,345,*definition,slug=='ai-safety-card')
+    y=b.box(48,y+32,345,*definition,slug=='ai-feedback')
     nlines=sum(len(wrap(body,298,17)) for h,body in steps)
     gap=min(57,(b.h-92-y-102-24*nlines)/3)
     assert gap>=12,(slug,kind,gap)
@@ -55,7 +58,7 @@ def sides(b,slug,file,kind,title,question):
         assert length(name,20,'B')<=307,(slug,name)
         y=b.step(95,y+gap,j+offset,name,body,298)
     x=b.w-393
-    heading='What it means' if slug in ('process-design-explorer','process-gate','pivot-radar') or (slug=='invisible-work-canvas' and offset==4) else 'What to look for' if slug in ('behind-the-bottleneck','process-audit-canvas','invisible-work-canvas') else 'Questions to ask'
+    heading='What it means' if slug in ('condition-map','process-gate','change-radar') or (slug=='invisible-work' and offset==4) else 'What to look for' if slug in ('bottleneck-analysis','process-audit','invisible-work') else 'Questions to ask'
     b.reading_key(x,heading)
     y=108
     for n,(name,body) in enumerate(key):
@@ -67,37 +70,37 @@ def sides(b,slug,file,kind,title,question):
     assert end<=b.h-76,(slug,kind,end)
 def central(p,slug,file):
     edit_master(p,slug,file)
-    y={'10-line-use-case':71,'ai-pilot-canvas':83,'ai-safety-card':92,'behind-the-bottleneck':66,'bye-canvas':71,'glossary-on-steroids':71,'hi-canvas':71,'invisible-work-canvas':71,'pivot-radar':71,'process-audit-canvas':115,'process-design-explorer':80,'process-gate':125}[slug]
+    y={'ai-use-case':71,'ai-pilot':83,'ai-feedback':92,'bottleneck-analysis':66,'handover-notes':71,'context-glossary':71,'joining-notes':71,'invisible-work':71,'change-radar':71,'process-audit':115,'condition-map':80,'process-gate':125}[slug]
     if file=='reference':y=73
-    audit=slug=='process-audit-canvas'
+    audit=slug=='process-audit'
     r=fitz.Rect(29,y,1699,1265) if audit else fitz.Rect(21,y,771,581)
     # Remove the old guide headings and footer from the text layer, not just the preview.
     for region in [fitz.Rect(0,0,p.rect.width,y-.1),fitz.Rect(0,r.y1+.3,p.rect.width,p.rect.height)]:
         p.add_redact_annot(region,fill=False)
-    if slug=='behind-the-bottleneck' and file=='example':
+    if slug=='bottleneck-analysis' and file=='example':
         for match in p.search_for('Worked example'):
             if match.y0<90:p.add_redact_annot(match,fill=False)
-    if slug=='invisible-work-canvas' and file in ('canvas-part-2','example-2'):
+    if slug=='invisible-work' and file in ('canvas-part-2','example-2'):
         p.add_redact_annot(fitz.Rect(115,295,377,301),fill=False)
     p.apply_redactions(images=0,graphics=0)
-    if slug=='invisible-work-canvas' and file in ('canvas-part-2','example-2'):
+    if slug=='invisible-work' and file in ('canvas-part-2','example-2'):
         p.insert_text((117,302),'Disappears | Changes hands | Multiplies (includes new work)',fontname='InterText',fontfile=str(HERE/'fonts'/'Inter_400Regular.ttf'),fontsize=9.1,color=(.32,.38,.34))
     return r
 def layout(slug,name,q,outdir):
     standard=(2116,1000)
-    audit=slug=='process-audit-canvas'
+    audit=slug=='process-audit'
     if slug=='requirements-compass':w,h=1736,1000
-    elif slug=='solution-field-map':w,h=1940,1010
+    elif slug=='solution-map':w,h=1940,1010
     elif audit:w,h=2752,1460
     else:w,h=standard
-    doc=None if slug in ('requirements-compass','solution-field-map') else master(slug)
+    doc=None if slug in ('requirements-compass','solution-map') else master(slug)
     pack=fitz.open()
     if doc is not None:assert len(doc)==len(boards(slug))+1
     for idx,(file,kind) in enumerate(boards(slug)):
         with TemporaryDirectory() as temp:
             path=Path(temp)/'board.pdf'
             b=Board(path,w,h,name+' | '+kind)
-            if slug in ['requirements-compass','solution-field-map']:
+            if slug in ['requirements-compass','solution-map']:
                 from spatial import spatial
                 spatial(b,slug,name,q,idx)
             else:
@@ -106,7 +109,7 @@ def layout(slug,name,q,outdir):
                 if file=='reference':b.text(w/2,77,'Six ways process debt builds up',33,'B',ink,'center')
             b.finish(name,kind)
             page=fitz.open(path)
-            if slug not in ['requirements-compass','solution-field-map']:
+            if slug not in ['requirements-compass','solution-map']:
                 p=doc[idx+1];r=central(p,slug,file)
                 top=150 if slug=='process-gate' else (116 if file=='reference' else 44)
                 dest=fitz.Rect(433,top,w-433,h-83)
@@ -114,7 +117,7 @@ def layout(slug,name,q,outdir):
                 dest.y1=dest.y0+r.height*rat
                 page[0].show_pdf_page(dest*fitz.Matrix(.75,.75),doc,idx+1,clip=r)
             pack.insert_pdf(page)
-    if slug=="invisible-work-canvas":pack.subset_fonts()
+    if slug=="invisible-work":pack.subset_fonts()
     pack.set_toc([[1,kind,i+1] for i,(_,kind) in enumerate(boards(slug))])
     pack.set_metadata({'title':name,'author':'Pragati Sinha | Proof Sprint'})
     pack.save(outdir/'canvas.pdf',garbage=4,deflate=True)

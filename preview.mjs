@@ -28,7 +28,7 @@ async function inlineMain(file){
 }
 let css=await fs.readFile(path.join(dist,"style.css"),"utf8");
 css=await replaceAsync(css,/url\("(\.\/fonts\/[^"]+)"\)/g,async(full,uri)=>'url("'+await data(uri,dist)+'")');
-const names=(await fs.readdir(path.join(dist,"tools"),{withFileTypes:true})).filter(d=>d.isDirectory()&&!["10-line-use-case","glossary-on-steroids"].includes(d.name)).map(d=>d.name).sort();
+const names=(await fs.readdir(path.join(dist,"tools"),{withFileTypes:true})).filter(d=>d.isDirectory()).map(d=>d.name).sort();
 const pages=await Promise.all(names.map(async slug=>'<main id="tool-'+slug+'" class="review-page" hidden>'+await inlineMain(path.join(dist,"tools",slug,"index.html"))+'</main>'));
 const home=await inlineMain(path.join(dist,"index.html"));
 const header='<header class="topbar"><a class="brand" href="#top"><span class="brandmark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Proof Sprint</a><nav aria-label="Main navigation"><a href="#tools">Tools</a><a href="#about">About</a></nav></header>';

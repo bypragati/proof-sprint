@@ -1,7 +1,7 @@
 """Generate Behind the Bottleneck PDF and PNG previews.
 Requires ReportLab, PyMuPDF and Inter TTF fonts.
 Set INTER_FONT_DIR to a folder containing Inter_400Regular.ttf and Inter_700Bold.ttf.
-Run from repository root with python tools/behind-the-bottleneck/make_behind_the_bottleneck.py.
+Run from repository root with python tools/bottleneck-analysis/make_behind_the_bottleneck.py.
 """
 from pathlib import Path
 import os

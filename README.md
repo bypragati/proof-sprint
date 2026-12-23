@@ -26,7 +26,7 @@ No content reuse license has been selected. Do not change the repository visibil
 
 ## Tool name history
 
-The tool mechanics and reader questions were retained in the December 21, 2026 naming pass. The source folders keep their original names. Former public addresses are not kept, because the site has not been shared yet. The original generators and historic source versions are retained as part of the design record. The active renderer takes names and questions from the current tool READMEs.
+The tool mechanics and reader questions were retained in the December 21, 2026 naming pass. On December 23, 2026, the source folders were renamed to match, so each folder, page address, and tool name agree. Former public addresses are not kept, because the site has not been shared yet. The original generators and historic source versions are retained as part of the design record. The active renderer takes names and questions from the current tool READMEs.
 
 | Former name | Current name |
 | --- | --- |

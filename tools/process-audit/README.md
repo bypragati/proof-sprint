@@ -25,7 +25,7 @@ Identify who the process serves and what it is meant to achieve. Map five steps 
 - **End-user reality:** What do users see? What do they need? What do we make them do? What do they actually do?
 - **Business impact:** What does this step mean for time to reach the outcome, completion, quality, lasting value, the risk of losing users, or the work of supporting them?
 
-Look across steps as well as down each column. Use data and input from the people who run and use the process. Mark assumptions and gaps in the evidence.
+Look across steps as well as down each column. Use data and input from the people who run and use the process. Mark assumptions and gaps in the evidence. Leave boxes blank when they don't apply.
 
 ### 3. Keep, cut, or fix
 

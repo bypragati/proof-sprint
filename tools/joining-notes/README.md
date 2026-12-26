@@ -25,7 +25,7 @@ Taking over from someone? [Handover Notes](../handover-notes/index.html) show th
 
 ## Worth remembering
 
-Understanding how things work is not the same as agreeing that they should work that way. An unwritten rule may solve a real problem or hide one. Learn why it exists before deciding what to change.
+An unwritten rule may solve a real problem or hide one. Learn why it exists before deciding what to change.
 
 ## The tool
 

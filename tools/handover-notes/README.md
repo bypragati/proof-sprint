@@ -15,11 +15,11 @@ For example, a departing onboarding lead explains why billing checks special con
 
 ## How to use it
 
-**Capture the work.** List your responsibilities, active work, and open commitments. Confirm new owners and link to the current records.
+**Capture the work.** List your responsibilities, active work, and open commitments. Get a name for each one, because work without an owner tends to stop when you do. Link to the current records.
 
 **Share the history.** Explain why key decisions were made, who knows the work, which routines help, and the workarounds people rely on. Say which routines you'd protect, and what you'd change if you had the authority.
 
-**Review it together.** Share what you wish you had known and what knowledge is hardest to replace. Walk through the notes with someone who will use them before leaving. If no successor is named, agree with your manager who will look after the handover.
+**Review it together.** Share what you wish you had known and what knowledge is hardest to replace. Before you leave, walk through the notes with someone who will use them. If no successor is named, agree with your manager who will look after the handover.
 
 [Joining Notes](../joining-notes/index.html) show the same handoff from the new team member’s side.
 

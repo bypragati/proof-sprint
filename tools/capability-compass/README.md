@@ -31,6 +31,8 @@ What backs it decides the ring, not who said it.
 
 Now read the map. If something is toward the North Star and in the center, build it. If it's toward but in the outer rings, prove it first. If it's away, set it aside. It may still be a good idea. It just won't get you there.
 
+The North Star is where you're headed. What you build is the first step toward it.
+
 Write constraints beside the map, and ask the same question: how do we know? A deadline everyone repeats may turn out to be one person's guess.
 
 In the worked example, the company records show that 40% of customers are asked for the same documents twice. Sending documents once is toward the North Star and in the center, so that's where they start. The new CRM is set aside for now.

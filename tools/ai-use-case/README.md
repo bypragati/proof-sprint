@@ -21,13 +21,13 @@ The AI Use Case puts the current and proposed workflows side by side, along with
 
 **Define the benefit.** Name the information AI would need, the benefit you expect, and one or two measures of success. Mark guesses as guesses.
 
-Try reading the brief to two people: someone who knows the business and someone who would help build the solution. Can the first picture the scenario? Does the second know what to investigate next?
+Try reading it aloud to two people: someone who knows the business and someone who would help build the solution. Can the first picture the scenario? Does the second know what to investigate next?
 
 Keep each answer short.
 
 ## Worth remembering
 
-A brief gives you an idea to test. You still need to check whether the problem is worth solving, whether AI is the right fit, and whether it works.
+A use case gives you an idea to test. You still need to check whether the problem is worth solving, whether AI is the right fix ([AI Fit](../ai-fit/index.html)), and whether it works ([AI Pilot](../ai-pilot/index.html)).
 
 ## The tool
 

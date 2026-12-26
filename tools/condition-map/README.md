@@ -30,7 +30,7 @@ Draw lines between conditions to show how they depend on each other. If the same
 
 ### Rethink the conditions
 
-Use the prompts on the right to rethink the conditions you have uncovered.
+Use the six prompts on the canvas to rethink the conditions you have uncovered.
 
 - Could we meet this condition once instead of repeatedly?
 - Could we use something we already have?

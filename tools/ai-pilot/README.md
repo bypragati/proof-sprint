@@ -35,7 +35,7 @@ Before expanding, test the cases the pilot avoided and check whether people can 
 
 Agree on what would be good enough for each decision before you start.
 
-The learning loop at the bottom of the canvas brings you back to the assumptions you started with. What has the evidence taught you? Does it make sense to continue, change direction, or stop?
+The learning loop at the bottom of the canvas brings you back to the assumptions you started with. What has the evidence taught you? Does it make sense to continue, change direction, stop, or explore another path?
 
 The detailed version has 43 questions for deeper exploration or to keep as a desk reference.
 

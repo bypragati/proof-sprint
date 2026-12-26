@@ -38,7 +38,7 @@ The lean board has one key question in each box and space to write. The detailed
 
 **Decide what's next.** Read the whole board. If it's dense with AI ideas and carries less weight in behavior and the problem, that can be a solution in search of a problem.
 
-Your next move could be to proceed, pause, reframe, or say not yet. The worked example in the Evidence Box shows one of these decisions: a support team that pauses a chatbot and tries three smaller fixes first.
+Your next move could be to proceed, pause, reframe, or say not yet. The worked example in the [Evidence Box](../evidence-box/index.html) shows one of these decisions: a support team that pauses a chatbot and tries three smaller fixes first.
 
 ## Worth remembering
 

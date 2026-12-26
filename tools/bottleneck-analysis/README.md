@@ -23,7 +23,7 @@ Invite people who carry out the work, set its rules, or rely on its outcome.
 
 ### Trace what feeds it
 
-In the first column, list what must happen to reach or pass the bottleneck, in the order it happens. Include relevant tasks, checks, approvals, decisions, information, and waits.
+In the first column, list what must happen to reach or pass the bottleneck, in the order it happens. Include everything the work has to get through, even the waiting.
 
 In the middle column, explore whether and how each item contributes to the bottleneck. Use the two groups of prompts below the table on the canvas.
 

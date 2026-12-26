@@ -26,9 +26,9 @@ The Change Radar plots a proposed change against six kinds of strain, from workf
 
 Score each area from 0 (little or no stretch) to 5 (major stretch). Discuss what is driving each score.
 
-**Plot the shape.** Mark each score on its axis, from 0 at the center to 5 at the edge. Join the six points. A small shape suggests little stretch. A spike points to one area that needs attention. A wide shape suggests demands across many areas.
+**Plot the shape.** Mark each score on its axis, from 0 at the center to 5 at the edge. Join the six points. A small shape suggests little stretch. A spike points to one area that needs attention. A wide shape means the team gets hit from several sides at once.
 
-In the worked example, managers worry that Option A, a checklist, adds admin, but support Option B, connecting systems to avoid entering the same information twice. The two system changes still demand technical help and time from other teams. Use the shape to discuss what the team would need to take on each change.
+In the worked example, managers worry that Option A, a checklist, adds admin, but support Option B, connecting systems to avoid entering the same information twice. Option C goes further, with self-service onboarding and automated approvals. Both B and C demand technical help and time from other teams. Use the shape to discuss what the team would need to take on each change.
 
 ## Worth remembering
 

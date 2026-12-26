@@ -30,7 +30,7 @@ The quadrant tells you what kind of input it is. The ring tells you how much evi
 
 **Choose a focus.** Tag a problem as your North Star when you have good evidence for it and solving it would move you closer to the outcome you care about. If you solved it, which other requests might fall away?
 
-In our lead scoring example, you might investigate whether leads that wait longer for a response are more likely to go cold. If the evidence supports this, improving response times may be a better focus for the project than rebuilding the scoring model.
+In the worked example, the data links waits of two hours or more to lower conversion. That makes slow responses a better-supported focus than rebuilding the scoring model. The next question is why the leads are waiting.
 
 Use what you have learned to decide which problems the project should focus on, which need further investigation, and which can be set aside for now.
 

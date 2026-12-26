@@ -9,7 +9,7 @@ Context: Before committing to a proposed change
 
 A coffee shop is losing regular customers. The owner plans to launch a loyalty app to win them back. What the plan doesn't account for is the time staff will spend explaining the app, fixing lost points, and handling complaints.
 
-Invisible Work compares work before and after a proposed change, then follows the added tasks, their owners, and the hours they will take. It makes visible the work of monitoring, fixing, coordinating, and explaining that a project plan can miss.
+Invisible Work compares work before and after a proposed change, then follows the added tasks, their owners, and the hours they will take. The plan may not say who fixes the lost points. This is where you write it down.
 
 ## How to use it
 

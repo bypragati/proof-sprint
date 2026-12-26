@@ -11,9 +11,11 @@ Most prioritization tools ask too much of us, too soon. They want us to rank ide
 
 The Proof Bar starts with one line. You place each idea along it, from pure assumption on the left to proof from several sources on the right. You're not asking how excited you are about an idea. You're asking how much proof you have that it's worth doing.
 
-Two more cues sit on top of that. Ideas above the bar are opportunities, and ideas below it are threats. A colored dot marks the ones with a deadline attached.
+Two more cues sit on top of that. Ideas above the bar are opportunities, and ideas below it are threats. A colored dot marks the ones that feel urgent.
 
 Keeping these apart is the point. An idea can be urgent and unproven at the same time, and most lists hide that.
+
+Use it when you have many ideas to sort. To test one proposed change in depth, use the [Evidence Box](../evidence-box/index.html).
 
 ## How to use it
 
@@ -42,7 +44,7 @@ You can keep the board and return to it each quarter. If something has been urge
 
 **Proof before priority. That's the bar.**
 
-This tool isn't about proving you're right. It's about admitting what you don't know, and making smarter decisions because of it.
+Admit what you don't know before you rank anything.
 
 ## The tool
 

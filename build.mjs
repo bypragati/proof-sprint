@@ -103,7 +103,7 @@ for(const t of items){
   const count=boards.length;
   const pdfName=esc(t.title)+".pdf";
   const pngName=board=>esc(t.title+" - "+board.label+".png");
-  const download='<div class="download-row"><a class="download" href="'+encodeURIComponent(t.downloadName)+'" download="'+pdfName+'">Download full PDF</a><a class="download png" href="canvas.png" download="'+pngName(boards[0])+'">Download PNG</a></div>'+
+  const download='<div class="download-row"><a class="download" href="'+encodeURIComponent(t.downloadName)+'" download="'+pdfName+'">Download full PDF</a><a class="download png" href="canvas.png" download="'+pngName(boards[0])+'">Download PNG'+(t.extraCanvas.length?', part 1':'')+'</a>'+t.extraCanvas.map((e,i)=>'<a class="download png" href="'+esc(e.file)+'" download="'+pngName(boards[i+1])+'">Download PNG, part '+(i+2)+'</a>').join('')+'</div>'+
     '<p class="pack-note">PDF · '+count+(count===1?' page':' pages')+' · Non-fillable'+(t.slug==="process-audit"?' · Large format':'')+'<span>PNG · For online whiteboards</span></p>';
   const hasSymbol=t.icon==="icon.svg";
   const head='<header class="toolhead'+(hasSymbol?' has-symbol':'')+'"><a class="back" href="../../index.html#tools">← All tools</a><div class="tool-title-copy"><h1>'+esc(t.title)+'</h1><p>'+esc(t.subtitle)+'</p></div>'+(hasSymbol?'<div class="tool-symbol"><img src="'+t.icon+'" alt=""></div>':'')+'<div class="scope-meta">By Pragati Sinha</div><p class="make-own"><strong>Make it your own.</strong> '+esc(useNotes[t.slug]||defaultUseNote)+'</p></header>';

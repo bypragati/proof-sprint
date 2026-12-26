@@ -36,7 +36,7 @@ You don't need a workshop for this. It takes a few minutes before you send the m
 
 ## Worth remembering
 
-A person's importance here isn't about seniority. It's about what they can help you understand.
+The most useful person may have no say in the decision.
 
 ## The tool
 

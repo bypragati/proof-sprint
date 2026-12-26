@@ -26,7 +26,7 @@ New sales leads are waiting too long for a response. The Behavior Lens brings to
 - **Misalignment:** Gaps at the edges of a process, where work passes between people, teams, or systems. These often surface during handoffs or escalations.
 - **Workarounds:** Ways people get by outside the official process, such as side spreadsheets, direct messages, or skipped steps.
 
-Place each issue closer to the center as its impact grows. A small nuisance goes near the edge. An issue that delays work or creates costly rework belongs in the middle. Put issues that jeopardize the outcome or cause serious harm near the center.
+Place each issue closer to the center as its impact grows. A small nuisance is Minor and goes in the outer ring. An issue that delays work or creates costly rework is Significant and goes in the middle ring. Critical, at the center, is for issues that jeopardize the outcome or cause serious harm.
 
 Weigh both what one occurrence costs and what it adds up to over time. A rare error can be serious, and a few minutes lost on every lead can cost a team hours. If you disagree about where a note goes, ask what each person has seen.
 

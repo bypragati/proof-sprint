@@ -32,7 +32,7 @@ example=[
   ['The bot needs about 25 hours of maintenance a week, mostly from Sarah. That isn’t optional.','A fully autonomous bot was rejected. Trust lost to bot errors is harder to recover from than a slow reply.','Hiring was declined.','Routing needs 2 to 3 days from IT.'],
   ['Leading: Tier 1 in under 2 hours. Complex tickets in under 4. Friday backlog cleared by Monday 9 am.','Outcome: satisfaction back to 4.0 or higher.','Guardrail: Sarah’s queue. More than 30% longer than her teammates’ is a red flag.']]]
 summary=[('Root cause','Based on evidence, not the original proposal','Workflow design, not ticket volume: a first in, first out queue, no weekend coverage, and Sarah as a single point of failure. The bot was treating a symptom.'),
- ('What shifted','What the evidence confirmed, challenged, or reframed','The routing they need is already in Zendesk. The vendor’s “100 hours saved” is 75 once maintenance is counted. Three small changes could match it.'),
+ ('What shifted','What the evidence confirmed, challenged, or reframed','The routing they need is already in Zendesk. Three small changes could match the bot without its 25 hours of maintenance a week.'),
  ('Still unresolved','What needs answering before committing','Can Sarah keep up the videos on top of her queue? Will IT prioritize the routing? Will this hold if users grow 40%?'),
  ('Next move','','Pause on the bot. Proceed with the three low-cost fixes. Revisit it if satisfaction isn’t above 4.0 within 90 days.')]
 def draw(b,i,title,question):

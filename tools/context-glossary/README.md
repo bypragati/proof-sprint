@@ -34,8 +34,6 @@ Keep the glossary somewhere others can correct it as the business changes. If yo
 
 ## Worth remembering
 
-A definition tells you what a word means. It doesn't tell you how the business works.
-
 A reporting guide defines an active customer. A billing policy explains who counts during a grace period. A process map shows what happens when it ends. You may need all three to answer one question.
 
 ## The tool

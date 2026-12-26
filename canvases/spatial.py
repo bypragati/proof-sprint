@@ -80,7 +80,7 @@ def field(b,title,q,i):
         b.box(side,y,345,'Reading the colors','The tags show each idea through one lens. Use them to decide what to explore next.')
     else:
         y=b.box(48,y+35,345,'Lead response','The team needs someone to pick up every lead. What could change, from a daily assignment to live routing?')
-        for n,(title,body) in enumerate([('People','Try one queue owner with a backup, rotate the role, or hire a team.'),('Process','Check twice a day or agree how quickly someone must accept a lead.'),('Technology','Compare a simple alert with assigning leads or routing them in real time.')],1):
+        for n,(title,body) in enumerate([('Explore by row','People could own the queue, a rule could set a time limit, or the CRM could assign leads.'),('Vary the ambition','Name an owner now, rotate the role next, or hire a whole team.'),('Choose one lens','The team asked what it could do now, so every idea is tagged for feasibility.')],1):
             y=b.step(95,y+41,n,title,body,294)
         b.para(48,y+32,'Some cells hold several ideas. Others are intentionally empty.',344,17,24,'I',muted)
         data=[(0,0,0,'Name one rep to own the inbound queue each day.'),(0,0,0,'Name a backup rep for absences.'),(0,1,1,'Rotate an on-call sales rep for live leads.'),(0,2,2,'Hire a dedicated inbound response team.'),(1,0,0,'Check unassigned leads at 10 am and 2 pm.'),(1,1,0,'Require leads to be accepted or reassigned within 30 minutes.'),(2,0,1,'Add a CRM alert for leads unclaimed after 10 minutes.'),(2,1,1,'Auto-assign leads to available sales reps.'),(2,2,2,'Route leads using real-time availability and urgency.')]
@@ -92,7 +92,7 @@ def field(b,title,q,i):
             assert b.para(xx+13,yy+31,txt,w-46,15.6,20)<yy+height
         b.text(side,104,'Chosen lens',20,'B');b.text(side,139,'Feasibility',25,'B',dark)
         y=b.para(side,191,'The team can test new roles and rules now. CRM changes need review. There is no budget for new staff or complex routing.',344,17,25)+52
-        for (fill,fg,tag),desc in zip(colors,['Can do now','Needs more investigation','Blocked or unrealistic now']):
+        for (fill,fg,tag),desc in zip(colors,['Can do now','Might work, needs digging','Blocked or unrealistic']):
             b.rect(side,y,22,22,fill,5);b.text(side+36,y+2,tag,18,'B',fg);b.text(side+36,y+31,desc,17);y+=83
         y=b.box(side,y+12,345,'Discuss','Can we test clear ownership first? What would it take to make the red ideas possible?',True)
         b.para(side,y+42,'The colors reflect feasibility only. They do not tell us which idea will work best.',344,17,24,'I',muted)

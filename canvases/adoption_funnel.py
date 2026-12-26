@@ -5,7 +5,7 @@ stages=[('Aware','They know it exists.'),('Trained','They were shown how.'),('Tr
 drops=[('Heard about it, never shown how','Do they know why it exists and what it replaces?'),
  ('Shown how, never opened it','Is there a point in the work where they need it?'),
  ('Tried it, then drifted back','What do they do when it doesn’t do what they need?'),
- ('Used it, then stopped','If it disappeared tomorrow, what would they do instead?')]
+ ('Used it, then stopped','What were they using it for, and what do they use now?')]
 count=[120,108,96,36,24]
 source=['Launch email and team meetings','Attendance list','First logins','Usage report, month 3, without the rush before the Monday review','Same report, month 12']
 found=['Most were new hires who joined after the launch session.','Mostly people whose projects were about to end.','Many went back to their own handoff spreadsheets.','Not clear yet. It only came up at license renewal.']

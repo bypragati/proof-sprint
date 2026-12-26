@@ -130,3 +130,5 @@ dialog .preview-note{font-size:13px;margin-top:20px}
   .toolhead.has-symbol .back{align-self:center;margin-bottom:8px}
   .tool-symbol{width:68px;height:48px;margin-bottom:8px}
 }
+/* Let a third download button wrap cleanly on phones */
+.download-row{margin-bottom:0}.download-row .download{margin:0 10px 10px 0}

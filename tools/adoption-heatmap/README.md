@@ -7,7 +7,7 @@ Context: When a tool is live but people aren't using it
 
 ## What is it?
 
-The new project tracker has been live for a year. Everyone was trained. Updates appear just before the Monday review, and the real work still happens in spreadsheets. Someone suggests more training.
+The new project tracker has been live for a year. Almost everyone was trained. Updates appear just before the Monday review, and the real work still happens in spreadsheets. Someone suggests more training.
 
 Maybe that's the answer. But training only helps if people don't know how to use the tool. It won't help if the tool doesn't fit their work, or if nobody can say what it was meant to replace.
 
@@ -34,7 +34,7 @@ You look at each gap in three ways: what the data shows, where people resist, an
 
 You don't need to fill all fifteen boxes. You'll usually find enough evidence to point to one or two gaps.
 
-**Find the pattern.** Look for the dark rows, but don't stop there. Gaps stack. When a tool was never pointed at the right problem, people work around it, and that shows up as a Process Gap or a Behavior Gap. Which gap could be causing the others?
+**Find the pattern.** Look for the rows with the fullest circles, but don't stop there. Gaps stack. When a tool was never pointed at the right problem, people work around it, and that shows up as a Process Gap or a Behavior Gap. Which gap could be causing the others?
 
 In the worked example, the Process Gap has the strongest evidence. Teams skip the handoff steps and keep their own spreadsheets. But the tracker was bought so leaders could see status, and teams needed help with handoffs. The Intent Gap probably came first. Very little points to training.
 

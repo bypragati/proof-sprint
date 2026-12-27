@@ -7,13 +7,15 @@ Context: Before committing time and budget to a proposed change
 
 ## What is it?
 
+The Evidence Box is for when you're time-strapped, on the back foot, or at risk of a knee-jerk solution. It keeps what you learn about the problem, how people actually work, and the proposed fixes on one page.
+
 Customers wait four to six hours for a reply from support. Leadership has seen a demo of an AI chatbot, and the vendor says it will cut tickets by 70%. There's already money for a pilot.
 
 It might be the right call. What do we have to go on besides the demo?
 
 Everybody talks about the solution. Nobody talks about the problem. I've given up fighting that. So write the solution down, but treat it as a hypothesis until the evidence backs it up.
 
-The Evidence Box is for when you're time-strapped, on the back foot, or at risk of a knee-jerk solution. It keeps what you learn about the problem, how people actually work, and the proposed fixes on one page. I think of it as the board detectives use in dramas like SVU, with every lead in one place so you can see what connects. You don't just follow one lead. You follow three:
+I think of it as the board detectives use in dramas like SVU, with every lead in one place so you can see what connects. You don't just follow one lead. You follow three:
 
 - **Problem Evidence:** What people believe is happening.
 - **User Behavior:** What users and teams actually do.

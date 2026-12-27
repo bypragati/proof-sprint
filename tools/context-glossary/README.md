@@ -30,7 +30,7 @@ Each row captures a term, what it means in your business, the rules that apply, 
 - **Sources:** Link to the exact documents or sections that support the rules.
 - **Still to clarify:** Capture gaps, conflicting rules, and questions that remain open.
 
-Keep the glossary somewhere others can correct it as the business changes. If your team uses AI, share approved entries and sources through the tools your business allows.
+Use the copyable glossary headers above to start a shared spreadsheet. Keep the glossary somewhere others can correct it as the business changes. If your team uses AI, share approved entries and sources through the tools your business allows.
 
 ## Worth remembering
 

@@ -1,0 +1,30 @@
+AI Feedback
+
+Use approved reporting procedures. Do not include sensitive information.
+Serious safety, privacy, or legal concern? Escalate immediately through your designated channel.
+
+WHAT HAPPENED?
+
+Context: What were you trying to do? What was at stake?
+
+Observed behavior: What did the AI do or say?
+
+Expected behavior: What should have happened instead? If unsure, what made you pause?
+
+MAKING SENSE OF IT
+
+Frequency: How often have you noticed this? Is it getting worse? (First time, occasionally, frequently, or not sure.)
+
+Consequence: What happened, or could have happened? (Annoying, concerning, dangerous, or not sure.)
+
+Reach: Who was affected, or could be? (Just me, one other person, multiple people, or not sure.)
+
+OPTIONAL: WHAT ELSE DID YOU NOTICE?
+
+Effort: How much extra time or work did this create? Did you resolve it?
+
+Response: Did you verify, correct, retry, override, or stop using the AI?
+
+Experience: How did the interaction affect your confidence or judgment?
+
+Quick tag: Wrong info, harmful behavior, privacy, missing capability, other, or not sure.

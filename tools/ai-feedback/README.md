@@ -23,7 +23,7 @@ Describe what you were trying to do, what you expected, and what happened. If yo
 
 You don't need to know how AI works or diagnose the problem. You don't even need to be certain it was wrong.
 
-Share the card through your workplace's approved reporting channel, leaving out sensitive information. If you're unsure where to send it, ask the team responsible for the AI tool. For a serious safety, privacy, or legal concern, use your designated escalation channel immediately.
+Use the copyable report template above if you need to put the prompts in an email or support ticket. Share the report through your workplace's approved reporting channel, leaving out sensitive information. If you're unsure where to send it, ask the team responsible for the AI tool. For a serious safety, privacy, or legal concern, use your designated escalation channel immediately.
 
 ## Worth remembering
 

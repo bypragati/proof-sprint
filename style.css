@@ -132,3 +132,17 @@ dialog .preview-note{font-size:13px;margin-top:20px}
 }
 /* Let a third download button wrap cleanly on phones */
 .download-row{margin-bottom:0}.download-row .download{margin:0 10px 10px 0}
+
+ 
+/* Optional copyable versions for the two text-based tools. */
+.copyable{max-width:940px;margin:0 auto 18px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:10px 0}
+.copyable summary{font-weight:700;color:#405f4a;font-size:15px;cursor:pointer;min-height:44px;display:flex;align-items:center}
+.copyable summary::before{content:"▸";margin-right:8px}.copyable[open] summary::before{content:"▾"}
+.copyable p{margin:8px 0 12px;color:var(--muted);font-size:14px}
+.template-text{display:block;box-sizing:border-box;width:100%;min-height:72px;resize:vertical;background:var(--soft);color:var(--ink);border:1px solid var(--line);padding:12px;font:inherit;font-size:15px;line-height:1.55;white-space:pre-wrap;overflow-wrap:anywhere}
+.copy-actions{display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin-top:12px;font-size:14px;color:#405f4a}
+.copy-actions .copy-button{cursor:pointer;background:#4e6656;color:white;font:inherit;font-weight:700;min-height:44px}
+.copy-actions .copy-button:hover{background:#35483b}
+.copy-actions .copy-button:focus-visible,.copyable summary:focus-visible,.template-text:focus-visible{outline:3px solid var(--terracotta);outline-offset:3px}
+.copyable .copy-status{margin:0;min-height:0}.copyable .copy-status:not(:empty){margin-top:8px}
+@media(max-width:620px){.filter{min-height:44px}.pack-preview summary{min-height:44px;display:flex;align-items:center;gap:8px}.pack-preview summary::before{content:"▸"}.pack-preview details[open] summary::before{content:"▾"}.pack-preview details{padding-block:5px}.board-links a{min-height:44px;display:inline-flex;align-items:center}.download{min-height:44px}.template-text{font-size:16px}}

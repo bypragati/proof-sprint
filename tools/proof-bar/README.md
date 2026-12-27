@@ -1,6 +1,6 @@
 # Proof Bar
 
-*Do we have enough proof this is worth doing at all?*
+*Which ideas have enough evidence to prioritize?*
 
 Categories: Evaluate | Plan
 Context: Before prioritizing a roadmap or backlog

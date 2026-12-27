@@ -45,7 +45,7 @@ Connect ideas to the conditions they relate to. Some conditions may apply only i
 
 ## Worth remembering
 
-**What must be true is not the same as how we make it true.**
+What must be true is not the same as how we make it true. If a refund requires us to identify the original purchase, asking for a receipt is just one way of meeting that condition. The order history may already give us what we need.
 
 We often introduce new processes, systems, or automation without retiring the work they were meant to replace. Old reports, spreadsheets, approvals, and checks can live on alongside their replacements. That is one form of process debt: the burden created when we keep adding to a process without rethinking it as a whole. Designing new work is also a chance to remove old work.
 

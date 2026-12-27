@@ -41,7 +41,7 @@ In the worked example, asking for a billing contact before quote review can send
 
 ## Worth remembering
 
-**The point where work gets held up may not be where the cause lies.**
+The point where work gets held up may not be where the cause lies.
 
 Process debt is one possible cause, not the only one. A long list of tasks is not proof that they cause the bottleneck. Cutting a task that doesn’t feed the hold-up won’t shorten the wait, though it may still be worth cutting.
 

@@ -9,34 +9,38 @@ Context: At the start of a project, or when you keep hearing the same view
 
 Expense claims are taking three weeks to get paid. The first meeting about it has four finance managers in the room. They can explain the policy in detail. Not one of them has submitted a claim this year.
 
-It's an easy mistake to make. We tend to start with the org chart, or with who has the most power and interest. That tells you who to keep informed. It doesn't tell you who can help you understand the problem.
+Traditional stakeholder analysis helps us understand who has influence and interest in a project. But influence and knowledge are two different things. The person who can best explain a problem may have very little say in how it is solved. The person making the final decision may know very little about where the problem actually occurs.
 
-Stakeholder Personas gives you six kinds of insight to look for:
+Stakeholder Personas looks at six perspectives:
 
-- **User:** Lived experience. How work actually happens, including friction and workarounds.
-- **Expert:** Domain knowledge. The business rules and the exceptions.
-- **Connector:** Relationships and dependencies. Who else is involved or affected, and who should be part of the conversation?
-- **Builder:** Feasibility and implementation. What it would take to make it work.
-- **Decider:** Priorities and trade-offs. What matters most when you have to choose.
-- **Steward:** Long-term ownership and integrity. Who will keep the rules, process, or solution working as intended after the change.
+- **User:** Knows how the work actually happens, where it gets difficult, and how people work around problems. They may not know why certain rules or practices exist.
+- **Expert:** Knows the rules of the game as it is played today. They can explain business rules, why they exist, and when exceptions apply.
+- **Connector:** Knows how different teams, processes, and people depend on each other. Often the person we discover too late.
+- **Builder:** Understands what can be built, what it would take, and which alternatives are technically feasible. They can also recommend a solution.
+- **Decider:** Understands the wider business priorities and makes decisions about competing needs and trade-offs.
+- **Steward:** Keeps the solution working after it is delivered, as business rules, people, and technology change.
 
-They aren't job titles. One person can be two of them, and the same person might be a User on one project and an Expert on the next.
+These aren't job titles. One person can bring several of these perspectives, and the same person may bring different insights to different projects.
 
 ## How to use it
 
-**Start with a question.** Write down what you need to understand. "Why do claims take three weeks?" will lead you to different people than "What should the new policy say?"
+**Start with a question.** What do you need to understand? Finding out why expense claims take three weeks is a different conversation from deciding what the new expense policy should be.
 
-**Find who can help.** Put a name beside each kind of insight you need, and note what you want from them. Each box has a question you could open with. If you don't know who can explain a handoff, exception, or dependency, ask your Connector who else is involved.
+**Find who can help.** Put a name beside each perspective you need and note what you hope to learn from them. Start with the people experiencing the problem, but don't stop there.
 
-**Notice who's missing.** A box can be empty because you don't need it, or because nobody thought of it. Ask what you wouldn't hear as a result. If everyone you've named is a Decider, you'll learn what matters to the business and very little about how the work gets done.
+In the worked example, Dana, a field engineer, can show where the receipt upload fails. Luis, in payroll, can explain why certain claims require a second approval. Mei, the regional coordinator, knows that contractors follow a different process. Each reveals something the others might not know.
 
-In the worked example, a field engineer with no say in the policy describes a receipt upload that times out. That gives the team a possible cause of the delay to investigate. The Steward box says “Nobody yet,” because the policy's last owner left in the spring. Without someone keeping the rules current, old or conflicting rules can remain in use. That could explain why nobody can say which rules still apply.
+The finance director can help explain why some controls matter more than speed, or what trade-offs the business is willing to make. The systems team can recommend ways to address the problem. But someone still needs to own and maintain the resulting solution.
 
-You don't need a workshop for this. Use it when you're deciding whom to invite or who to speak with next.
+**Notice who's missing.** Consider what you might misunderstand if a particular perspective is absent. In the worked example, nobody owns the expense policy anymore. Changing it without addressing that gap could leave the new policy out of date again.
+
+You don't need a workshop for this, or six different people in every conversation. Use it when deciding who could help you answer your next question.
 
 ## Worth remembering
 
-The most useful person may have no say in the decision.
+The person who experiences a problem, the person who understands why it exists, and the person who decides how to solve it may be three different people. A user can show you where work breaks down, while an expert explains why a check exists and a connector reveals another team affected by it.
+
+When choosing whom to speak with, consider what they can help you understand, not just their position in the organization.
 
 ## The tool
 

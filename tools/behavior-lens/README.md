@@ -13,7 +13,7 @@ Mapping a process turns up problems, but fitting the steps together takes most o
 
 The Behavior Lens flips that around. Instead of mapping the flow of work and noting the problems, you map the problems themselves.
 
-New sales leads are waiting too long for a response. The Behavior Lens brings together what people actually do around that problem and sorts the observations by type and impact. The patterns can point to causes that a process map might miss.
+New sales leads are waiting too long for a response. The Behavior Lens brings together what people actually do around that problem and sorts the observations by type and impact. Seeing the assignment delays alongside manual checks and personal tracking lists helps you investigate whether unclear ownership is behind several of the problems.
 
 ## How to use it
 
@@ -28,7 +28,7 @@ New sales leads are waiting too long for a response. The Behavior Lens brings to
 
 Place each issue closer to the center as its impact grows. A small nuisance is Minor and goes in the outer ring. An issue that delays work or creates costly rework is Significant and goes in the middle ring. Critical, at the center, is for issues that jeopardize the outcome or cause serious harm.
 
-Weigh both what one occurrence costs and what it adds up to over time. A rare error can be serious, and a few minutes lost on every lead can cost a team hours. If you disagree about where a note goes, ask what each person has seen.
+Weigh both what one occurrence costs and what it adds up to over time. A rare error can be serious, and a few minutes lost on every lead can cost a team hours. If you disagree about which ring an issue belongs in, ask how often each person has seen it and what happened as a result.
 
 **Look for patterns.** In the example, reps check for leads by hand and keep their own lists. Could unclear ownership at the handoff explain both? Check that idea with the people doing the work.
 

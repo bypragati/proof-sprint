@@ -25,15 +25,15 @@ Identify who the process serves and what it is meant to achieve. Map five steps 
 - **End-user reality:** What do users see? What do they need? What do we make them do? What do they actually do?
 - **Business impact:** What does this step mean for time to reach the outcome, completion, quality, lasting value, the risk of losing users, or the work of supporting them?
 
-Look across steps as well as down each column. Use data and input from the people who run and use the process. Mark assumptions and gaps in the evidence. Leave boxes blank when they don't apply.
+Read down a column to see what a step requires, what users experience, and what that step costs or enables. Read across the steps to spot repeated checks or information requests, and see how one team's decisions affect later work. Use data and input from the people who run and use the process. Mark assumptions and gaps in the evidence. Leave boxes blank when they don't apply.
 
 ### 3. Keep, cut, or fix
 
-Keep what serves the need well. Cut what isn't needed. Fix how or when the other demands are met. Consider exceptions. Separate real risks from assumptions and ask what users would gain.
+Keep steps that help achieve the intended outcome or provide necessary protection. Cut demands that no longer serve a purpose. Fix how or when necessary demands are met. Consider whether a check is needed for every case or only for certain exceptions, and test what would actually go wrong if you removed it.
 
 In the worked example, the customer sends the same logs to two teams. Passing the logs between teams could save time and effort without losing the review.
 
-Look for process debt. This is the burden that builds up when we keep adding to a process without rethinking it as a whole. A rule meant for one case may now apply to everyone. A task may have outlived its purpose.
+Look for process debt. This is the burden that builds up when we keep adding to a process without rethinking it as a whole. A rule meant for one case may now apply to everyone. A task introduced to work around an old system problem may still be required even after that problem has been fixed.
 
 ## Worth remembering
 

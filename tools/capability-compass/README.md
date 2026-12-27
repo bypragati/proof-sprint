@@ -21,21 +21,21 @@ It helps to talk about capabilities. A capability is what people need to be able
 
 **Find the North Star.** Look for the one capability that, delivered alone, would make the most other asks go away. Only one. If there's no clear winner yet, keep talking.
 
-**Place the rest.** For each capability that's left, ask whether it moves you toward the North Star or away from it. Toward goes in the top half and away goes in the bottom half. Then ask how you know. The closer to the center, the better you know it's true:
+**Place the rest.** For each capability that's left, ask whether it moves you toward the North Star or away from it. Toward goes in the top half and away goes in the bottom half. Then ask what evidence backs your judgment about how that capability relates to the North Star. The stronger the evidence for its placement, the closer it belongs to the center:
 
 - **We've seen it:** Data, observation, or a test.
 - **We've been told:** Several people, same story.
 - **We think so:** One voice, a belief, or a guess.
 
-What backs it decides the ring, not who said it.
+The evidence for the placement decides the ring, not the seniority of the person who suggested it.
 
-Now read the map. If something is toward the North Star and in the center, build it. If it's toward but in the outer rings, prove it first. If it's away, set it aside. It may still be a good idea. It just won't get you there.
+Now read the map. A capability toward the North Star and in the center is a strong candidate to pursue, because you have evidence it helps achieve the outcome. If it's toward but in the outer rings, validate the connection before committing. If it's away, set it aside for this goal. It may still be worth pursuing for a different reason.
 
 The North Star is where you're headed. What you build is the first step toward it.
 
 Write constraints beside the map, and ask the same question: how do we know? A deadline everyone repeats may turn out to be one person's guess.
 
-In the worked example, the company records show that 40% of customers are asked for the same documents twice. Sending documents once is toward the North Star and in the center, so that's where they start. The new CRM is set aside for now.
+In the worked example, the company records show that 40% of customers are asked for the same documents twice. Sending documents once addresses an observed source of extra onboarding work, so the team chooses it as a starting point. The map puts it toward the North Star and in the center. A new CRM isn't established as necessary to get customers started sooner, so that request is set aside for now.
 
 Already know where you're headed and need to separate what's proven from what's wanted? Use the [Requirements Compass](../requirements-compass/index.html).
 

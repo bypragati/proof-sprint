@@ -15,10 +15,10 @@ Stakeholder Personas gives you six kinds of insight to look for:
 
 - **User:** Lived experience. How work actually happens, including friction and workarounds.
 - **Expert:** Domain knowledge. The business rules and the exceptions.
-- **Connector:** Relationships and dependencies. Who else is affected.
+- **Connector:** Relationships and dependencies. Who else is involved or affected, and who should be part of the conversation?
 - **Builder:** Feasibility and implementation. What it would take to make it work.
 - **Decider:** Priorities and trade-offs. What matters most when you have to choose.
-- **Steward:** Long-term ownership and integrity. What needs to remain true afterward.
+- **Steward:** Long-term ownership and integrity. Who will keep the rules, process, or solution working as intended after the change.
 
 They aren't job titles. One person can be two of them, and the same person might be a User on one project and an Expert on the next.
 
@@ -26,13 +26,13 @@ They aren't job titles. One person can be two of them, and the same person might
 
 **Start with a question.** Write down what you need to understand. "Why do claims take three weeks?" will lead you to different people than "What should the new policy say?"
 
-**Find who can help.** Put a name beside each kind of insight you need, and note what you want from them. Each box has a question you could open with. If you don't know anyone who fits, ask your Connector. They usually do.
+**Find who can help.** Put a name beside each kind of insight you need, and note what you want from them. Each box has a question you could open with. If you don't know who can explain a handoff, exception, or dependency, ask your Connector who else is involved.
 
 **Notice who's missing.** A box can be empty because you don't need it, or because nobody thought of it. Ask what you wouldn't hear as a result. If everyone you've named is a Decider, you'll learn what matters to the business and very little about how the work gets done.
 
-In the worked example, the most useful name on the board is a field engineer with no say in the policy. The Steward box is empty, because the policy's last owner left in the spring. That could explain why nobody can say which rules still apply.
+In the worked example, a field engineer with no say in the policy describes a receipt upload that times out. That gives the team a possible cause of the delay to investigate. The Steward box says “Nobody yet,” because the policy's last owner left in the spring. Without someone keeping the rules current, old or conflicting rules can remain in use. That could explain why nobody can say which rules still apply.
 
-You don't need a workshop for this. It takes a few minutes before you send the meeting invite.
+You don't need a workshop for this. Use it when you're deciding whom to invite or who to speak with next.
 
 ## Worth remembering
 
@@ -46,4 +46,4 @@ The most useful person may have no say in the decision.
 
 ## Worked example
 
-![Stakeholder Personas for slow expense claims. Five boxes have a name, from a field engineer to the finance director. The Steward box is empty because nobody owns the policy.](example.png)
+![Stakeholder Personas for slow expense claims. Five boxes have a name, from a field engineer to the finance director. The Steward box says Nobody yet, because nobody currently owns the policy.](example.png)

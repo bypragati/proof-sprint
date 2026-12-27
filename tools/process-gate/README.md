@@ -19,7 +19,7 @@ Even a wait can be a condition. A request may have to sit for two days before an
 
 ### Map the steps and gates
 
-Map the process across the top of the canvas. Keep the steps broad. Three to five is usually right, and a process that needs more than seven is easier to review in parts.
+Map the process across the top of the canvas. Keep the steps broad enough to see the clusters of conditions that hold work up between stages. Three to five is usually right, and a process that needs more than seven is easier to review in parts.
 
 Mark the gates, including those for triggering and exiting the process.
 
@@ -43,7 +43,7 @@ Use one note per condition and a different color for each gate. Add who or what 
 
 Step back and look at the conditions that have piled up at each gate. In the worked example, eight conditions must be met before an equipment request can even be reviewed.
 
-Does something need to happen at this point? Could it happen elsewhere? Does it need to happen at all?
+Look at the effort and waiting time each condition creates as well as how many conditions there are. Which conditions are needed at this gate, could be met in a different way or at another gate, or could be removed?
 
 Move notes worth rethinking into the three areas below the map.
 
@@ -51,7 +51,7 @@ Move notes worth rethinking into the three areas below the map.
 - **Could we meet this condition another way?** Could the system supply the employee ID instead of asking the employee to enter it again?
 - **Could we do without this condition?** Could we ask for the old device ID only when replacing a device?
 
-Keep the original note colors so you can trace each proposed change back to the gate it would affect. Before removing a check, consider what it protects.
+Keep the original note colors so you can trace each proposed change back to the gate it would affect. Before removing or moving a check, identify what it protects and whether the proposed change still provides that protection. Test the change before making it permanent.
 
 If you want to work back from the outcome before drawing any steps, try [Condition Map](../condition-map/index.html).
 

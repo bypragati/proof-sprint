@@ -11,7 +11,7 @@ When you join a new team or project, formal onboarding gives you access, documen
 
 Joining Notes are for you, the person joining. Use them to guide your own conversations and capture what you learn about the unwritten rules, who makes decisions, which relationships matter, and where newcomers tend to slip. These are things you might otherwise learn by getting them wrong.
 
-For example, a new customer onboarding lead learns that billing must check special contract terms before sales can promise a start date. That shapes who they meet and what they focus on in their first month.
+For example, a new customer onboarding lead learns that billing must check special contract terms before sales can promise a start date. They need to meet billing early and review the accounts that already have promised dates but haven't cleared the review.
 
 ## How to use it
 
@@ -19,13 +19,13 @@ For example, a new customer onboarding lead learns that billing must check speci
 
 **Find the right people.** Work out who makes decisions, knows the history, or has the skills you need. Ask what worked well, what to avoid, and what they wish they had known.
 
-**Choose a starting point.** Use what you learn to decide what you can accomplish in your first month, what you still need to learn, and what can’t wait. Pick a few concrete actions. Update the canvas as you learn.
+**Choose a starting point.** Use what you learn about current commitments, relationships, and gaps in your knowledge to choose a few first-month actions. In the example, reviewing the four open exception cases can't wait, while shadowing standard and complex setups helps the new lead understand the work before changing the checklist. Update the canvas as you learn.
 
 Taking over from someone? [Handover Notes](../handover-notes/index.html) show the same handoff from their side.
 
 ## Worth remembering
 
-An unwritten rule may solve a real problem or hide one. Learn why it exists before deciding what to change.
+An unwritten rule may protect the team from a known risk or compensate for a gap in the formal process. A manual billing review, for example, may prevent invoice errors that the system can't catch. Learn why the rule exists before deciding what to change.
 
 ## The tool
 

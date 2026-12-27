@@ -32,13 +32,13 @@ The images set the context. You feel the difference between a campfire and a wil
 
 **Discuss.** Look for patterns, agreements, and differences. Ask why people chose what they did, rather than interpreting the votes for them. A developer might vote for the campfire in Sprint Pace while the tester votes for the wildfire. How could the same sprint feel relaxed to one person and out of control to another?
 
-Pick areas worth exploring. There’s no mathematical rule for choosing discussion topics. The Scrum Master, or whoever is facilitating, should consider the team’s culture, context, and what it needs right now.
+Pick areas worth exploring. A recurring difficulty, a large difference between people's experiences, or a practice the team wants to protect can all be good reasons to discuss an area. There’s no mathematical rule for choosing discussion topics. The facilitator can decide what matters most for this team right now.
 
 **Decide.** Record what you learned in the space below the images: the patterns you noticed, what might explain them, what you might try, and who will follow up.
 
 If a change is worth trying and within the team’s control, agree on it. In our example, developers finish tasks throughout the week but send them all for testing on Friday. They could try sending each task as soon as it’s ready. The tester could track when the work comes in.
 
-Not every insight needs an action item. Sometimes the cause lies outside the team’s control, and an action item only gives someone a task they can’t finish. Some insights are worth acknowledging, monitoring, or raising outside the team. Understanding why people feel a certain way is a valuable outcome in itself.
+Not every insight needs an action item. Sometimes the cause lies outside the team’s control, and an action item only gives someone a task they can’t finish. For example, discovering that the tester experiences a much more intense pace than the developers may help the team understand how its work arrives, even if it can't change an outside deadline. That difference may be worth monitoring or raising with the people who can influence it. Understanding each other's experience is a valuable outcome in itself.
 
 Save the board and bring it back next time. If you tried a change, did it help? After a few meetings, put the boards side by side. What kept working well? Which problems kept coming back?
 

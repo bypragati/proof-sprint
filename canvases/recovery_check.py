@@ -58,12 +58,12 @@ def draw(b,i,title,question):
         area(b,n,x,bottom,w,end-bottom,i)
         if n!=10:s.arrow(b,x-5,(bottom+end)/2,10-gap,0)
     x=W-393;b.reading_key(x);y=99
-    for code,t,body in [('01–03','What is this costing us?','Trace the problem past the place where it shows up. Someone else may be paying for it.'),
-      ('04–06','How long can this hold?','Workarounds keep things going until they don’t. The people who need the change most may have the least room for it.'),
-      ('07–10','What’s worth fixing?','Weigh each idea against what you’ve learned. Would the work be better, and how would you know?')]:
+    for code,t,body in [('01–03','What is this costing us?','Trace delays, extra tasks, or missed opportunities into the teams that bear their cost.'),
+      ('04–06','How long can this hold?','Check who does the extra work, when it fails, and how much capacity those people have to help fix it.'),
+      ('07–10','What’s worth fixing?','Which fix reduces the extra work? How would you measure improvement?')]:
         a=code=='04–06';b.rect(x,y-4,71,29,peach if a else soft,14);b.text(x+35.5,y+3,code,14,'B',rustink if a else dark,'center')
         b.text(x+82,y,t,18,'B');y=b.para(x,y+41,body,345,17,25)+34
     b.line(x,y,x+345,y,faint);b.cap(x,y+26,'Where this could lead');y+=62
     for t,body in [('Clear path','Create a recovery plan.'),('Mixed picture','Focus on quick wins.'),('Too broken','Consider replacement.')]:
         b.text(x,y,t,18,'B',dark);b.text(x+132,y+1,body,17);y+=36
-    e=b.box(x,y+18,345,'Keep it honest, not cautious','Understanding what’s really broken leads to better fixes.',True);assert e<H-68,e
+    e=b.box(x,y+18,345,'Keep it honest, not cautious','Fix the need you found, not the size of the disappointment.',True);assert e<H-68,e

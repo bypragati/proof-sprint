@@ -11,7 +11,7 @@ Some of the hardest terms to understand when joining a company are the ordinary 
 
 One habit that has helped me: start with a glossary, but don't stop at definitions.
 
-Each row captures a term, what it means in your business, the rules that apply, and when those rules don’t apply. Together, those details answer the question that comes after the definition: does this rule apply to the case in front of me?
+Each row captures a term, what it means in your business, the rules that apply, and when those rules don’t apply. Together, those details help you apply the definition to an actual case. In the worked example, an overdue recurring payment may still count toward an active subscription during the grace period. You need the billing rule as well as the reporting definition.
 
 ## How to use it
 
@@ -19,7 +19,7 @@ Each row captures a term, what it means in your business, the rules that apply, 
 
 - **Term and business meaning:** What does it mean here? Include aliases, acronyms, or different meanings across teams.
 
-**Connect the rules.** Record the rules that give the term meaning in practice, and link it to related terms.
+**Connect the rules.** Record the business rules that determine when the term applies, and link each rule to its source and any related glossary entry.
 
 - **Business rules:** What must be true? What rules shape the meaning or use of this term?
 - **Exceptions and edge cases:** When does the usual rule not apply? What happens instead? What unusual cases are known?
@@ -34,7 +34,7 @@ Keep the glossary somewhere others can correct it as the business changes. If yo
 
 ## Worth remembering
 
-A reporting guide defines an active customer. A billing policy explains who counts during a grace period. A process map shows what happens when it ends. You may need all three to answer one question.
+A reporting guide defines an active customer. A billing policy explains who counts during a grace period. A process map shows what happens when it ends. Together they help you answer a specific question: does a customer with an overdue payment still count as active?
 
 ## The tool
 

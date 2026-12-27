@@ -221,8 +221,8 @@ def draw(b,name,q):
     y=end+37
     for n,(title,body) in enumerate([
         ('Reflect','Vote on each of the four areas. Choose the image that best represents your experience.'),
-        ('Discuss','Look for patterns, agreements, and differences. Ask why people chose what they did. Pick areas worth exploring.'),
-        ('Decide','Record what you learned. If a change is worth trying and within the team’s control, agree on it. Not every insight needs an action item. Sometimes it helps just to understand why.')
+        ('Discuss','Look for patterns, agreements, and differences. Ask why people chose what they did. Discuss recurring issues or differences in experience.'),
+        ('Decide','Record what you learned. If a change is worth trying and within the team’s control, agree on it. Not every insight needs an action item. Understanding why experiences differ can be enough.')
     ],1):
         y=b.step(95,y,n,title,body,295)+24
     assert y-24<=871,y

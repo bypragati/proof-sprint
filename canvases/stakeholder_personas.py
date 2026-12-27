@@ -16,12 +16,12 @@ example=[('Dana, field engineer','She photographs every receipt because the uplo
 def draw(b,i,title,question):
     if i:
         left(b,i,title,question.replace('me understand','me\nunderstand'),('Slow expense claims','Claims take three weeks to get paid. The first meeting had four finance managers in it.'),
-         [('Start with a question','They want to know where the three weeks go, so they can’t only ask the people who set the policy.'),('Find who can help','Dana has no say in the policy. She knows more than anyone about how it feels to use it.'),
-          ('Notice who’s missing','There’s no Steward. Whatever they fix could drift again.')])
+         [('Start with a question','They want to know where the three weeks go, so they can’t only ask the people who set the policy.'),('Find who can help','Dana has no say in policy. She can show how the receipt upload fails.'),
+          ('Notice who’s missing','There’s no Steward to keep the policy current after a fix.')])
     else:
         left(b,i,title,question.replace('me understand','me\nunderstand'),('What it is','Six kinds of insight you might need, and who could give them to you. They aren’t job titles.'),
          [('Start with a question','What do you need to understand? Write it at the top.'),('Find who can help','Put a name beside each kind of insight you need. Add what you’d ask them.'),
-          ('Notice who’s missing','Which boxes are empty? What wouldn’t you hear because of that?')],
+          ('Notice who’s missing','Which boxes lack a name? What insight would you miss?')],
          'The question in each box is one way to open the conversation. Skip the ones you don’t need.')
     L,R=434,W-434;gap=16;w=(R-L-2*gap)/3;top=162;h=448
     b.rect(L,44,R-L,96,paper,13,sage,1.6);b.cap(L+22,61,'What do I need to understand?')
@@ -39,8 +39,8 @@ def draw(b,i,title,question):
         b.text(x+20,yy+92,'What do I need from them?',15,'B',muted)
         if i:end=b.para(x+20,yy+118,example[k][1],w-40,16.5,22.5);assert end<=y+h-8,(n,end)
     assert top+2*h+gap<H-64
-    if i:items=[('Rank isn’t the test','Four finance managers can explain the policy. None of them has submitted a claim this year.'),('One new name leads to another','Mei didn’t know the answer. She knew who else was affected, and that was more useful.'),
+    if i:items=[('Rank isn’t the test','Four finance managers can explain the policy. None of them has submitted a claim this year.'),('One new name leads to another','Mei identified contractors who use a different form. Find out how that affects their claims.'),
         ('An empty box','The rules have no owner. That could explain why nobody can say which ones still apply.')]
     else:items=[('Same person, two boxes','Someone can be both an Expert and a Steward. Ask them both kinds of question.'),('All Deciders','You’ll hear what matters to the business. You may not hear how the work gets done.'),
-        ('An empty box','You might not need it. Or you might not have noticed who’s missing.'),('Rank isn’t the test','A person’s importance here comes from what they can help you understand.')]
+        ('An empty box','Ask whether you need that kind of insight. If you do, find someone who can provide it.'),('Rank isn’t the test','A user with no decision authority may know why a step fails.')]
     right(b,'What to look for',items,('Insight, not influence','The question isn’t who has the most power. It’s who can help you understand this.'))

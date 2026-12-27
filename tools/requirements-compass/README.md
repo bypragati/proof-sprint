@@ -21,12 +21,12 @@ Write your current understanding of the problem in the problem hypothesis field,
 
 **Map what you gathered.** Place each note in the quadrant that fits it best:
 
-- **Real problems:** Issues you can see or have evidence for.
+- **Real problems:** Issues people report or observe, expressed as problems rather than proposed solutions.
 - **Assumed solutions:** Proposed fixes you haven't yet shown will solve the problem.
 - **Perceived constraints:** Limits you believe you must work within. Check whether they are real.
 - **Wants and wishes:** Preferences, hopes, or needs that are not quite clear yet.
 
-The quadrant tells you what kind of input it is. The ring tells you how much evidence supports it. Move each note toward the center if you have strong evidence, or toward the edge if you have little or none. Use data, observations, and tests to judge the evidence. How close a note is to the center depends on what backs it up, not on who raised it.
+The quadrant tells you what kind of input it is. The ring tells you how much evidence supports it. Move each note toward the center if you have strong evidence, or toward the edge if you have little or none. Use data, observations, and tests to judge the evidence. A reported problem with little supporting evidence still belongs in the Real Problems quadrant, but in an outer ring. How close a note is to the center depends on what backs it up, not on who raised it.
 
 **Choose a focus.** Tag a problem as your North Star when you have good evidence for it and solving it would move you closer to the outcome you care about. If you solved it, which other requests might fall away?
 
@@ -38,7 +38,7 @@ Use what you have learned to decide which problems the project should focus on, 
 
 A long list of requests can get a lot shorter when someone says, “If we could just get this one thing right, I'd be happy.”
 
-Ask what that one thing would change. A wish can point to a real need. Even strong evidence on its own can't tell you which need matters most. That takes judgment about the outcome you want. The North Star tag is where you make that judgment.
+Ask what that one thing would change. A request for a dashboard, for example, may come from a need to see which leads still haven't been claimed. Check the need before deciding on the dashboard. Even strong evidence on its own can't tell you which need matters most. That takes judgment about the outcome you want. The North Star tag is where you make that judgment.
 
 ## The tool
 

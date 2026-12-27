@@ -39,7 +39,7 @@ def sides(b,slug,file,kind,title,question):
         offset=4
         definition=('The hidden load','Bring the tasks from part 1 here. Ask who will do them and what will give way.')
         steps=[('List the extra work','For each step, compare who does the work now with who would do it next. Include any new tasks.'),('Estimate the hours','Add up the extra hours per week. Which steps go away? Check who has room for what remains.'),('Weigh the change','Do people have time? Have they agreed to do the work? Would it solve the problem?')]
-        key=[('Disappears','A step goes away. Check that nobody still has to do it elsewhere.'),('Changes hands','The task stays. Someone else takes it on.'),('Multiplies','One step creates more tasks. Include new work here, too.'),('Decision','Weigh capacity, ownership, and fit together. What would a small trial tell you?')]
+        key=[('Disappears','A step goes away. Check that nobody still has to do it elsewhere.'),('Changes hands','The task stays. Someone else takes it on.'),('Multiplies','A task takes more effort or creates extra work. Include new tasks.'),('Decision','Weigh capacity, ownership, and fit together. What would a small trial tell you?')]
         close=('Make the call','Go ahead, pilot, or stop and rethink. The checks guide your judgment.')
     if file.startswith('example'):
         case=cases[1 if file in ('example-2','example-rethink') else 0]

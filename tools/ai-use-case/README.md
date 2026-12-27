@@ -11,17 +11,17 @@ Context: When you have an AI idea worth exploring
 
 A use case describes a specific situation: what starts it, who does what, and how AI might help.
 
-The AI Use Case puts the current and proposed workflows side by side, along with the people, data, expected benefit, and measures. Ten short answers give someone else enough to picture the change and question what’s missing.
+The AI Use Case puts the current and proposed workflows side by side, along with the people, data, expected benefit, and measures. Ten short answers show where AI would enter the workflow, what information it would need, and what responsibility would stay with people.
 
 ## How to use it
 
-**Name one use case.** The process, the problem, the people involved, and the event that starts the work should all point to the same situation.
+**Name one use case.** The process, problem, people involved, and event that starts the work should describe the same task. In the ticket example, that means sorting a new ticket, not resolving every kind of support request.
 
 **Compare the two paths.** Describe three key steps as they happen now, then three steps with AI. Be clear about what AI does and what a person still does. Where does AI hand off? In the ticket-sorting example, AI suggests the ticket type and priority, but an agent confirms or corrects the suggestion before routing it.
 
 **Define the benefit.** Name the information AI would need, the benefit you expect, and one or two measures of success. Mark guesses as guesses.
 
-Try reading it aloud to two people: someone who knows the business and someone who would help build the solution. Can the first picture the scenario? Does the second know what to investigate next?
+Try reading it aloud to two people: someone who knows the business and someone who would help build the solution. Can the first recognize the task and explain whether the proposed change would help? Can the second identify what information, systems, or decisions they'd need to investigate before building it?
 
 Keep each answer short.
 

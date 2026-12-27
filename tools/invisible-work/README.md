@@ -17,17 +17,17 @@ Invisible Work compares work before and after a proposed change, then follows th
 
 **Describe the change.** On the first canvas page, separate the change from the problem it is meant to solve.
 
-**Compare before and after.** Include informal fixes. Which parts of the problem would remain?
+**Compare before and after.** Include informal fixes people rely on today. Which of their tasks would the proposed change remove or alter, and which difficulties would still be there?
 
 **Test three outcomes.** Explore what work arises if the change fails, gets little use, or succeeds. Even if few customers use the app, staff still have to honor rewards and resolve complaints. If many use it, more of that work lands at the counter.
 
 ### Part 2: Follow the work
 
-**List the extra work.** On the second canvas page, compare who performs each task today and who would do it after the change. Include new tasks. Check whether work disappears, changes hands, or multiplies.
+**List the extra work.** On the second canvas page, compare who performs each task today and who would do it after the change. Include new tasks. Check whether work disappears (no one needs to do it), changes hands (someone else takes it on), or multiplies (the task takes more effort or new work is created).
 
-**Estimate the hours.** Add up the weekly hours of extra work and look at who carries them.
+**Estimate the hours.** Estimate the extra hours each task would take in a typical week and add them up across the people doing the work. Look at who carries most of the added workload.
 
-**Weigh the change.** Consider capacity, ownership, and fit with the original problem. These checks guide your judgment rather than dictate a verdict. Depending on what you learn, you might proceed, run a pilot, or stop and rethink.
+**Weigh the change.** Consider capacity (who has time for the extra work), ownership (who has agreed to do it), and fit (whether the change addresses the original problem). These checks guide your judgment rather than dictate a verdict. Depending on what you learn, you might proceed, run a pilot, or stop and rethink.
 
 ## Worth remembering
 
@@ -35,7 +35,7 @@ A change that adds work without taking any away can make an already stretched te
 
 In the worked example, the app creates an estimated 16 hours of work each week. Most of it falls to the owner, who already works 60-hour weeks. Meanwhile, a regular customer’s comment about ordering ahead elsewhere points to the morning queue, not loyalty. Testing whether a second barista shortens the wait may be a better next move than launching an app.
 
-New work can be worth taking on. In this case, the owner needs to weigh those additional hours against what the app would actually do about the queue.
+New work can be worth taking on if the benefit justifies it and someone has the capacity to do it. In this case, the owner needs to weigh those additional hours against what the app would actually do about the morning queue.
 
 ## The tool
 

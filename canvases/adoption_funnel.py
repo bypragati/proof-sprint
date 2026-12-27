@@ -1,7 +1,7 @@
 """Adoption Funnel. Stages come from the older Funnel canvas. Drop-off cues come from it and the 04 Adoption Gaps Tool source."""
 from design import *
 W,H=2116,1240
-stages=[('Aware','They know it exists.'),('Trained','They were shown how.'),('Tried','They actually used it.'),('Used','They use it weekly.'),('Sustained','It outlasts the rollout.')]
+stages=[('Aware','They know it exists.'),('Trained','They were shown how.'),('Tried','They actually used it.'),('Used','They use it weekly.'),('Sustained','They keep using it after rollout.')]
 drops=[('Heard about it, never shown how','Do they know why it exists and what it replaces?'),
  ('Shown how, never opened it','Is there a point in the work where they need it?'),
  ('Tried it, then drifted back','What do they do when it doesn’t do what they need?'),
@@ -26,12 +26,12 @@ def draw(b,i,title,question):
     else:
         y=b.box(48,y+32,345,'What it is','One page for seeing how far people get with a new tool, and where they leave.')
         steps=[('Say who it’s for','Count the people the tool was meant for. That’s your 100%.'),
-               ('Mark each stage','Write in how many people got that far and how you know. A rough number is fine.'),
-               ('Find the drop','Where do you lose the most people? They can tell you what happened.')]
+               ('Mark each stage','Count people at each stage. Record how you know. Label estimates.'),
+               ('Find the drop','Find the biggest drop, then ask the people who stopped what got in their way.')]
     for n,(t,body) in enumerate(steps,1):y=b.step(95,y+46,n,t,body,298)
     if not i:
         b.line(48,y+42,393,y+42,faint);b.cap(48,y+72,'Using this board')
-        y=b.para(48,y+104,'Change a stage if it doesn’t fit. Weekly use makes sense for a project tracker, but not for a tool people need once a quarter.',343,17,25)
+        y=b.para(48,y+104,'Adapt stages to the tool. Compare the same group over time. Check whether anyone skipped a stage before assuming they stopped.',343,17,25)
     assert y<H-80,y
     L,R=434,W-434;fx,fw=712,420;cx=fx+fw/2;bx=1190;top=226;bh=112;pitch=164
     b.rect(L,44,R-L,96,paper,13,sage,1.6);b.cap(L+22,61,'Who it’s for')
@@ -66,7 +66,7 @@ def draw(b,i,title,question):
             end=b.para(bx+66,yy+92 if length(found[n],16)>R-bx-84 else yy+101,found[n],R-bx-84,16,20.5);assert end<=yy+h-2
     ys=top+full+30;gap=12;bw=(R-L-gap)/2
     for n,(name,hint,answer) in enumerate([
-      ('The drop to look into','Which one would you want to understand first?','After people try it. Training reached 108 of 120, so a lack of training doesn’t explain why 60 people stopped.'),
+      ('The drop to look into','Which one would you want to understand first?','After people try it. Training reached 108 of 120. Ask the 60 who stopped why the tracker didn’t fit their work.'),
       ('Who to ask','Who was there when it happened?','Some of the 60 who drifted back, and a few of the 24 who stayed. What’s different about their work?')]):
         x=L+n*(bw+gap);b.rect(x,ys,bw,118,soft,12);b.text(x+18,ys+15,name,18.5,'B')
         end=b.para(x+18,ys+44,answer if i else hint,bw-36,16.5,22,'R',ink if i else muted);assert end<=ys+116,answer
@@ -74,12 +74,12 @@ def draw(b,i,title,question):
     x=W-393;b.reading_key(x,'What to look for');y=100
     guide=[('Seats aren’t people','Compare the licenses you pay for with the people who are active. They’re rarely the same number.'),
      ('One visit','People who opened it once and never came back may have hit friction. A login count won’t show that.'),
-     ('A spike before the review','Usage that jumps before a deadline and drops after is compliance, not adoption.'),
+     ('A spike before the review','A pre-review spike may show people updating for the review, not using the tool day to day.'),
      ('Who is missing?','A total can hide a whole team. Look at the numbers by role if you can.')]
     if i:guide=[('Seats aren’t people','All 120 licenses are paid for. After a year, 24 people use them every week.'),
      ('One visit','96 people logged in at least once. On its own, that number looks like a success.'),
      ('A spike before the review','With the Monday rush counted, Used would look healthier than it is.'),
-     ('Who is missing?','Twelve people were never trained. Most of them joined after launch, so that one has a simple fix.')]
+     ('Who is missing?','Twelve were never trained. Most joined after launch. Check how new hires learn to use the tracker.')]
     for n,t in guide:
         b.line(x,y+9,x+18,y+9,sage,3);b.text(x+31,y,n,19,'B');y=b.para(x+31,y+33,t,314,17,24)+40
     end=b.box(x,y+6,345,'Trained isn’t adopted','An attendance list tells you who was in the room.',True);assert end<H-80,end

@@ -31,7 +31,7 @@ In the middle column, explore whether and how each item contributes to the bottl
 
 **Other causes** include a rush of new requests or too few people to handle them. The PDF shows six ways process debt builds up and five other causes to explore.
 
-Record what you know and mark what you still need to check. Some steps may have little to do with the delay.
+Record what you know and mark what you still need to check. A step that takes a long time may be worth improving in its own right, but it only belongs in your explanation of this bottleneck if it contributes to the wait, queue, or rework you're investigating.
 
 ### Explore a change
 
@@ -45,7 +45,7 @@ In the worked example, asking for a billing contact before quote review can send
 
 Process debt is one possible cause, not the only one. A long list of tasks is not proof that they cause the bottleneck. Cutting a task that doesn’t feed the hold-up won’t shorten the wait, though it may still be worth cutting.
 
-Test whether a change reduces the wait or build-up without moving the problem elsewhere or losing a necessary check.
+Test whether a change reduces the wait at the bottleneck and improves the time for work to move through the process, rather than shifting the queue to another team. Check that any protection the original step provided is still in place.
 
 ## The tool
 

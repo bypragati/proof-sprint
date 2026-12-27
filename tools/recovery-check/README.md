@@ -21,13 +21,13 @@ If it's a new project and your options are still open, use [Scope Check](../scop
 
 At the top, write a short statement of what this was supposed to do. The ten boxes are numbered and linked by arrows. Start with Lost Opportunity at the top left.
 
-**Understand the damage.** The first three boxes follow a problem from where it shows up, into other people's work, and on to what it costs. The people who feel a problem first don't always know what it causes elsewhere.
+**Understand the damage.** Lost Opportunity, Domino Effect, and Real Costs trace what users are struggling with, how the problem affects other people's work, and what the extra effort or missed opportunities cost. The people who feel a problem first don't always know what it causes elsewhere.
 
-**See how people cope.** Coping Tactics sits at the center for a reason. Workarounds can tell you what isn't working, who is carrying the extra burden, and where a useful improvement might lie. Then look at when those workarounds fail, and how much change people could take on. The more urgently people need something to change, the less room they may have to help change it.
+**See how people cope.** Coping Tactics sits at the center because the work people do to compensate reveals what's missing from the current solution. In the reporting tool story below, the support team's manual regrouping of reports shows both what the client needed and who was doing the extra work. Then look at when those workarounds fail and how much change people could take on. A team spending hours correcting work or handling complaints may have little time left to help redesign the process.
 
-**Size the fix.** Look for ideas that respond to the problem and suit the people who'd have to live with them. The bottom row runs right to left. What would the work look like afterward, how would you recognize the improvement, and what might get in the way?
+**Size the fix.** Look for fixes that address the difficulties you've uncovered, reduce the work of coping, and fit the team's capacity. The bottom row runs right to left. What would the work look like afterward, how would you recognize the improvement, and what might get in the way?
 
-You might come away with a clear path and write a recovery plan. A mixed picture might point to a few quick wins. If it's too broken, consider replacing it. The aim isn't to fix everything. It's to establish where it makes sense to begin.
+You might find several related problems with a common cause and enough evidence to write a recovery plan. If the bigger picture is unclear, start with a well-understood repair that reduces the burden while you investigate the rest. If the existing solution can't meet the original need without major ongoing effort or repeated repairs, consider whether replacement would cost less or deliver more value. The aim isn't to fix everything. It's to establish where it makes sense to begin.
 
 The lean canvas leaves room to think. The detailed version has 50 questions to draw on. If what you find turns into a project of its own, take it to Scope Check. A straightforward repair may not need that.
 

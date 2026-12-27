@@ -21,8 +21,8 @@ def draw(b,i,title,question):
     else:
         left(b,i,title,question,('What it is','One line for sorting ideas by how much proof you have, before anyone ranks them by impact or effort.'),
          [('Place by proof','Put each idea along the bar. How much proof do you actually have that it’s worth doing?'),('Go above or below','Above the bar is an opportunity. Below it is a threat.'),
-          ('Add the dots','Mark what feels urgent. A dot doesn’t move the idea.')],
-         'Go fast the first time. Come back later, walk the board, and ask what makes you think each one is real. The anchors are reference points, not scores or gates.')
+          ('Add the dots','Mark perceived urgency. A dot doesn’t change the evidence position.')],
+         'Go fast the first time. Come back later and ask what evidence backs each placement. The anchors are reference points, not scores or gates.')
     L,R=434,W-434;cw=(R-L)/6;top,bar,bh,bot=84,474,200,1060
     b.cap(L,48,'Opportunity');b.text(L+138,45,'Unlocks growth, expansion, or innovation',16.5,'R',muted)
     b.rect(L,top,R-L,bot-top,None,13,border,1.4)
@@ -41,16 +41,16 @@ def draw(b,i,title,question):
             b.para(x+12,end+5,why,w-22,14.8,19.5,'R',muted)
             if dot:marker(b,x+w-17,yy+20,dot)
     x=W-393
-    if i:items=[('Red dot, low proof','The booking assistant is urgent because someone important is excited. Nobody has asked for it yet.'),
-        ('Red dot, strong proof','Failed reminders are urgent for a different reason. Three kinds of evidence point to the same problem.'),
-        ('A slow burn','Calendar sync has built up proof for two years, and nobody has called it urgent.'),]
-    else:items=[('Clustered left','You’re operating on opinion, not evidence.'),('All below the line','You’re in defense mode. Is that intentional?'),
-        ('Red dot, low proof','Someone’s trying to skip validation. Time for a reality check.'),('Ideas drifting right','Your discovery work is paying off.'),('Dots disappearing','Maybe that wasn’t worth doing after all.')]
+    if i:items=[('Red dot, low proof','The founder wants the booking assistant this quarter, but the demo is the only backing.'),
+        ('Red dot, strong proof','The logs, no-shows, and front desks support the reminder problem as well as its urgency.'),
+        ('A slow burn','Calendar sync has two years of evidence but isn’t marked for this quarter.'),]
+    else:items=[('Clustered left','Many ideas rest on opinions or early signals. Which need investigation?'),('All below the line','Most ideas protect the existing business. Is that intentional?'),
+        ('Red dot, low proof','Urgency is not evidence. What would you need to know before committing?'),('Ideas drifting right','New evidence supports these ideas. Check what it establishes.'),('Dots disappearing','Urgency may have changed. Check the reason separately from the proof.')]
     b.reading_key(x,'What to look for')
     b.rect(x,84,345,112,soft,13)
-    for yy,c,t in [(112,red,'Must address this quarter'),(140,yellow,'Important in 6 to 12 months')]:marker(b,x+27,yy,c);b.text(x+48,yy-9,t,16.5)
-    b.text(x+20,161,'No dot: no timeline pressure yet',16.5)
+    for yy,c,t in [(112,red,'Urgent this quarter'),(140,yellow,'Important in 6 to 12 months')]:marker(b,x+27,yy,c);b.text(x+48,yy-9,t,16.5)
+    b.text(x+20,161,'No dot: no timeline pressure identified',16.5)
     y=232
     for n,t in items:
         b.line(x,y+9,x+18,y+9,sage,3);b.text(x+31,y,n,19,'B');y=b.para(x+31,y+32,t,314,17,24)+34
-    end=b.box(x,y+4,345,*(('A choice, not a score','The bar doesn’t say what to build. It shows the team which conversation to have first.') if i else ('Proof before priority','That’s the bar. The roadmap comes after.')),True);assert end<H-68,end
+    end=b.box(x,y+4,345,*(('A choice, not a score','The bar doesn’t say what to build. It shows the team which conversation to have first.') if i else ('Proof before priority','Separate urgency from evidence before ranking ideas.')),True);assert end<H-68,end

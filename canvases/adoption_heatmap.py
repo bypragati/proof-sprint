@@ -6,9 +6,9 @@ gaps=[('Intent Gap','Is the tool pointed at the right problem?',['Only complianc
  ('Process Gap','Does it fit the work?',['Steps where users drop off, skip, or duplicate work','Teams built parallel spreadsheets','No workflows were retired or simplified']),
  ('Behavior Gap','Are old habits winning?',['Usage spikes before check-ins, then drops','Senior performers resist, and junior staff follow their lead','Managers do not use the tool themselves']),
  ('Capability Gap','Can people do it?',['Errors and support tickets clustered in one role','People do not ask for help publicly','Training was a single session at launch']),
- ('Accountability Gap','Does anyone own it?',['Usage data exists, but no one acts on it','Adoption dropped, and no one escalated','Everyone’s job and no one’s job'])]
+ ('Accountability Gap','Who owns adoption?',['Usage data exists, but no one acts on it','Adoption dropped, and no one escalated','Everyone’s job and no one’s job'])]
 levels=['None','Suspected','Confirmed','Severe']
-means=['No evidence either way. That’s an absence of signal, not an absence of the problem.','One source, unconfirmed. Flag it, but don’t act on it yet.','At least two independent sources agree. This is a real failure.','Confirmed, and it’s blocking adoption.']
+means=['No evidence either way. That’s an absence of signal, not an absence of the problem.','One source, unconfirmed. Flag it, but don’t act on it yet.','At least two independent sources support the same gap.','Confirmed, and it’s blocking adoption.']
 example=[
  [(2,'Only the status fields get filled in. The usage data and the team leads agree.'),(2,'“It’s for management to track us.” It came up in the survey and in interviews.'),(2,'Bought so leaders could see status. The request and launch email agree.')],
  [(3,'Handoff steps are skipped. The data shows it, and so did walking through two projects.'),(3,'Every team keeps its own handoff spreadsheet. People told us, and we’ve seen the files.'),(2,'The weekly status email never went away. It’s in the process guide and in people’s inboxes.')],
@@ -38,7 +38,7 @@ def draw(b,i,title,question):
         y=b.box(48,y+32,345,'What it is','One page for working out why people aren’t using a tool you already have, before anyone books more training.')
         steps=[('Say what you think','Write down why you believe people aren’t using it. The rest of the board tests that.'),
                ('Look in three places','Start with any gap. Check what the data shows, where people resist, and what the org is doing. Fill in the circle to show how strong the evidence is.'),
-               ('Find the pattern','One or two gaps usually stand out. Which one could be causing the others?')]
+               ('Find the pattern','Look for gaps with strong evidence. Which could explain the others?')]
     for n,(t,body) in enumerate(steps,1):y=b.step(95,y+46,n,t,body,298)
     if not i:
         b.line(48,y+42,393,y+42,faint);b.cap(48,y+72,'Using this board')
@@ -75,6 +75,6 @@ def draw(b,i,title,question):
     x=W-393;b.reading_key(x,'What it means');y=100
     for lev,(name,body) in enumerate(zip(levels,means)):
         mark(b,x+11,y+10,lev);b.text(x+36,y,name,19,'B');y=b.para(x+36,y+32,body,308,17,24)+34
-    if i:end=b.box(x,y+8,345,'Don’t count the boxes','The Process Gap has the most evidence, and it’s what stops people today. Fix only that, and the tracker is still pointed at the wrong problem.',True)
-    else:end=b.box(x,y+8,345,'Gaps stack','An Intent Gap breeds Process and Behavior Gaps as people work around a tool never pointed at the right problem. Look at all five before you pick one.',True)
+    if i:end=b.box(x,y+8,345,'Don’t count the boxes','The Process Gap has the most evidence. If the tracker was bought for status rather than handoffs, training alone won’t fix that.',True)
+    else:end=b.box(x,y+8,345,'Gaps stack','A tool that reports status but doesn’t help with handoffs may lead teams to use spreadsheets. Check which gap explains the others.',True)
     assert end<H-80,end

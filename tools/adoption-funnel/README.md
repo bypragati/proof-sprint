@@ -17,21 +17,21 @@ The Adoption Funnel follows people through five stages:
 - **Trained:** They were shown how.
 - **Tried:** They actually used it.
 - **Used:** They use it weekly.
-- **Sustained:** It outlasts the rollout.
+- **Sustained:** They keep using it after the initial rollout period.
 
-Between each pair of stages, some people leave. The funnel shows you where. If you want to work out why, use the [Adoption Heatmap](../adoption-heatmap/index.html).
+The funnel shows where participation falls off, from hearing about the tool to using it as part of everyday work. If you want to work out why, use the [Adoption Heatmap](../adoption-heatmap/index.html).
 
 ## How to use it
 
 **Say who it's for.** Count the people the tool was meant for. That's your 100%. If you only count the people who logged in, everyone who never showed up disappears from the picture.
 
-**Mark each stage.** Write in how many people got that far and how you know. An attendance list, first logins, and a usage report will get you most of the way. For the rest, ask. A rough number is fine.
+**Mark each stage.** Write in how many people in the target group reached each stage and how you know. An attendance list, first logins, and usage reports are good starting points. Where you have to estimate, say so.
 
-Change a stage if it doesn't fit. Weekly use makes sense for a project tracker, but not for a tool people need once a quarter.
+Change a stage if it doesn't fit. Weekly use makes sense for a project tracker, but not for a tool people need once a quarter. Compare the same group over a period that allows people a fair chance to reach each stage. Check whether people skipped a stage, such as trying the tool without formal training. Subtracting stage totals alone won't tell you who stopped.
 
-**Find the drop.** Where do you lose the most people? The question beside each drop gives you somewhere to start. A small drop can matter too, if it's a whole team or the people who need the tool most.
+**Find the drop.** Where do you lose the most people? The question beside each drop gives you somewhere to start. A small drop overall can hide a large one within a particular team, especially if that team relies on the tool for its work.
 
-In the worked example, leaders want to train everyone again. But training already reached 108 of the 120 people. The big drop comes later: 96 people tried the tracker, and only 36 were still using it weekly by month three. Many of those 60 went back to their spreadsheets. They'd been trained and they'd tried it, so they can tell you what got in the way.
+In the worked example, leaders want to train everyone again. But training already reached 108 of the 120 people. The big drop comes later: 96 people tried the tracker, and only 36 were still using it weekly by month three. Many of those 60 went back to their spreadsheets. Rather than train everyone again, ask the people who went back to spreadsheets what the tracker couldn't do for them. Ask some of the people who stayed what was different about their work.
 
 ## Worth remembering
 

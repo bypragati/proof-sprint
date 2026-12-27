@@ -8,7 +8,7 @@ Categories: Plan | Improve
 
 When we design a process, it's tempting to start with the steps. We draw a flow, add a check here, an approval there, and soon we have a process. But have we worked out what it actually needs to achieve?
 
-The Condition Map shows what must be true for an outcome before you draw the process. Working backwards makes it easier to see shared conditions and find ways of meeting them with less work.
+The Condition Map shows what must be true for an outcome before you draw the process. Working backwards reveals conditions that support more than one part of the outcome. If two branches depend on the same information, you may be able to collect it once rather than ask for it twice.
 
 Take a refund. The goal: an eligible customer receives the correct refund promptly. The customer must be eligible, the amount must be correct, the money must reach them, and it must arrive on time. These are conditions, not steps. Checking a receipt is one way to meet a condition. The purchase record can support both eligibility and the refund amount, so look it up once and reuse it.
 
@@ -41,7 +41,7 @@ Use the six prompts on the canvas to rethink the conditions you have uncovered.
 
 For instance, could we use the order history rather than asking every customer for a receipt? Could we reserve some checks for unusual cases? Could a new system report replace a manual tracker?
 
-Connect ideas to the conditions they relate to. Some conditions may turn out to be unnecessary. Look back at what you want to preserve before deciding what to change.
+Connect ideas to the conditions they relate to. Some conditions may apply only in certain cases, or may no longer serve a purpose. Before removing one, check whether the simplified process still delivers the outcome and retains any protection the condition was meant to provide.
 
 ## Worth remembering
 

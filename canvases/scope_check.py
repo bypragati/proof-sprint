@@ -92,7 +92,7 @@ end=H-83
 def sides(b,detail):
     b.intro('Scope Check','Is this project worth pursuing?','Detailed canvas' if detail else 'Lean canvas')
     y=b.box(48,214,345,'What it is','A closer look at a new project, while your options are still open, before you commit to it.')
-    y=b.step(95,y+46,1,'Explore & diverge','Start with Problem Check. Follow the arrows through the first seven areas. Let each conversation guide the next.',298)
+    y=b.step(95,y+46,1,'Explore & diverge','Start with Problem Check. Follow the arrows through the first seven areas. The arrows guide the inquiry; they aren’t a script.',298)
     y=b.step(95,y+42,2,'Pause & reassess','Stop at Value Check. Given what you’ve learned, are the benefits worth the effort?',298)
     y=b.step(95,y+42,3,'Distill & converge','If the project still makes sense, start at New Normal and move left. Describe the change, how you’ll measure it, and whether you’re ready.',298)
     b.line(48,y+34,393,y+34,faint)
@@ -103,7 +103,7 @@ def sides(b,detail):
     b.reading_key(x)
     y=99
     for code,title,body in [
-        ('01–06','What would it take?','Look for gaps in what you know about the problem, the people involved, and what they can take on.'),
+        ('01–06','What would it take?','Understand the problem, people, and resources before exploring technology. Check what the team can absorb.'),
         ('07','Is it worth it?','Weigh the benefits against the time, cost, and strain on the people doing the work.'),
         ('08–10','Are we ready?','Check that you can describe how work will change and how you’ll know it’s better.')]:
         accent=code=='07'

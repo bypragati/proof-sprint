@@ -25,23 +25,23 @@ The canvas is organized around three areas:
 - **Pilot:** What do we need to learn from the experiment? Where might things go wrong?
 - **Implementation:** If the pilot works, what would need to change in the way we work?
 
-**Start with the baseline.** Establish what the pilot needs to beat. For the support team, that includes the time agents already spend drafting and checking replies.
+**Start with the baseline.** Establish what the pilot needs to beat. For the support team, that includes the time agents spend drafting and checking replies today, and how often a reply needs correction or fails to resolve the request.
 
-**Design the test.** Pick a task small enough to test. Say what success looks like and which failures would stop the pilot. For the support team, start with routine requests and check how much time agents save after reviewing each draft.
+**Design the test.** Pick a task small enough to test. Say what success looks like and which failures would stop the pilot. For the support team, start with routine requests and compare the time spent drafting, reviewing, and correcting replies, as well as the quality of the finished replies.
 
-**Plan for what follows.** There is a difference between what is good enough to keep testing and what is good enough to scale. A small, safe pilot might show that agents save time on routine requests. That doesn’t mean the tool is ready for everyone.
+**Plan for what follows.** There is a difference between what is good enough to keep testing and what is good enough to scale. If agents save time on routine requests without reducing reply quality, the findings may justify testing a wider range of requests. They don't establish that the tool will handle unusual cases or work across every team.
 
 Before expanding, test the cases the pilot avoided and check whether people can catch its mistakes. We also need to know whether the gains hold up once we factor in extra checks and support.
 
-Agree on what would be good enough for each decision before you start.
+Before you start, agree on what results would justify another test or wider use, and which failures would make you pause or stop.
 
-The learning loop at the bottom of the canvas brings you back to the assumptions you started with. What has the evidence taught you? Does it make sense to continue, change direction, stop, or explore another path?
+The learning loop at the bottom of the canvas brings you back to the assumptions you started with. Which assumptions did the test support, and which did it challenge? Use that evidence to decide whether to continue, change direction, stop, or explore another path.
 
 The detailed version has 43 questions for deeper exploration or to keep as a desk reference.
 
 ## Worth remembering
 
-A pilot that reveals a weak idea before you scale it has done its job. It saves you the work of scaling the wrong thing. What did you learn that changed your mind?
+A pilot that shows an AI tool creates more checking and correction than it saves has done its job, even if the decision is to stop. You have learned that before paying to roll it out.
 
 ## The tool
 

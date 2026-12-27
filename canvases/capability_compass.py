@@ -18,7 +18,7 @@ def draw(b,i,title,question):
     else:
         left(b,i,title,q,('Capability','What people need to be able to do, whatever ends up being built.'),
          [('Collect','Write down everything you hear. Don’t filter yet.'),('Find the North Star','The one capability that, delivered alone, would make the most other asks go away. Only one. No clear winner yet? Keep talking.'),
-          ('Place the rest','Toward the North Star or away from it. The closer to the center, the better you know it’s true.')],gap=38)
+          ('Place the rest','Toward the North Star or away. Stronger evidence for the placement goes nearer the center.')],gap=38)
     L,R=434,W-434;cx=(L+R)/2;r=352;cy=548
     c=b.c
     b.dot(cx,cy,r,paper)
@@ -43,10 +43,10 @@ def draw(b,i,title,question):
     x=W-393;b.reading_key(x);y=88
     for n,t in [('We’ve seen it','Data, observation, or a test.'),('We’ve been told','Several people, same story.'),('We think so','One voice, a belief, or a guess.')]:
         b.line(x,y+9,x+18,y+9,sage,3);b.text(x+31,y,n,19,'B');b.text(x+31,y+30,t,17);y+=72
-    y=b.para(x,y+2,'What backs it decides the ring, not who said it.',345,17,24,'I',rustink)+22
+    y=b.para(x,y+2,'The evidence for the placement decides the ring, not who said it.',345,17,24,'I',rustink)+22
     b.line(x,y,x+345,y,faint);y+=20
-    if i:rows=[('Build','Send documents once. Records show 40% of customers are asked twice.'),('Prove first','2 has several voices behind it. 3 has one. Find out before you build.'),('Set aside','4 and 5 may be good ideas. They don’t get anyone started sooner.')]
-    else:rows=[('Build','Toward, in the center.'),('Prove first','Toward, in the outer rings.'),('Set aside','Away, in any ring.')]
+    if i:rows=[('Build','Send documents once. Records show 40% are asked twice.'),('Prove first','2 has several voices behind it. 3 has one. Find out before you build.'),('Set aside','4 and 5 may be useful, but haven’t been shown to get customers started sooner.')]
+    else:rows=[('Build','Strong candidate: toward, in the center.'),('Prove first','Toward, in the outer rings.'),('Set aside','Away, in any ring.')]
     for n,t in rows:
         b.text(x,y,n,18,'B',dark);y=b.para(x,y+28,t,345,17,23)+14
     y+=8;b.rect(x,y,345,H-84-y,soft,13);b.cap(x+21,y+20,'Constraints')

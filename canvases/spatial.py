@@ -7,7 +7,7 @@ def compass(b,title,q,i):
     cx,cy=868,545
     b.field(cx-318,44,636,'Problem hypothesis','Poor lead scoring causes low conversion.' if i else '')
     labels=['Real problems','Assumed solutions','Perceived constraints','Wants and wishes']
-    prompts=['What problems have we seen or measured? What evidence do we have?',
+    prompts=['Issues people report or observe, expressed as problems rather than proposed solutions.',
              'Which fixes sound useful? Would they solve the right problem?',
              'Which limits have we taken for granted? Have we tested them?',
              'What would people like to see or do? What needs might lie behind a wish?']
@@ -44,7 +44,7 @@ def compass(b,title,q,i):
         b.box(48,y,345,'Focus','Check the causes of slow response before committing to a scoring rebuild.',True)
     else:
         y=b.box(48,y+33,345,'Problem hypothesis','Write the problem as you understand it today. Be ready to change your mind.')
-        for n,(a,c) in enumerate([('Gather the inputs','Collect requests, ideas, limits, and observations. Put one on each note. Wait to sort them.'),('Map what you gathered','Pick a quadrant by type. Move a note closer to the center as the evidence gets stronger.'),('Choose a focus','Which problems deserve attention? Which need more evidence? Which can you set aside for now?')],1):
+        for n,(a,c) in enumerate([('Gather the inputs','Collect requests, ideas, limits, and observations. Put one on each note. Wait to sort them.'),('Map what you gathered','Pick the quadrant by input type. Move the note toward the center as its evidence grows.'),('Choose a focus','Which problems deserve attention? Which need more evidence? Which can you set aside for now?')],1):
             y=b.step(95,y+34,n,a,c,298)
     b.num(x+15,ry+22,'N',15,rustink,14);b.text(x+45,ry+12,'North Star tag',18,'B',rustink)
     end=b.para(x,ry+50,'If you solved one well-supported problem, which other requests might fall away?',345,17,24)
@@ -69,9 +69,9 @@ def field(b,title,q,i):
         y=b.box(48,y+34,345,'Validated problem','Start with a problem you have evidence for. What other ways could you solve it?')
         for k,(title,body) in enumerate([('Explore by row','What could people do differently? What could change in the process or the technology?'),('Vary the ambition','Try starting with the ideal. Work back to a stretch goal, then a smaller step. Use one note per idea.'),('Choose one lens','Use the same question to tag every idea. What would have to change to turn a red idea green?')],1):
             y=b.step(95,y+35,k,title,body,296)
-        b.para(48,y+32,'A box can hold several ideas or stay empty. What might an empty row tell you?',343,17,24,'I',muted)
+        b.para(48,y+32,'A box can hold several ideas or stay empty. Have you considered changes to people, process, and technology?',343,17,24,'I',muted)
         y=104
-        for name,question,values in [('Feasibility','Can we do it?',['Can do now','Might work, needs digging','Blocked or unrealistic']),('Appetite','Do people want it?',['Strong support','Mixed or unclear','No appetite']),('Confidence','Will it solve the problem?',['Strong case','Gut feel','Just guessing'])]:
+        for name,question,values in [('Feasibility','Can we do it?',['Can do now','Might work, needs digging','Blocked or unrealistic']),('Appetite','Do people want it?',['Strong support','Mixed or unclear','No appetite']),('Confidence','Will it solve the problem?',['Strong evidence','Some evidence; uncertain','Little or no evidence'])]:
             b.text(side,y,name,20,'B');b.text(side,y+32,question,17);y+=73
             for (fill,fg,label),value in zip(colors,values):
                 b.rect(side,y,75,26,fill,7);b.text(side+37.5,y+6,label,14,'B',fg,'center')

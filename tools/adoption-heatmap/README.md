@@ -9,7 +9,7 @@ Context: When a tool is live but people aren't using it
 
 The new project tracker has been live for a year. Almost everyone was trained. Updates appear just before the Monday review, and the real work still happens in spreadsheets. Someone suggests more training.
 
-Maybe that's the answer. But training only helps if people don't know how to use the tool. It won't help if the tool doesn't fit their work, or if nobody can say what it was meant to replace.
+Maybe that's the answer. More training can address gaps in people's knowledge or skills. It won't help if the tool doesn't fit their work, or if nobody can say what it was meant to replace.
 
 The Adoption Heatmap gives you five places where adoption can break:
 
@@ -17,9 +17,9 @@ The Adoption Heatmap gives you five places where adoption can break:
 - **Process Gap:** Does it fit the work?
 - **Behavior Gap:** Are old habits winning?
 - **Capability Gap:** Can people do it?
-- **Accountability Gap:** Does anyone own it?
+- **Accountability Gap:** Who is responsible for finding out why adoption is low and addressing it?
 
-You look at each gap in three ways: what the data shows, where people resist, and what the org is doing to help or hurt. Any one of those can mislead you. The usage data can look healthy because people log in the day before a review. Ask them about it, and you hear something else.
+You look at each gap in three ways: what the data shows, where people resist, and what the organization does that encourages or discourages use. Any one of those can mislead you. The usage data can look healthy because people log in the day before a review. Ask the teams where they update everyday project information, and the spreadsheets may tell a different story.
 
 ## How to use it
 
@@ -29,20 +29,20 @@ You look at each gap in three ways: what the data shows, where people resist, an
 
 - **None:** No evidence either way. That's an absence of signal, not an absence of the problem.
 - **Suspected:** One source, unconfirmed. Flag it, but don't act on it yet.
-- **Confirmed:** At least two independent sources agree. This is a real failure.
+- **Confirmed:** At least two independent sources support the same gap.
 - **Severe:** Confirmed, and it's blocking adoption.
 
-You don't need to fill all fifteen boxes. You'll usually find enough evidence to point to one or two gaps.
+You don't need to fill all fifteen boxes. Concentrate on the gaps that could explain why people aren't using the tool.
 
-**Find the pattern.** Look for the rows with the fullest circles, but don't stop there. Gaps stack. When a tool was never pointed at the right problem, people work around it, and that shows up as a Process Gap or a Behavior Gap. Which gap could be causing the others?
+**Find the pattern.** Look for the rows with the strongest evidence, but don't assume that the best-documented gap is the original cause. If the tool was designed to report status rather than help with handoffs, teams may use spreadsheets to manage the handoffs. That can look like resistance to change when the tool doesn't fit the work. Which gap could be causing the others?
 
 In the worked example, the Process Gap has the strongest evidence. Teams skip the handoff steps and keep their own spreadsheets. But the tracker was bought so leaders could see status, and teams needed help with handoffs. The Intent Gap probably came first. Very little points to training.
 
 ## Worth remembering
 
-A shadow system is the most honest requirements document you have.
+A shadow system can be a surprisingly useful requirements document.
 
-If every team built the same spreadsheet, look at what's in it. That's what they needed the tool to do.
+If every team built a handoff spreadsheet, find out what they record and why. The tracker may be missing information they need to pass work to the next person. The spreadsheets are a clue worth investigating, not proof that every column belongs in the tracker.
 
 ## The tool
 

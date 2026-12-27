@@ -19,7 +19,7 @@ Start with the problem you have evidence for. In our example, leads go unanswere
 
 **Explore by row.** The rows show what could change. The columns show how far you could go. Place one idea per note. You can have several in a box or leave it empty.
 
-**Vary the ambition.** Sometimes the easiest place to start is the North Star. Ask people what they’d ideally like to achieve. Put that on the map.
+**Vary the ambition.** Sometimes the easiest place to start is the North Star. Ask what the ideal answer to the validated problem would look like. For lead response, that might mean routing each lead in real time to an available rep. Put ideas for that level of ambition in the North Star column.
 
 Then work backwards. If that's out of reach today, what would still make a real difference? That's a Stretch Goal. What smaller change could you try with what you have? That's a Safe Bet.
 
@@ -27,11 +27,11 @@ Try that conversation across people, process, and technology. A team that wants 
 
 **Choose one lens.** Tag each idea green, yellow, or red through one lens. Feasibility, appetite, and confidence are different questions. A red tag could mean an idea is beyond our budget, lacks support, or has little evidence behind it. Choose the question that matters most today and apply the same lens to every idea.
 
-If an idea is red, ask what would have to change to turn it green. If everything is green, did you give yourselves room to be ambitious?
+If an idea is red, ask what would need to change under the lens you've chosen: the budget or technical constraints, the support for it, or the evidence behind it. If every idea is green for feasibility, check whether you also considered options beyond what the team can do today.
 
 ## Worth remembering
 
-Look at the empty spaces. If every idea sits in the technology row, what might you have missed about the people or the process?
+Look at the empty spaces. If every idea sits in the technology row, ask whether clearer ownership or a different assignment rule could solve the same problem. An empty row isn't necessarily a gap, but it might reveal a kind of change you haven't considered.
 
 ## The tool
 

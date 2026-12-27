@@ -9,7 +9,7 @@ Context: Before taking on a new project or major change
 
 Your team has just rolled out a new system and adapted to a new way of working. Now another major project is on the table. Even a good idea can ask too much of a team at the wrong time.
 
-The Change Radar plots a proposed change against six kinds of strain, from workflow disruption to external dependencies. Score each in light of what the team is already carrying, then look at the shape to see where support might be needed.
+The Change Radar plots a proposed change against six kinds of strain, from workflow disruption to external dependencies. Score each in light of what the team is already carrying, then look at the shape to see which demands may be hardest for the team to absorb.
 
 ## How to use it
 
@@ -26,13 +26,13 @@ The Change Radar plots a proposed change against six kinds of strain, from workf
 
 Score each area from 0 (little or no stretch) to 5 (major stretch). Discuss what is driving each score.
 
-**Plot the shape.** Mark each score on its axis, from 0 at the center to 5 at the edge. Join the six points. A small shape suggests little stretch. A spike points to one area that needs attention. A wide shape means the team gets hit from several sides at once.
+**Plot the shape.** Mark each score on its axis, from 0 at the center to 5 at the edge. Join the six points. A small shape suggests the change asks relatively little of the team on top of its current workload. A spike on External Dependencies, for instance, points to work or decisions the team needs from others. A wide shape brings several demands together, such as system changes, new habits, and help from other teams.
 
-In the worked example, managers worry that Option A, a checklist, adds admin, but support Option B, connecting systems to avoid entering the same information twice. Option C goes further, with self-service onboarding and automated approvals. Both B and C demand technical help and time from other teams. Use the shape to discuss what the team would need to take on each change.
+In the worked example, managers worry that Option A, a checklist, adds admin, but support Option B, connecting systems to avoid entering the same information twice. Option C goes further, with self-service onboarding and automated approvals. Both B and C demand technical help and time from other teams. For B and C, discuss when those other teams could provide the support and what existing commitments might have to move.
 
 ## Worth remembering
 
-A large shape tells you something about the demands of a change, not its value. A small change isn’t automatically a better investment. Any of the three options could be the right call.
+The shape shows the strain you expect a change to put on the team. Compare that with the benefits of the change separately. An option with a large shape may be worth taking on if the benefit justifies the demands and the team can get the support it needs.
 
 ## The tool
 

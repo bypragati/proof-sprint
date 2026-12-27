@@ -23,11 +23,11 @@ At the top, write a short statement describing what you hope the project will ac
 
 The ten boxes are numbered and linked by arrows. Start with Problem Check at the top left.
 
-There's a reason Technical Viability comes fourth. What technology makes possible is a much more useful conversation once we understand the problem, the people involved, and the resources we have to work with.
+There's a reason Technical Viability comes fourth. Starting with what technology makes possible can lock the conversation onto a solution before we've agreed on the problem. Knowing whose work needs to change and what resources are available helps us explore technical options that fit.
 
-Follow the first seven boxes in Explore & Diverge. Let each conversation inform the next. By Value Check, you'll have a better idea of what the project might take and can weigh that against the benefits.
+Follow the first seven boxes in Explore & Diverge. Let each conversation inform the next. What you learn about the problem and the people involved helps you judge which resources, technology, and changes to the way people work would be needed. By Value Check, weigh the expected benefits against the effort, cost, and risks you've identified.
 
-Pause here. Given what you’ve learned so far, are the benefits worth the effort? If they are, follow the arrow down to New Normal, then back across Success Signals and Greenlight Check. Think about how work would change, how you'd know it was better, and whether you're ready to proceed.
+Pause here. Given what you’ve learned so far, are the benefits worth the effort? If they are, follow the arrow down to New Normal, then back across Success Signals and Greenlight Check. Describe what people would do differently if the project succeeded, what measures or observations would show an improvement, and which unresolved issues might prevent you from proceeding.
 
 You can share the canvas before a conversation, work through it together, or use it as a desk reference. The lean canvas leaves room to think. The detailed version has 51 questions to draw on. For a small change, a few questions might be enough.
 

@@ -15,17 +15,17 @@ For example, a departing onboarding lead explains why billing checks special con
 
 ## How to use it
 
-**Capture the work.** List your responsibilities, active work, and open commitments. Get a name for each one, because work without an owner tends to stop when you do. Link to the current records.
+**Capture the work.** List your responsibilities, active work, and open commitments. Name the person taking over each responsibility. For active work and open commitments, record their status or due dates as shown on the board, and link to the current records where ownership is kept. If an item has no owner yet, agree who will take it before you leave.
 
 **Share the history.** Explain why key decisions were made, who knows the work, which routines help, and the workarounds people rely on. Say which routines you'd protect, and what you'd change if you had the authority.
 
-**Review it together.** Share what you wish you had known and what knowledge is hardest to replace. Before you leave, walk through the notes with someone who will use them. If no successor is named, agree with your manager who will look after the handover.
+**Review it together.** Share what you wish you had known, such as why the billing review was introduced after invoice errors and which cases need it. That helps your successor avoid repeating the same mistakes. Before you leave, walk through the notes with someone who will use them. If no successor is named, agree with your manager who will look after the handover.
 
 [Joining Notes](../joining-notes/index.html) show the same handoff from the new team member’s side.
 
 ## Worth remembering
 
-Don't try to write down everything. Focus on what would be hard for someone else to find out. What will save them time, prevent mistakes, or spare them extra work?
+Don't try to write down everything. Focus on knowledge your successor couldn't readily find in the standard process or project records, such as the expert who handles an unusual exception or the reason a seemingly unnecessary check still exists.
 
 Stick to work, not gossip or private details. Link to records rather than copying them.
 

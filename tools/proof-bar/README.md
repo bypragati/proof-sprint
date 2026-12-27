@@ -7,13 +7,13 @@ Context: Before prioritizing a roadmap or backlog
 
 ## What is it?
 
-Most prioritization tools ask too much of us, too soon. They want us to rank ideas by impact before we've agreed on who the impact is for. They want us to estimate effort before we even know what "it" is.
+Many prioritization tools ask us to make estimates before we've gathered the evidence. They want us to rank ideas by impact before we've agreed on who the impact is for. They want us to estimate effort before we even know what "it" is.
 
 The Proof Bar starts with one line. You place each idea along it, from pure assumption on the left to proof from several sources on the right. You're not asking how excited you are about an idea. You're asking how much proof you have that it's worth doing.
 
 Two more cues sit on top of that. Ideas above the bar are opportunities, and ideas below it are threats. A colored dot marks the ones that feel urgent.
 
-Keeping these apart is the point. An idea can be urgent and unproven at the same time, and most lists hide that.
+Keeping these apart is the point. An idea can be considered urgent without much evidence that it is worth pursuing. A single priority label can hide the difference.
 
 Use it when you have many ideas to sort. To test one proposed change in depth, use the [Evidence Box](../evidence-box/index.html).
 
@@ -32,13 +32,13 @@ You're not scoring anything, and these aren't gates to pass. They help you talk 
 
 **Go above or below.** An opportunity unlocks growth, expansion, or innovation. A threat is about defending the core, reducing risk, or responding to instability. Visible problems trigger action, so it's easy to end up with everything below the line. That may be the right choice. You just want to make it on purpose.
 
-**Add the dots.** Red means it must be addressed this quarter. Yellow means it's important in the next 6 to 12 months. A dot doesn't move the idea.
+**Add the dots.** The board's urgency labels are red for “Urgent this quarter,” yellow for “Important in 6 to 12 months,” and no dot if no timeline pressure has been identified. They record the team's view of urgency, not an established deadline or proof that an idea deserves investment. Adding a dot doesn't change the idea's horizontal position on the evidence scale.
 
-It helps to do this twice. Go fast the first time and don't get stuck. Come back after a break, walk the board, and ask what makes you think each one is real.
+It helps to do this twice. Go fast the first time and don't get stuck. Come back after a break, review the placements, and ask what supports each idea's position on the evidence scale.
 
 In the worked example, two ideas have a red dot. An AI booking assistant sits at the far left, because the only thing behind it is a demo the founder liked. Failed reminders sit at the far right, because the logs, the no-shows, and the front desks all agree. On an ordinary list, both would just say "urgent."
 
-You can keep the board and return to it each quarter. If something has been urgent for six months and still hasn't moved to the right, ask why you're still investing in it.
+You can keep the board and return to it each quarter. If an idea has been called urgent for six months and hasn't gained evidence, ask whether the next investment should be in investigating the need, building something, or taking the idea off the roadmap.
 
 ## Worth remembering
 

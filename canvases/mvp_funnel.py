@@ -3,7 +3,7 @@ from rails import *
 W,H=2116,1240
 filters=[('Urgency','Is now the right time to address this?'),('Consequence','What happens if we delay it?'),('Learning','What will delivering this first teach us?'),('Scopeability','Can we deliver a small but valuable slice?')]
 example=[('Cut the time customers wait for a quote',[(1,'Two competitors now quote the same day.'),(1,'People book someone else while they wait.'),(1,'Will customers trust a price based on photos?'),(1,'Start with one repair: leaking taps.')]),
- ('Reduce missed appointments',[(1,'One visit in six is missed.'),(1,'Each one costs a technician two hours.'),(0,'We already know reminders work.'),(1,'Text reminders in one region.')]),
+ ('Reduce missed appointments',[(1,'One visit in six is missed.'),(1,'Each one costs a technician two hours.'),(0,'We’re confident reminders work.'),(1,'Text reminders in one region.')]),
  ('Grow repeat business',[(0,'It’s been steady for two years.'),(0,'Nothing gets worse if it waits.'),(1,'What brings people back?'),(0,'It needs customer accounts first.')]),
  ('Give managers one view of every job',[(0,'The daily call covers it for now.'),(0,'Annoying, but not harmful.'),(0,'We know what they’d look at.'),(0,'It needs data from every branch.')]),None]
 def draw(b,i,title,question):
@@ -11,12 +11,12 @@ def draw(b,i,title,question):
     if i:
         left(b,i,title,q,('Online booking','A home repair company is planning its first online booking service. Four objectives are competing for the first release.'),
          [('Identify','Each one is a business objective. Nobody is arguing about features yet.'),('Filter','Every objective gets a yes or no, with the reason beside it.'),
-          ('Decide','Two are front-runners. One of them can teach the company something it doesn’t know.')])
+          ('Decide','Two are front-runners. Photo-based quotes test whether customers trust a price without a visit.')])
     else:
         left(b,i,title,q,('What it is','One page for choosing what to tackle first, so you end up with the smallest useful first release.'),
          [('Identify','List two to five business objectives. Leave the features for later.'),('Filter','Ask all four questions about each one. Answer yes or no, and add a short note on why.'),
           ('Decide','Choose one or two front-runners. Then name the objective for the first phase and say why.')],
-         'If you’ve written a feature, ask what it’s for. The answer is probably the objective.')
+         'If you’ve written a feature, ask what it’s for. Name the outcome the feature would improve.')
     L,R=434,W-434;ow=272;cw=(R-L-ow)/4;top=140;rh=122
     b.rect(L,44,R-L,96,soft,13);b.rect(L,110,R-L,30,soft)
     b.text(L+18,62,'Business objective',18,'B',dark);b.text(L+18,90,'Two to five',15.5,'R',muted)
@@ -53,6 +53,6 @@ def draw(b,i,title,question):
     b.line(x,fy+98,x+w,fy+98,faint);b.text(x,fy+112,'Why this one?',16.5,'B',dark)
     if i:b.para(x,fy+138,'Both front-runners matter now. This one also tells us whether customers will trust a price without a visit. Reminders can follow.',w,16.3,21.5)
     assert fy+206<H-64,fy
-    right(b,'What it means',[('A yes for Urgency','Something about now matters. It isn’t only that someone is asking.'),('A yes for Consequence','Waiting would cost you something you can describe.'),
-      ('A yes for Learning','You’d find out something you need to know before going further.'),('A yes for Scopeability','A small slice would still be useful on its own.'),('Don’t add up the yeses','The notes matter more than the count. One strong reason can outweigh three weak ones.')],
+    right(b,'What it means',[('A yes for Urgency','There is a reason to act now, such as a new deadline or growing customer losses.'),('A yes for Consequence','Waiting would cost you something you can describe.'),
+      ('A yes for Learning','The test would answer a question that affects the next investment.'),('A yes for Scopeability','A small slice would still be useful on its own.'),('Don’t add up the yeses','The notes matter more than the count. One strong reason can outweigh three weak ones.')],
       ('Smaller isn’t the goal','A smaller solution isn’t a better MVP if it’s solving the wrong problem first.'))

@@ -24,11 +24,11 @@ def draw(b,detail,title,question):
     y=86
     for part in title.replace(': ',':\n').split('\n'):b.text(46,y,part,44,'B');y+=52
     y=b.para(48,y+12,question,340,21,29)
-    y=b.box(48,y+26,345,'What it is','One page to gather and organize proof before you invest in AI. Use it before a readiness sprint, business case, pilot approval, vendor selection, or any AI investment decision.')
+    y=b.box(48,y+26,345,'What it is','One page to gather and organize proof before you invest in AI. Use it before a business case, pilot approval, vendor choice, or investment in AI.')
     for n,(t,body) in enumerate([
       ('State the hypothesis','Write what AI is supposed to solve, and how. Treat it as a hypothesis until the evidence backs it up.'),
       ('Gather the evidence','Record the top row as is: what people claim, do, and suggest. Then work down: verify it, test it against your limits, and weigh what’s at stake.'),
-      ('Decide what’s next','Read the whole board. What does the evidence say the cause is? What did it change your mind about?')],1):
+      ('Decide what’s next','Read the whole board. Which causes does the evidence support? What is still unproven?')],1):
         y=b.step(95,y+44,n,t,body,298)
     b.line(48,y+38,393,y+38,faint);b.cap(48,y+66,'Using this board')
     y=b.para(48,y+98,'Pick the questions that matter for this decision. Use the lean board to capture what you learn, or keep this one as a desk reference.' if detail else 'Each box has one key question. If you get stuck, the detailed board has three more. Not every box needs an answer, but a gap you can’t fill is worth noting.',343,17,25)
@@ -71,7 +71,7 @@ def draw(b,detail,title,question):
     for t,body in [
      ('Read down','The top row is raw: what’s claimed, observed, and proposed. Each row tests it further. The bottom row helps you decide whether to act.'),
      ('Read across','Do the claims, the behavior, and the fixes describe the same problem? If they don’t, look again before you invest.'),
-     ('Where is the board heavy?','Dense with AI ideas and light on behavior and the problem? That can be a solution in search of a problem. Heavy at the top can be a feature factory that ignores its limits. At the bottom, analysis paralysis.'),
+     ('Where is the board heavy?','Full of AI proposals, sparse on the problem or behavior? Check the need. Mostly in the top row? Check which claims still need evidence.'),
      ('Already live and not working?','Start on the right with the AI you have. Work back to the behavior and the problem it missed.')]:
         b.line(x,y+9,x+15,y+9,sage,3);y0=b.para(x+27,y,t,316,18,23,'B')
         y=b.para(x+27,y0+6,body,316,16.5,23)+40

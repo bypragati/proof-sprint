@@ -42,9 +42,11 @@ You can keep the board and return to it each quarter. If an idea has been called
 
 ## Worth remembering
 
-**Proof before priority. That's the bar.**
+Two ideas can be equally urgent but require very different next steps.
 
-Admit what you don't know before you rank anything.
+In the worked example, the AI booking assistant needs further investigation into whether it solves a real customer problem. Failed reminders, on the other hand, are a problem supported by evidence from several sources. The team can start exploring ways to fix the reminders.
+
+Investing in understanding a problem and investing in building a solution are two different decisions. A roadmap should reflect that distinction.
 
 ## The tool
 

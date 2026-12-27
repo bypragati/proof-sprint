@@ -38,6 +38,8 @@ If you're still deciding whether the project is worth pursuing at all, start wit
 
 A smaller solution isn't necessarily a better MVP if it's solving the wrong problem first.
 
+The first release is a chance to learn something that will guide the next one. In the worked example, building a small version of the appointment reminder feature first would deliver something useful, but it would leave the question of whether customers trust photo-based quotes unanswered. What you choose to learn first can change what you build next.
+
 ## The tool
 
 [Download the printable PDF](canvas.pdf)

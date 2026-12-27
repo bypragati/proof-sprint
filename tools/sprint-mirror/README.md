@@ -46,6 +46,8 @@ Save the board and bring it back next time. If you tried a change, did it help? 
 
 Limit the discussion, not the reflection.
 
+When a retrospective is short, it's tempting to limit what people can vote on. Let everyone reflect on all four areas, then choose which patterns or differences are worth discussing. One person's experience of a difficult sprint may reveal a problem the rest of the team didn't see, even if most votes suggest things went well. The votes help you find the conversation, not decide whose experience counts.
+
 ## The tool
 
 [Download the printable PDF](canvas.pdf)

@@ -50,9 +50,9 @@ You can also use the box when something is already live and isn't working. Start
 
 ## Worth remembering
 
-**Build on evidence, not enthusiasm.**
+A decision to stop or postpone a project can be as useful as finding the right solution. In the worked example, the team doesn't need to prove that a chatbot will never work. It needs to decide whether investing in one now is justified, given the problems with the current workflow and the work it would take to maintain the bot.
 
-A no counts. If the evidence talks you out of a project before you've paid for it, the box has done its job.
+If a smaller change can address the problem, the team can test it before paying for a larger solution. That's a useful outcome of the investigation.
 
 ## The tool
 

@@ -35,7 +35,9 @@ If the project looks worthwhile but the team is stretched, [Change Radar](../cha
 
 ## Worth remembering
 
-The arrows suggest an order of inquiry, not a script.
+The arrows suggest an order of inquiry, not a script. If your investigation reveals that the problem is different from the one you started with, revisit the earlier boxes. The people affected, the resources you need, and the value of the project may all change.
+
+It's worth working that out before you commit time and money. You don't have to answer all 51 questions to make a sound decision about a small project.
 
 ## Scope Check elsewhere
 

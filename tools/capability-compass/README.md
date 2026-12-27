@@ -43,6 +43,8 @@ Already know where you're headed and need to separate what's proven from what's 
 
 Only one North Star. If you have three, you have a list.
 
+If one team wants faster onboarding, another wants lower costs, and a third wants a new CRM, the list alone doesn't tell you which capabilities to pursue. Agreeing on the outcome you're trying to achieve gives you a common way to assess each request. It also helps you see which requests are worth exploring for a different goal, rather than trying to deliver them all as part of this one.
+
 ## The tool
 
 [Download the printable PDF](canvas.pdf)

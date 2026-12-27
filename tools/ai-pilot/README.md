@@ -2,7 +2,7 @@
 
 *Is this AI pilot worth a bigger investment?*
 
-Categories: Evaluate
+Categories: Evaluate | Plan
 Context: Before, during, and after an AI pilot
 Detailed prompts: 43
 Lean caption: Space to think and work through a pilot.

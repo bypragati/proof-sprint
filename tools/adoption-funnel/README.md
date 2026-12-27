@@ -2,7 +2,7 @@
 
 *Where do we lose people after launch?*
 
-Categories: Understand | Evaluate
+Categories: Understand | Evaluate | Improve
 Context: After a tool goes live, when overall usage is lower than expected
 
 ## What is it?

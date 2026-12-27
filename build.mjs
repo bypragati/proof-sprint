@@ -18,6 +18,11 @@ const titleLine="Free, downloadable canvases and guides for deciding what to bui
 // The default is for thinking surfaces. A reporting card and a living glossary
 // have different jobs, so their guidance describes the actual way to use them.
 const defaultUseNote="Use it as a thinking surface, not a checklist.";
+// Editable formats are provided only where the work is naturally text or a table.
+const copyables={
+  "ai-feedback":{file:"report-template.txt",heading:"Copyable report template",note:"Copy the prompts into an email or support ticket, or download the text file.",button:"Copy report template",download:"Download text file",downloadName:"AI Feedback.txt"},
+  "context-glossary":{file:"glossary-template.tsv",heading:"Copyable glossary headers",note:"Copy the seven column headers and paste into the first cell of a spreadsheet. Add one row per term.",button:"Copy glossary headers",download:"Download TSV",downloadName:"Context Glossary.tsv"}
+};
 const useNotes={
   "ai-feedback":"Share what you know and flag what you don’t.",
   "context-glossary":"Adapt the table to your business."
@@ -80,7 +85,14 @@ for(const e of entries){
     const sheet=file.replace(".png","-sheet.pdf");
     await fs.copyFile(path.join(folder,sheet),path.join(dest,sheet));
   }
-  items.push({slug,title,subtitle,goals,context,icon,coverAlt,detailAlt,detailed,extraCanvas,examples,reference,referenceAlt,promptCount,leanCaption,downloadName,body,canvasWidth,canvasHeight});
+  const copyable=copyables[slug];
+  if(copyable){
+    if(!files.includes(copyable.file))throw Error("Missing copyable template in "+slug);
+    const text=await fs.readFile(path.join(folder,copyable.file),"utf8");
+    await fs.copyFile(path.join(folder,copyable.file),path.join(dest,copyable.file));
+    copyable.text=text.trimEnd();
+  }
+  items.push({copyable,slug,title,subtitle,goals,context,icon,coverAlt,detailAlt,detailed,extraCanvas,examples,reference,referenceAlt,promptCount,leanCaption,downloadName,body,canvasWidth,canvasHeight});
 }
 function layout(title,desc,main,base){
   return '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="'+esc(desc)+'"><title>'+esc(title)+'</title><link rel="stylesheet" href="'+base+'style.css?v='+styleVersion+'"></head><body><div class="wrap"><header class="topbar"><a class="brand" href="'+base+'index.html"><span class="brandmark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Proof Sprint</a><nav aria-label="Main navigation"><a href="'+base+'index.html#tools">Tools</a><a href="'+base+'index.html#about">About</a></nav></header><main>'+main+'</main><footer class="footer"><a href="'+base+'index.html">Proof Sprint</a>'+(base==='./'?'':'<span>Created by Pragati Sinha</span>')+'</footer></div></body></html>';
@@ -121,7 +133,9 @@ for(const t of items){
   if(related.includes(t)||related.some(x=>!x)||new Set(picks).size!==picks.length||picks.length>3)throw Error("Bad related tool for "+t.slug);
 
   const more=related.length?'<section class="related" aria-labelledby="related-heading"><h2 id="related-heading">More to explore</h2><ul>'+related.map(x=>'<li><a href="../'+x.slug+'/index.html">'+esc(x.title)+'</a><p>'+esc(x.subtitle)+'</p></li>').join("")+'</ul></section>':"";
-  const body=head+download+previews+'<article>'+marked.parse(t.body)+more+'</article>';
+  const c=t.copyable;
+  const copyPanel=c?'<details class="copyable"><summary>'+esc(c.heading)+'</summary><p>'+esc(c.note)+'</p><textarea class="template-text" readonly aria-label="'+esc(c.heading)+'" rows="'+(t.slug==="ai-feedback"?9:3)+'">'+esc(c.text)+'</textarea><div class="copy-actions"><button class="download png copy-button" type="button">'+esc(c.button)+'</button><a href="'+esc(c.file)+'" download="'+esc(c.downloadName)+'">'+esc(c.download)+'</a></div><p class="copy-status" role="status" aria-live="polite"></p></details><script>(()=>{const panel=document.querySelector(".copyable"),button=panel.querySelector(".copy-button"),field=panel.querySelector("textarea"),status=panel.querySelector(".copy-status");button.addEventListener("click",async()=>{try{await navigator.clipboard.writeText(field.value);status.textContent="Copied to clipboard."}catch{field.focus();field.select();status.textContent="Template selected. Copy it using your device’s copy command."}})})();</script>':'';
+  const body=head+download+copyPanel+previews+'<article>' +marked.parse(t.body)+more+'</article>';
   const publishedFolder=path.join(out,"tools",t.slug);
   await fs.writeFile(path.join(publishedFolder,"index.html"),layout(t.title+" | Proof Sprint",t.subtitle,body,"../../"));
 }

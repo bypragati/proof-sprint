@@ -2,7 +2,7 @@
 
 *What is broken, and what is worth fixing first?*
 
-Categories: Improve | Understand
+Categories: Improve | Understand | Evaluate
 Context: When a project is in trouble, launched or not
 Detailed prompts: 50
 Lean caption: The numbered boxes and arrows show the order of inquiry.
